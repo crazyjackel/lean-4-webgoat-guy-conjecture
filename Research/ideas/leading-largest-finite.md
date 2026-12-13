@@ -16,7 +16,7 @@ If this class is finite, an infinite family would have to come from later pivots
 
 Each fixed leading value gives a finite slice. If the leading block value is bounded, the class is a finite union of those slices.
 
-The single-block case has leading value at most `2`. The remaining gap is a bound on leading values when the number is longer than its leading block.
+The single-block case has leading value at most `2`. The equal-length leading-largest members form a finite set. The remaining leading-largest candidates are witnesses longer than the leading block, split into the small-remainder case and the large-remainder case. The large-remainder case for leading values at least `8` is the middle-band class recorded by `LargeRemainderMiddleBandTight`.
 
 ## Next check
 

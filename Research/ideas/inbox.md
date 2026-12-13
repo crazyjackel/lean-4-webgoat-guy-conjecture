@@ -6,10 +6,12 @@
 - [Prefix window bound](prefix-window-leading-value.md) — active — longer-than-block bound reduced to `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`
 - [Prefix-window large remainder bound](prefix-window-large-remainder-bounded.md) — active — bound leading values when the longer witness has a remainder at least the place value
 - [Leading part bounded](leading-part-bounded.md) — active — bound the leading value when the remainder is below the place value
-- [Large remainder impossible](large-remainder-impossible.md) — active — reduced to `LargeRemainderMiddleBand`
+- [Large remainder impossible](large-remainder-impossible.md) — active — reduced to `LargeRemainderMiddleBandTight`
 - [Large remainder residual](large-remainder-residual.md) — active — remaining large-remainder comparison for leading values at least `8`
 - [Large remainder middle band](large-remainder-middle-band.md) — active — remaining large-remainder comparison in the middle tail band
+- [Large remainder middle-band tight](large-remainder-middle-band-tight.md) — active — remaining middle-band comparison after the tail-length, multiplicity, and interval bounds
 - [Trailing-largest members are finite](trailing-largest-finite.md) — inbox — only finitely many members have a trailing largest block
-- [Middle-pivot remainder](middle-pivot-remainder.md) — inbox — infinite members outside the edge classes have a middle pivot
+- [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
+- [Remaining infinite class](remaining-infinite-class.md) — active — longer leading-largest members, trailing-largest members outside the leading-largest class, and middle-pivot members outside both edge classes
 - [Centered pivot construction](centered-pivot-construction.md) — inbox — study largest blocks in the exact center
 - [Pivot tree of second pivots](pivot-tree.md) — inbox — build a tree from second pivots in the side sets

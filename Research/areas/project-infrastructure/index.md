@@ -9,7 +9,7 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - Template project named `Project`, Lean `v4.33.1`, Mathlib `v4.33.1`.
 - Research memory lives in `Research/`, organized by session, area of expertise, and ideas.
 - The `lean-math-researcher` skill writes examination notes after each request.
-- `Project.lean` imports `Project.A182478`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, and `Project.Example`.
+- `Project.lean` imports `Project.A182478`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, `Project.A182478.PivotClass`, and `Project.Example`.
 
 ## Examination links
 

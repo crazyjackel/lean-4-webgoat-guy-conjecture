@@ -1863,4 +1863,410 @@ theorem leadingPartBounded_of_quotient_bound
       simpa [leadingPlace] using h
     omega
 
+theorem le_factorial_self {M : ℕ} (hM : 1 ≤ M) : M ≤ Nat.factorial M := by
+  cases M with
+  | zero => omega
+  | succ M =>
+    exact Nat.le_mul_of_pos_right _ (Nat.factorial_pos M)
+
+/-- A leading-value witness is at least `M!`, so its digit length is at least the digit
+length of `M!`. -/
+theorem digitLength_ge_factorial_of_leading_value {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hS : truncationSum (b :: rest) = n)
+    (hval : blockValue b = M) :
+    digitLength (Nat.factorial M) ≤ digitLength n :=
+  digitLength_mono (factorial_le_of_leading_value hS hval)
+
+/-- The tail of a leading-value witness is at least the digit length of `M!` minus the
+digit length of `M`. -/
+theorem tail_length_ge_factorial_digits {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 1 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hval : blockValue b = M) :
+    digitLength (Nat.factorial M) - digitLength M ≤
+      digitLength n - digitLength M := by
+  have hD := digitLength_ge_factorial_of_leading_value hS hval
+  have hMle : digitLength M ≤ digitLength (Nat.factorial M) :=
+    digitLength_mono (le_factorial_self hM)
+  have hlead := digitLength_leading_le hT hn hval
+  omega
+
+/-- A large remainder bounds the multiplicity by the place value divided by `(M - 1)!`. -/
+theorem count_le_place_div_pred_factorial {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 2 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hval : blockValue b = M)
+    (hR : leadingPlace n M ≤ remainderSum (b :: rest) M) :
+    maxBlockCount (b :: rest) M ≤
+      leadingPlace n M / Nat.factorial (M - 1) := by
+  have hlt := place_gt_count_mul_pred_factorial hM hT hS hn hval hR
+  have hle :
+      maxBlockCount (b :: rest) M * Nat.factorial (M - 1) ≤ leadingPlace n M :=
+    Nat.le_of_lt hlt
+  exact (Nat.le_div_iff_mul_le (Nat.factorial_pos (M - 1))).mpr hle
+
+/-- The multiplicity times `M!` is smaller than `(M + 1)` times the place value. -/
+theorem count_mul_factorial_lt_window {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hval : blockValue b = M) :
+    maxBlockCount (b :: rest) M * Nat.factorial M <
+      (M + 1) * leadingPlace n M := by
+  have hsplit := truncationSum_eq_count_add_remainder (b :: rest) M
+  have hle :
+      maxBlockCount (b :: rest) M * Nat.factorial M ≤ n := by
+    have : maxBlockCount (b :: rest) M * Nat.factorial M ≤
+        truncationSum (b :: rest) := by
+      rw [hsplit]
+      exact Nat.le_add_right _ _
+    simpa [hS] using this
+  have hlt : n < (M + 1) * leadingPlace n M := by
+    simpa [leadingPlace] using (prefix_window hT hn hval).2.2
+  exact lt_of_le_of_lt hle hlt
+
+theorem count_le_window_div_factorial {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hval : blockValue b = M) :
+    maxBlockCount (b :: rest) M ≤
+      ((M + 1) * leadingPlace n M - 1) / Nat.factorial M := by
+  have hlt := count_mul_factorial_lt_window hT hS hn hval
+  have hle :
+      maxBlockCount (b :: rest) M * Nat.factorial M ≤
+        (M + 1) * leadingPlace n M - 1 :=
+    Nat.le_sub_one_of_lt hlt
+  exact (Nat.le_div_iff_mul_le (Nat.factorial_pos M)).mpr hle
+
+/-- Multiplicity at least `2` can occur with a large remainder only when the place value
+is larger than twice `(M - 1)!`. -/
+theorem place_gt_two_pred_factorial_of_count_ge_two {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 2 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hval : blockValue b = M)
+    (hR : leadingPlace n M ≤ remainderSum (b :: rest) M)
+    (hm : 2 ≤ maxBlockCount (b :: rest) M) :
+    2 * Nat.factorial (M - 1) < leadingPlace n M := by
+  have hlt := place_gt_count_mul_pred_factorial hM hT hS hn hval hR
+  have hmul :
+      2 * Nat.factorial (M - 1) ≤
+        maxBlockCount (b :: rest) M * Nat.factorial (M - 1) :=
+    Nat.mul_le_mul_right _ hm
+  exact lt_of_le_of_lt hmul hlt
+
+theorem remainder_le_lower_of_no_pred {b : List ℕ} {rest : List (List ℕ)} {M : ℕ}
+    (hM : 3 ≤ M)
+    (hL : LeadingIsLargest (b :: rest))
+    (hval : blockValue b = M)
+    (hnone :
+      ((b :: rest).filter fun c => decide (blockValue c = M - 1)).length = 0) :
+    remainderSum (b :: rest) M ≤
+      ((b :: rest).filter fun c =>
+          decide (blockValue c ≠ M ∧ blockValue c ≠ M - 1)).length *
+        Nat.factorial (M - 2) := by
+  have hsplit := remainderSum_split_pred (bs := b :: rest) (M := M) (by omega)
+  have hpred := pred_factorial_sum (bs := b :: rest) (M := M)
+  have hlower := lower_factorial_sum_le hM hL hval
+  rw [hsplit, hpred, hnone]
+  simpa using hlower
+
+/-- If the smaller factorials cannot reach the place value, a large remainder needs a
+block of value `M - 1`. -/
+theorem exists_pred_block_of_large_remainder {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 3 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hn : n ≠ 0)
+    (hL : LeadingIsLargest (b :: rest))
+    (hval : blockValue b = M)
+    (hsmall :
+      (digitLength n - digitLength M) * Nat.factorial (M - 2) < leadingPlace n M)
+    (hR : leadingPlace n M ≤ remainderSum (b :: rest) M) :
+    1 ≤ ((b :: rest).filter fun c => decide (blockValue c = M - 1)).length := by
+  by_contra hnone
+  have hzero :
+      ((b :: rest).filter fun c => decide (blockValue c = M - 1)).length = 0 := by
+    omega
+  have hle := remainder_le_lower_of_no_pred hM hL hval hzero
+  have hcount := lower_count_le_tail hT hn hval
+  have hbound :
+      remainderSum (b :: rest) M ≤
+        (digitLength n - digitLength M) * Nat.factorial (M - 2) :=
+    le_trans hle (Nat.mul_le_mul_right _ hcount)
+  exact (Nat.not_lt_of_ge hR) (lt_of_le_of_lt hbound hsmall)
+
+/-- The remainder of a middle-band witness lies between the place value and the tighter
+packed bound, and also above the forced window difference. -/
+theorem remainder_mem_middle_interval {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 3 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hL : LeadingIsLargest (b :: rest))
+    (hval : blockValue b = M)
+    (hR : leadingPlace n M ≤ remainderSum (b :: rest) M) :
+    leadingPlace n M ≤ remainderSum (b :: rest) M ∧
+      M * leadingPlace n M -
+          maxBlockCount (b :: rest) M * Nat.factorial M ≤
+        remainderSum (b :: rest) M ∧
+      remainderSum (b :: rest) M ≤
+        tightPackedRemainderBound M (digitLength n - digitLength M) := by
+  let m := maxBlockCount (b :: rest) M
+  let P := leadingPlace n M
+  let R := remainderSum (b :: rest) M
+  have hsplit : n = m * Nat.factorial M + R := by
+    simpa [m, R, hS] using truncationSum_eq_count_add_remainder (b :: rest) M
+  have hge : M * P ≤ n := by
+    simpa [P, leadingPlace] using (prefix_window hT hn hval).2.1
+  have hdiff : M * P - m * Nat.factorial M ≤ R := by
+    have hReq : R = n - m * Nat.factorial M := by
+      rw [hsplit, Nat.add_sub_cancel_left]
+    rw [hReq]
+    exact Nat.sub_le_sub_right hge _
+  exact ⟨hR, hdiff, remainder_le_tight_packed hM hT hn hL hval⟩
+
+theorem false_of_middle_interval_empty {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 3 ≤ M)
+    (hT : IsTruncation n (b :: rest))
+    (hS : truncationSum (b :: rest) = n)
+    (hn : n ≠ 0)
+    (hL : LeadingIsLargest (b :: rest))
+    (hval : blockValue b = M)
+    (hR : leadingPlace n M ≤ remainderSum (b :: rest) M)
+    (hempty :
+      tightPackedRemainderBound M (digitLength n - digitLength M) <
+        max (leadingPlace n M)
+          (M * leadingPlace n M -
+            maxBlockCount (b :: rest) M * Nat.factorial M)) : False := by
+  obtain ⟨hplace, hdiff, hpack⟩ :=
+    remainder_mem_middle_interval hM hT hS hn hL hval hR
+  have hlow :
+      max (leadingPlace n M)
+          (M * leadingPlace n M -
+            maxBlockCount (b :: rest) M * Nat.factorial M) ≤
+        remainderSum (b :: rest) M :=
+    max_le hplace hdiff
+  exact (Nat.not_lt_of_ge (le_trans hlow hpack)) hempty
+
+/-- The remaining middle-band cases after the tail-length lower bound, the multiplicity
+bounds, and the remainder interval. -/
+def LargeRemainderMiddleBandTight : Prop :=
+  ∀ (n M : ℕ) (b : List ℕ) (rest : List (List ℕ)),
+    8 ≤ M →
+    IsTruncation n (b :: rest) →
+    truncationSum (b :: rest) = n →
+    LeadingIsLargest (b :: rest) →
+    blockValue b = M →
+    digitLength n ≤ 2 * M ^ 2 + 2 →
+    leadingPlace n M ≤ remainderSum (b :: rest) M →
+    leadingPlace n M ≤
+      (digitLength n - digitLength M) * Nat.factorial (M - 1) →
+    Nat.factorial M < (M + 1) * leadingPlace n M →
+    leadingPlace n M ≤
+      tightPackedRemainderBound M (digitLength n - digitLength M) →
+    M * leadingPlace n M -
+        maxBlockCount (b :: rest) M * Nat.factorial M ≤
+      tightPackedRemainderBound M (digitLength n - digitLength M) →
+    maxBlockCount (b :: rest) M * Nat.factorial (M - 1) < leadingPlace n M →
+    digitLength (Nat.factorial M) - 1 <
+      (digitLength n - digitLength M) + digitLength (M + 1) →
+    digitLength n - digitLength M <
+      digitLength (digitLength n - digitLength M) +
+        digitLength (Nat.factorial (M - 1)) →
+    (leadingPlace n M ≤ 2 * Nat.factorial (M - 1) →
+      maxBlockCount (b :: rest) M = 1) →
+    (maxBlockCount (b :: rest) M = 1 →
+      M * leadingPlace n M - Nat.factorial M ≤
+        (digitLength n - digitLength M) * Nat.factorial (M - 1)) →
+    (maxBlockCount (b :: rest) M = 1 →
+      M * leadingPlace n M - Nat.factorial M ≤
+        tightPackedRemainderBound M (digitLength n - digitLength M)) →
+    digitLength (Nat.factorial M) - digitLength M ≤
+      digitLength n - digitLength M →
+    maxBlockCount (b :: rest) M ≤
+      leadingPlace n M / Nat.factorial (M - 1) →
+    maxBlockCount (b :: rest) M ≤
+      ((M + 1) * leadingPlace n M - 1) / Nat.factorial M →
+    maxBlockCount (b :: rest) M ≤ digitLength n →
+    (2 ≤ maxBlockCount (b :: rest) M →
+      2 * Nat.factorial (M - 1) < leadingPlace n M) →
+    ((digitLength n - digitLength M) * Nat.factorial (M - 2) < leadingPlace n M →
+      1 ≤ ((b :: rest).filter fun c => decide (blockValue c = M - 1)).length) →
+    max (leadingPlace n M)
+        (M * leadingPlace n M -
+          maxBlockCount (b :: rest) M * Nat.factorial M) ≤
+      tightPackedRemainderBound M (digitLength n - digitLength M) →
+      False
+
+theorem largeRemainderMiddleBand_of_tight
+    (h : LargeRemainderMiddleBandTight) : LargeRemainderMiddleBand := by
+  intro n M b rest hM8 hT hS hL hval hD hR htail hwin htight hforce hcount
+    hshort hlong hforced hcountOne hcountTight
+  have hmem : n ∈ LeadingLargestWithValue M := ⟨b, rest, hT, hS, hL, hval⟩
+  have hn : n ≠ 0 := ne_zero_of_leadingLargestWithValue hmem
+  have hM1 : 1 ≤ M := by omega
+  have hM2 : 2 ≤ M := by omega
+  have hM3 : 3 ≤ M := by omega
+  have htailLo := tail_length_ge_factorial_digits hM1 hT hS hn hval
+  have hcountDiv := count_le_place_div_pred_factorial hM2 hT hS hn hval hR
+  have hcountWin := count_le_window_div_factorial hT hS hn hval
+  have hcountLen := maxBlockCount_le_digitLength hT M
+  have hcountTwo :
+      2 ≤ maxBlockCount (b :: rest) M →
+        2 * Nat.factorial (M - 1) < leadingPlace n M :=
+    fun hm => place_gt_two_pred_factorial_of_count_ge_two hM2 hT hS hn hval hR hm
+  have hpred :
+      (digitLength n - digitLength M) * Nat.factorial (M - 2) < leadingPlace n M →
+        1 ≤ ((b :: rest).filter fun c => decide (blockValue c = M - 1)).length :=
+    fun hsmall => exists_pred_block_of_large_remainder hM3 hT hn hL hval hsmall hR
+  by_cases hempty :
+      tightPackedRemainderBound M (digitLength n - digitLength M) <
+        max (leadingPlace n M)
+          (M * leadingPlace n M -
+            maxBlockCount (b :: rest) M * Nat.factorial M)
+  · exact false_of_middle_interval_empty hM3 hT hS hn hL hval hR hempty
+  · have hinterval :
+        max (leadingPlace n M)
+            (M * leadingPlace n M -
+              maxBlockCount (b :: rest) M * Nat.factorial M) ≤
+          tightPackedRemainderBound M (digitLength n - digitLength M) :=
+      Nat.le_of_not_gt hempty
+    exact h n M b rest hM8 hT hS hL hval hD hR htail hwin htight hforce hcount
+      hshort hlong hforced hcountOne hcountTight htailLo hcountDiv hcountWin
+      hcountLen hcountTwo hpred hinterval
+
+theorem largeRemainderResidualTight_of_middleBandTight
+    (h : LargeRemainderMiddleBandTight) : LargeRemainderResidualTight :=
+  largeRemainderResidualTight_of_middleBand (largeRemainderMiddleBand_of_tight h)
+
+theorem largeRemainderCannotChangeLeadingDigits_of_middleBandTight
+    (h : LargeRemainderMiddleBandTight) : LargeRemainderCannotChangeLeadingDigits :=
+  largeRemainderCannotChangeLeadingDigits_of_middleBand
+    (largeRemainderMiddleBand_of_tight h)
+
+theorem blockValue_decimalDigits (k : ℕ) : blockValue (decimalDigits k) = k := by
+  simp [blockValue, decimalDigits, Nat.ofDigits_digits]
+
+theorem blockFactorial_decimalDigits (k : ℕ) :
+    blockFactorial (decimalDigits k) = Nat.factorial k := by
+  simp [blockFactorial, blockValue_decimalDigits]
+
+/-- Blocks of value `M - 1`, one for each full group of `digitLength (M - 1)` tail digits. -/
+def predBlocks (M t : ℕ) : List (List ℕ) :=
+  List.replicate (t / digitLength (M - 1)) (decimalDigits (M - 1))
+
+/-- Leftover blocks of value `M - 2`, one for each leftover tail digit. -/
+def leftoverBlocks (M t : ℕ) : List (List ℕ) :=
+  List.replicate (t % digitLength (M - 1)) (decimalDigits (M - 2))
+
+theorem sum_blockFactorial_replicate (n : ℕ) (b : List ℕ) :
+    ((List.replicate n b).map blockFactorial).sum = n * blockFactorial b := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    calc
+      ((List.replicate (n + 1) b).map blockFactorial).sum
+          = blockFactorial b + ((List.replicate n b).map blockFactorial).sum := by
+            simp [List.replicate_succ]
+      _ = blockFactorial b + n * blockFactorial b := by rw [ih]
+      _ = n * blockFactorial b + blockFactorial b := Nat.add_comm _ _
+      _ = (n + 1) * blockFactorial b := by rw [Nat.succ_mul, Nat.add_comm]
+
+/-- The leading factorial term of the tighter packed bound is attained by blocks of value `M - 1`. -/
+theorem leading_packed_term_attained {M t : ℕ} (_hM : 3 ≤ M) :
+    ((predBlocks M t).map blockFactorial).sum =
+      (t / digitLength (M - 1)) * Nat.factorial (M - 1) := by
+  simp [predBlocks, blockFactorial_decimalDigits]
+
+theorem leftover_packed_term_attained {M t : ℕ} (_hM : 3 ≤ M) :
+    ((leftoverBlocks M t).map blockFactorial).sum =
+      (t % digitLength (M - 1)) * Nat.factorial (M - 2) := by
+  simp [leftoverBlocks, blockFactorial_decimalDigits]
+
+/-- The tighter packed bound is attained by the packed configuration of blocks of value
+`M - 1` and leftover blocks of value `M - 2`. -/
+theorem packed_configuration_sum {M t : ℕ} (hM : 3 ≤ M) :
+    ((predBlocks M t ++ leftoverBlocks M t).map blockFactorial).sum =
+      tightPackedRemainderBound M t := by
+  simp [List.map_append, List.sum_append, leading_packed_term_attained hM,
+    leftover_packed_term_attained hM, tightPackedRemainderBound]
+
+/-- The packed configuration occupies exactly the tail length when each leftover block
+of value `M - 2` has length `1`. -/
+theorem packed_configuration_length {M t : ℕ} (_hM : 3 ≤ M)
+    (hleft : (decimalDigits (M - 2)).length = 1) :
+    ((predBlocks M t ++ leftoverBlocks M t).map List.length).sum = t := by
+  have hd : digitLength (M - 1) = (decimalDigits (M - 1)).length := rfl
+  have hpred :
+      ((predBlocks M t).map List.length).sum =
+        (t / digitLength (M - 1)) * digitLength (M - 1) := by
+    simp [predBlocks, hd, Nat.mul_comm]
+  have hlo :
+      ((leftoverBlocks M t).map List.length).sum = t % digitLength (M - 1) := by
+    simp [leftoverBlocks, hleft]
+  have hsplit : t = (t / digitLength (M - 1)) * digitLength (M - 1) +
+      t % digitLength (M - 1) := by
+    have hdpos : 0 < digitLength (M - 1) :=
+      digitLength_pos_of_ne_zero (by omega : M - 1 ≠ 0)
+    have := Nat.div_add_mod t (digitLength (M - 1))
+    rw [Nat.mul_comm]
+    exact this.symm
+  simp [List.map_append, List.sum_append, hpred, hlo]
+  omega
+
+/-- If the remainder equals the tighter packed bound, it equals the packed configuration sum. -/
+theorem remainder_eq_packed_configuration_of_eq_tight_packed {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (hM : 3 ≤ M)
+    (heq :
+      remainderSum (b :: rest) M =
+        tightPackedRemainderBound M (digitLength n - digitLength M)) :
+    remainderSum (b :: rest) M =
+      ((predBlocks M (digitLength n - digitLength M) ++
+        leftoverBlocks M (digitLength n - digitLength M)).map blockFactorial).sum := by
+  rw [heq, packed_configuration_sum hM]
+
+/-- If the remainder equals the tighter packed bound, it is at least the leading packed term. -/
+theorem remainder_eq_tight_packed_ge_leading {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (_hM : 3 ≤ M)
+    (heq :
+      remainderSum (b :: rest) M =
+        tightPackedRemainderBound M (digitLength n - digitLength M)) :
+    (digitLength n - digitLength M) / digitLength (M - 1) *
+        Nat.factorial (M - 1) ≤
+      remainderSum (b :: rest) M := by
+  rw [heq]
+  simp [tightPackedRemainderBound]
+
+/-- If the remainder equals the tighter packed bound, the leftover term is the remaining slack
+above the leading packed term. -/
+theorem remainder_eq_tight_packed_leftover {n M : ℕ} {b : List ℕ}
+    {rest : List (List ℕ)}
+    (heq :
+      remainderSum (b :: rest) M =
+        tightPackedRemainderBound M (digitLength n - digitLength M)) :
+    remainderSum (b :: rest) M -
+        ((digitLength n - digitLength M) / digitLength (M - 1)) *
+          Nat.factorial (M - 1) =
+      ((digitLength n - digitLength M) % digitLength (M - 1)) *
+        Nat.factorial (M - 2) := by
+  rw [heq]
+  simp [tightPackedRemainderBound]
+
 end A182478

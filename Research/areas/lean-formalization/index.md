@@ -21,6 +21,8 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `LargeRemainderMiddleBand` implies `LargeRemainderResidualTight`.
 - `LargeRemainderEventuallyImpossible` implies `PrefixWindowLargeRemainderBounded`.
 - A bound on the leading part of `m * M!` implies `LeadingPartBounded`.
+- `LargeRemainderMiddleBandTight` implies `LargeRemainderMiddleBand` and `LargeRemainderCannotChangeLeadingDigits`.
+- `Project/A182478/PivotClass.lean` proves `RemainingAreMiddlePivot` and names the remaining infinite-construction classes.
 
 ## Examination links
 
@@ -38,3 +40,6 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
 - 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
 - 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)
+- 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
+- 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
+- 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)

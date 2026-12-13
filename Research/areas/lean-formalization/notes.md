@@ -44,3 +44,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
 - Summary: The same file proves that `LargeRemainderEventuallyImpossible` implies `PrefixWindowLargeRemainderBounded`, and that a bound on the leading part of `m * M!` implies `LeadingPartBounded`. Neither bound is proved.
+
+## 2026-12-13 — Middle-band split
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md`
+- Summary: `Project/A182478/LargeRemainder.lean` proves the tail-length lower bound, the multiplicity bounds, and the remainder-interval comparison. `LargeRemainderMiddleBandTight` implies `LargeRemainderMiddleBand`. The tighter middle-band claim remains unproved.
+
+## 2026-12-13 — Tightness and pivot classes
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
+- Summary: `Project/A182478/LargeRemainder.lean` proves that the tighter packed bound is attained by the packed configuration. `Project/A182478/PivotClass.lean` proves `RemainingAreMiddlePivot`, finiteness of the equal-length leading-largest members, and `remainingInfiniteClass_of_infinite_seq`.

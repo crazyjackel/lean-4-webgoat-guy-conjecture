@@ -12,6 +12,8 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - The large-remainder comparison uses `Nat.ofDigits_lt_base_pow_length`, `Nat.digits_length_le_iff`, `Nat.le_div_iff_mul_le`, and `List.length_filter_le`.
 - The tighter packed bound uses `Nat.div_add_mod`, `Nat.div_mul_le_self`, `Nat.add_sub_of_le`, and `Nat.mul_factorial_pred`. The leading-value `7` argument uses `List.filter_eq_self`.
 - The uniform tail cutoffs use `Nat.mul_lt_mul_of_lt_of_le`, `Nat.mul_lt_mul_of_pos_right`, and `Nat.pow_le_pow_right`.
+- The middle-band bounds use `Nat.le_div_iff_mul_le`, `Nat.le_sub_one_of_lt`, and `max_le`.
+- The packed configuration uses `Nat.ofDigits_digits`. The infinite-class split uses finite unions and `Set.Finite.subset`.
 
 ## Examination links
 
@@ -20,3 +22,6 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
 - 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
 - 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
+- 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
+- 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
+- 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)

@@ -16,8 +16,10 @@ The short-tail cutoff, the long-tail cutoff, and the multiplicity comparison app
 
 ## Current status
 
-The cutoffs are proved. The middle-band claim is not proved. It implies `LargeRemainderEventuallyImpossible` from leading value `8`.
+The cutoffs are proved. The tail length is also at least the digit length of `M!` minus the digit length of `M`. The multiplicity is bounded by the place value, the window, and the digit length. Multiplicity at least `2` requires the place value to exceed twice `(M - 1)!`. A large remainder needs a block of value `M - 1` when the smaller factorials cannot reach the place value.
+
+These comparisons reduce the claim to `LargeRemainderMiddleBandTight`. If that claim holds, then `LargeRemainderMiddleBand` holds.
 
 ## Next check
 
-Compare a middle-band remainder with the prefix window for every leading value at least `8`, using the forced multiplicity when the place value is at most twice `(M - 1)!`.
+Prove `LargeRemainderMiddleBandTight`, comparing the remaining remainder with the blocks of value `M - 1` and the prefix window.

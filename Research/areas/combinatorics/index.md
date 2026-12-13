@@ -17,6 +17,9 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - The smaller factorials occupy only the leftover tail digits, which gives a tighter packed remainder bound.
 - For leading value `7`, a remainder at least as large as the place value cannot occur. The remaining large-remainder comparison is `LargeRemainderResidualTight`.
 - Short-tail and long-tail cutoffs apply for every leading value. The remaining comparison is `LargeRemainderMiddleBand`.
+- The tail length of a leading-value witness is at least the digit length of `M!` minus the digit length of `M`. The remaining middle-band comparison is `LargeRemainderMiddleBandTight`.
+- The tighter packed bound is attained by the packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2`.
+- A member outside the leading-largest and trailing-largest classes has a middle-pivot witness. The equal-length leading-largest members are finite.
 
 ## Examination links
 
@@ -32,3 +35,6 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
 - 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
 - 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)
+- 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
+- 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
+- 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)

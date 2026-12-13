@@ -39,3 +39,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
 - Summary: If large remainders cannot occur from some leading value onward, the large-remainder side of the longer-than-block case is bounded. The middle-band claim remains the uniform gap.
+
+## 2026-12-13 — Middle-band bounds
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md`
+- Summary: A leading-value witness has tail length at least the digit length of `M!` minus the digit length of `M`. A large remainder bounds the multiplicity and places the remainder in an interval between the place value and the tighter packed bound. The remaining comparison is `LargeRemainderMiddleBandTight`.
+
+## 2026-12-13 — Packed remainder tightness
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md`
+- Summary: The tighter packed bound is attained by `t / d` blocks of value `M - 1` and leftover blocks of value `M - 2`. Equality with the bound leaves the leftover term as the remaining slack above the leading packed term.
+
+## 2026-12-13 — Pivot classification
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
+- Summary: A maximal block is leading, trailing, or interior. Members outside both edge classes have a middle pivot. The classes that could still be infinite are the longer leading-largest members, the trailing-largest members that are not leading-largest, and the middle-pivot members outside both edge classes.

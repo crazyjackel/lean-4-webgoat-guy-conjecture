@@ -4,7 +4,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
-- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value
+- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value, and name the classes that could still be infinite
 - [2026-12-13T1633-leading-value](sessions/2026-12-13T1633-leading-value/summary.md) — attempt to bound the leading block value
 - [2026-12-13T1615-leading-largest](sessions/2026-12-13T1615-leading-largest/summary.md) — prove or split leading-largest finiteness
 - [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
@@ -34,7 +34,9 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Large remainder impossible](ideas/large-remainder-impossible.md)
 - [Large remainder residual](ideas/large-remainder-residual.md)
 - [Large remainder middle band](ideas/large-remainder-middle-band.md)
+- [Large remainder middle-band tight](ideas/large-remainder-middle-band-tight.md)
 - [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
+- [Remaining infinite class](ideas/remaining-infinite-class.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)
 - [Pivot tree of second pivots](ideas/pivot-tree.md)

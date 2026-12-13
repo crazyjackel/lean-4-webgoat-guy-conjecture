@@ -12,8 +12,9 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - Each fixed leading-value slice of the leading-largest class is finite. Boundedness of the leading block value would make that class finite.
 - Leading value `0` cannot occur. If the whole digit string is the leading block, the leading value is `1` or `2`.
 - The prefix window gives `n / 10^(D - L) = M` for a leading-largest witness with leading value `M`.
-- A remainder at least as large as the trailing place value cannot occur for leading values `2` through `7`. The remaining large-remainder comparison is `LargeRemainderMiddleBand`.
+- A remainder at least as large as the trailing place value cannot occur for leading values `2` through `7`. The remaining large-remainder comparison is `LargeRemainderMiddleBandTight`.
 - The prefix-window bound on the leading value follows from `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`. The current proved facts do not establish that bound.
+- If A182478 is infinite, one of the remaining construction classes is infinite: longer leading-largest members, trailing-largest members that are not leading-largest, or middle-pivot members outside both edge classes.
 
 ## Examination links
 
@@ -29,3 +30,5 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
 - 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
 - 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)
+- 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
+- 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)

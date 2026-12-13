@@ -18,8 +18,8 @@ The tail-length bound already excludes leading values `2` through `6`. The packe
 
 The tighter packed bound charges smaller factorials only against the leftover tail digits. Leading value `7` is closed. The remaining cases are `LargeRemainderResidualTight`, for leading values at least `8`.
 
-Uniform short-tail and long-tail cutoffs, together with the multiplicity comparison, reduce that claim to `LargeRemainderMiddleBand`. If the middle-band claim holds, then `LargeRemainderResidualTight` holds.
+Uniform cutoffs reduce that claim to `LargeRemainderMiddleBand`. The tail-length lower bound, the multiplicity bounds, and the remainder interval reduce the middle band to `LargeRemainderMiddleBandTight`.
 
 ## Next check
 
-Prove `LargeRemainderMiddleBand`, comparing the middle-band remainder with the prefix window for every leading value at least `8`.
+Prove `LargeRemainderMiddleBandTight`, comparing the remaining remainder with the blocks of value `M - 1` and the prefix window.

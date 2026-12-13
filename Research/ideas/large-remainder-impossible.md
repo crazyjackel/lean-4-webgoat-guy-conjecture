@@ -18,8 +18,8 @@ If the remainder is smaller than the place value, the leading value is the leadi
 
 The remainder is at most the tail length times `(M - 1)!`. That bound excludes large remainders for leading values `2` through `6`. For leading values at least `3`, the remainder is also at most the packed bound from blocks of value `M - 1`.
 
-The claim is not proved. It follows from `LargeRemainderResidual`, from `LargeRemainderResidualTight`, and from `LargeRemainderMiddleBand`. Leading value `7` is excluded, and the remaining cases have leading value at least `8` and lie in the middle tail band.
+The claim is not proved. It follows from `LargeRemainderResidual`, from `LargeRemainderResidualTight`, from `LargeRemainderMiddleBand`, and from `LargeRemainderMiddleBandTight`. Leading value `7` is excluded, and the remaining cases have leading value at least `8` and lie in the middle tail band.
 
 ## Next check
 
-Prove or refute `LargeRemainderMiddleBand`.
+Prove or refute `LargeRemainderMiddleBandTight`.

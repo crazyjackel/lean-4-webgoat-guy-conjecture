@@ -19,3 +19,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`
 - Summary: `Nat.mul_lt_mul_of_lt_of_le` compares a product with a product of powers of `10`. `Nat.pow_le_pow_right` then compares those powers when the exponents are ordered.
+
+## 2026-12-13 — Division bounds for multiplicity
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md`
+- Summary: `Nat.le_div_iff_mul_le` turns a product bound into a quotient bound. `Nat.le_sub_one_of_lt` turns a strict upper bound into a bound by the predecessor. `max_le` compares the larger of two lower bounds with the remainder.
+
+## 2026-12-13 — Canonical digits and finite differences
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md`
+- Summary: `Nat.ofDigits_digits` shows that the canonical decimal digits of `k` recover `k`. `List.replicate` then builds the packed configuration whose factorial sum equals the tighter packed bound. `Set.Finite.subset` and finite unions show that an infinite set minus a finite set stays infinite.

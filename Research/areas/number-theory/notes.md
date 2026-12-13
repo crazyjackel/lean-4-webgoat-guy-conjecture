@@ -39,3 +39,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
 - Summary: If large remainders cannot occur from some leading value onward, the large-remainder side is bounded. If the leading part of `m * M!` is bounded on the small-remainder side, then `LeadingPartBounded` holds. Neither bound is proved.
+
+## 2026-12-13 — Middle-band interval
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md`
+- Summary: A middle-band remainder lies between the place value and the tighter packed bound, and also above the forced window difference. If the lower end of that interval exceeds the packed bound, no such witness exists. The remaining comparison is `LargeRemainderMiddleBandTight`.
+
+## 2026-12-13 — Remaining infinite class
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
+- Summary: If A182478 is infinite, then the longer leading-largest members, the trailing-largest members that are not leading-largest, or the middle-pivot members outside both edge classes are infinite. The equal-length leading-largest members are finite.

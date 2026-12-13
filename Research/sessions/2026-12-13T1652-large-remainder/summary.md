@@ -8,6 +8,9 @@
 - [04: Prefix-window bound on the leading value](examinations/04-prefix-window-bound.md) — the longer-than-block bound follows from the small-remainder and large-remainder bounds, and it is not established by the current proved facts
 - [05: Uniform residual cutoffs](examinations/05-uniform-residual-cutoffs.md) — short-tail, long-tail, and multiplicity comparisons apply for every leading value, and the remaining claim is `LargeRemainderMiddleBand`
 - [06: Uniform fallback for the leading-value bound](examinations/06-uniform-leading-value-fallback.md) — eventual exclusion of large remainders bounds the large-remainder side, and the leading-part bound follows from a bound on the leading part of `m * M!`
+- [07: Middle-band hunt](examinations/07-middle-band-hunt.md) — the tail-length lower bound, the multiplicity bounds, and the remainder interval reduce the middle band to `LargeRemainderMiddleBandTight`
+- [08: Tightness of the tighter packed remainder bound](examinations/08-remainder-tightness.md) — the tighter packed bound is attained by the packed configuration, and equality with the bound leaves the leftover term as the remaining slack
+- [09: Remaining classes that could be infinite](examinations/09-remaining-infinite-class.md) — `RemainingAreMiddlePivot` is proved, and an infinite sequence forces one of the named remaining classes to be infinite
 
 ## Areas touched
 
@@ -23,14 +26,19 @@
 - Large remainder impossible
 - Large remainder residual
 - Large remainder middle band
+- Large remainder middle-band tight
+- Remaining infinite class
+- Middle-pivot remainder
 - Prefix window bound
 - Prefix-window large remainder bound
 - Leading part bounded
 
 ## Carry forward
 
-- `LargeRemainderCannotChangeLeadingDigits` follows from `LargeRemainderMiddleBand`.
-- A residual large remainder has tail length between the short-tail cutoff and the long-tail cutoff.
-- If the place value is at most twice `(M - 1)!`, a large remainder forces multiplicity one.
-- `PrefixWindowBoundsLeadingValue` follows from `LeadingPartBounded` and `LargeRemainderEventuallyImpossible`.
+- `LargeRemainderCannotChangeLeadingDigits` follows from `LargeRemainderMiddleBandTight`.
+- A leading-value witness has tail length at least the digit length of `M!` minus the digit length of `M`.
+- A large remainder bounds the multiplicity by the place value, the window, and the digit length.
+- Multiplicity at least `2` requires the place value to exceed twice `(M - 1)!`.
 - `LeadingValueBounded` and `LeadingLargestFinite` remain open.
+- The tighter packed bound is attained by the packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2`.
+- If `seq` is infinite, then the longer leading-largest members, the trailing-largest members that are not leading-largest, or the middle-pivot members outside both edge classes are infinite.
