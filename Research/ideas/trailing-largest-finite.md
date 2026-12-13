@@ -1,6 +1,6 @@
 # Idea: Trailing-largest members are finite
 
-- Status: inbox
+- Status: active
 - Areas: combinatorics, number-theory
 - Origin: `Research/sessions/2026-12-13T1102-a182478/examinations/02-pivot-statements.md`
 
@@ -12,6 +12,12 @@ Only finitely many A182478 members have a witnessing truncation whose trailing b
 
 Together with leading-largest finiteness, this isolates middle-pivot members.
 
+## Current reduction
+
+Each fixed trailing-value slice is finite. If the trailing block value is bounded, the class is a finite union of those slices. Trailing values `0` and `1` give finite slices. The remaining gap is `TrailingValueBounded`.
+
+The trailing value equals `n % 10^L`. Factorials of values at least `5` vanish modulo `10`, and the surviving factorial sum determines the trailing residue. If those modular constraints bound the trailing value, then `TrailingValueBounded` holds.
+
 ## Next check
 
-Use modular constraints on the trailing digits and bound the truncation space for a fixed largest trailing factorial.
+Use the surviving factorial sum to bound the trailing value, then apply `trailingLargestFinite_of_trailingValueBounded`.

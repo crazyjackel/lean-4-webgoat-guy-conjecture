@@ -54,3 +54,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
 - Summary: A maximal block is leading, trailing, or interior. Members outside both edge classes have a middle pivot. The classes that could still be infinite are the longer leading-largest members, the trailing-largest members that are not leading-largest, and the middle-pivot members outside both edge classes.
+
+## 2026-12-13 — Trailing-largest slices
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md`
+- Summary: A trailing-largest witness with trailing value `T` has sum at most the digit length times `T!`. Each fixed trailing-value slice is therefore finite. Trailing values `0` and `1` give finite slices. The remaining gap is a bound on the trailing value.

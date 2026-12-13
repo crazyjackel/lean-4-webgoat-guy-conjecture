@@ -11,6 +11,8 @@
 - [07: Middle-band hunt](examinations/07-middle-band-hunt.md) — the tail-length lower bound, the multiplicity bounds, and the remainder interval reduce the middle band to `LargeRemainderMiddleBandTight`
 - [08: Tightness of the tighter packed remainder bound](examinations/08-remainder-tightness.md) — the tighter packed bound is attained by the packed configuration, and equality with the bound leaves the leftover term as the remaining slack
 - [09: Remaining classes that could be infinite](examinations/09-remaining-infinite-class.md) — `RemainingAreMiddlePivot` is proved, and an infinite sequence forces one of the named remaining classes to be infinite
+- [10: Trailing-largest finiteness reduction](examinations/10-trailing-largest-reduction.md) — each fixed trailing-value slice is finite, and `TrailingValueBounded` implies `TrailingLargestFinite`
+- [11: Trailing digits and factorial modularity](examinations/11-trailing-modular-constraints.md) — the trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue
 
 ## Areas touched
 
@@ -28,6 +30,9 @@
 - Large remainder middle band
 - Large remainder middle-band tight
 - Remaining infinite class
+- Trailing-largest members are finite
+- Trailing value bounded
+- Trailing modular bound
 - Middle-pivot remainder
 - Prefix window bound
 - Prefix-window large remainder bound
@@ -42,3 +47,5 @@
 - `LeadingValueBounded` and `LeadingLargestFinite` remain open.
 - The tighter packed bound is attained by the packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2`.
 - If `seq` is infinite, then the longer leading-largest members, the trailing-largest members that are not leading-largest, or the middle-pivot members outside both edge classes are infinite.
+- `TrailingLargestFinite` follows from `TrailingValueBounded`. The trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue.
+- `TrailingValueBounded` and `TrailingModularBound` remain open.

@@ -11,3 +11,4 @@
 - Advance the large-remainder comparison with inequalities that apply to every leading value at least `8`, and keep a uniform bound if the residual does not close.
 - Narrow `LargeRemainderMiddleBand` with comparisons that hold for every leading value at least `8`.
 - Show how tight the current remainder bounds are, and name the classes that could still support an infinite construction.
+- Work on trailing-largest finiteness, using modular constraints on the trailing digits and modularity interactions with factorials.

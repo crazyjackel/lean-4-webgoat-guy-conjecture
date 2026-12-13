@@ -49,3 +49,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
 - Summary: If A182478 is infinite, then the longer leading-largest members, the trailing-largest members that are not leading-largest, or the middle-pivot members outside both edge classes are infinite. The equal-length leading-largest members are finite.
+
+## 2026-12-13 — Trailing-largest slices
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md`
+- Summary: Members with a fixed trailing block value and a trailing-largest witness form a finite set. The trailing-largest class is finite if those trailing values are bounded.
+
+## 2026-12-13 — Trailing modular constraints
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
+- Summary: A trailing block of length `L` has value `n % 10^L`. The last digit of a member equals the sum of the factorials of blocks with value less than `5`, modulo `10`. The surviving factorial sum determines the trailing residue modulo `10^m`.

@@ -20,6 +20,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - The tail length of a leading-value witness is at least the digit length of `M!` minus the digit length of `M`. The remaining middle-band comparison is `LargeRemainderMiddleBandTight`.
 - The tighter packed bound is attained by the packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2`.
 - A member outside the leading-largest and trailing-largest classes has a middle-pivot witness. The equal-length leading-largest members are finite.
+- Each fixed trailing-value slice is finite. Trailing-largest finiteness follows if the trailing block value is bounded.
 
 ## Examination links
 
@@ -38,3 +39,4 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
 - 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
 - 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)
+- 2026-12-13T1652-large-remainder / [10: Trailing-largest finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md)

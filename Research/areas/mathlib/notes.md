@@ -29,3 +29,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md`
 - Summary: `Nat.ofDigits_digits` shows that the canonical decimal digits of `k` recover `k`. `List.replicate` then builds the packed configuration whose factorial sum equals the tighter packed bound. `Set.Finite.subset` and finite unions show that an infinite set minus a finite set stays infinite.
+
+## 2026-12-13 — Trailing digits and factorial divisibility
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
+- Summary: `Nat.self_mod_pow_eq_ofDigits_take` identifies `n % 10^L` with the least significant `L` digits. `Nat.dvd_factorial` and `Nat.factorial_dvd_factorial` show that factorials of large enough values are divisible by powers of `10`. `Nat.mod_mod_of_dvd` compares residues modulo a divisor of a power of `10`.

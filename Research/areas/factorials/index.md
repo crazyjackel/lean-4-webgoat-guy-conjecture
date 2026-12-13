@@ -21,6 +21,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - Multiplicity at least `2` can occur with a large remainder only when the place value is larger than twice `(M - 1)!`.
 - If the smaller factorials cannot reach the place value, a large remainder needs a block of value `M - 1`.
 - The packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2` attains the tighter packed bound.
+- Factorials of values at least `5` are divisible by `10`, and factorials of values at least `10` are divisible by `100`. Divisibility by a power of `10` passes to every larger factorial.
 
 ## Examination links
 
@@ -37,3 +38,4 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)
 - 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
 - 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
+- 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)

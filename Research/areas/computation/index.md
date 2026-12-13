@@ -10,6 +10,7 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - `145` is recorded as a trailing-largest example.
 - A bounded search of feasible prefix windows found the leading-largest witness `2`, and no leading-largest witnesses for leading values `3` through `10`. This is computational evidence only.
 - A bounded check of residual windows suggested that the tighter packed bound falls below the place value for some tail lengths, and that the window lower bound exceeds the packed bound for some multiplicities. That check is planning evidence only. The Lean proof does not depend on it.
+- For `145`, the trailing block is `[5]`, and the last digit `5` matches `(1! + 4!) % 10`. This is computational evidence only.
 
 ## Examination links
 
@@ -17,3 +18,4 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-13T1102-a182478 / [03: Known A182478 examples](../../sessions/2026-12-13T1102-a182478/examinations/03-known-examples.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
 - 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
+- 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)

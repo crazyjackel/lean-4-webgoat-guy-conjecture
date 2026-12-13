@@ -14,6 +14,7 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - The uniform tail cutoffs use `Nat.mul_lt_mul_of_lt_of_le`, `Nat.mul_lt_mul_of_pos_right`, and `Nat.pow_le_pow_right`.
 - The middle-band bounds use `Nat.le_div_iff_mul_le`, `Nat.le_sub_one_of_lt`, and `max_le`.
 - The packed configuration uses `Nat.ofDigits_digits`. The infinite-class split uses finite unions and `Set.Finite.subset`.
+- Trailing digits use `Nat.self_mod_pow_eq_ofDigits_take` and `Nat.mod_mod_of_dvd`. Factorial modularity uses `Nat.dvd_factorial` and `Nat.factorial_dvd_factorial`.
 
 ## Examination links
 
@@ -25,3 +26,4 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [07: Middle-band hunt](../../sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md)
 - 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
 - 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)
+- 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)

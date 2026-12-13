@@ -39,3 +39,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md`
 - Summary: Blocks of value `M - 1` contribute `(M - 1)!` each, and leftover blocks of value `M - 2` contribute `(M - 2)!` each. Their packed configuration sums to the tighter packed bound.
+
+## 2026-12-13 — Factorial residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
+- Summary: Factorials of values at least `5` end in `0`. Factorials of values at least `10` end in `00`. The last digits of `0!` through `4!` are `1`, `1`, `2`, `6`, and `4`. A factorial divisible by a power of `10` contributes nothing to the corresponding residue of the truncation sum.

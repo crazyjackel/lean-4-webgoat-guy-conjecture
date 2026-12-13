@@ -14,3 +14,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`
 - Summary: A bounded check of residual windows suggested that the tighter packed bound and the forced remainder comparison exclude some cases and leave others open, including leading value `7` with tail length `3` and multiplicity `1`. The Lean proof of the leading-value `7` exclusion does not depend on that check.
+
+## 2026-12-13 — Trailing residue of 145
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
+- Summary: For `145`, the trailing block is `[5]`, and the last digit `5` matches `(1! + 4!) % 10`. This is computational evidence only.

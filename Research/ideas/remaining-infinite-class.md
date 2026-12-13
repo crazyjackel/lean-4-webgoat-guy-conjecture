@@ -16,4 +16,4 @@ This names the classes that could still support an infinite construction. The lo
 
 ## Next check
 
-Decide whether the longer leading-largest members, the trailing-largest members outside the leading-largest class, or the middle-pivot members outside both edge classes are finite.
+Decide whether the longer leading-largest members, the trailing-largest members outside the leading-largest class, or the middle-pivot members outside both edge classes are finite. The trailing-largest class is finite if the trailing block value is bounded.

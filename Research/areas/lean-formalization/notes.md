@@ -54,3 +54,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`
 - Summary: `Project/A182478/LargeRemainder.lean` proves that the tighter packed bound is attained by the packed configuration. `Project/A182478/PivotClass.lean` proves `RemainingAreMiddlePivot`, finiteness of the equal-length leading-largest members, and `remainingInfiniteClass_of_infinite_seq`.
+
+## 2026-12-13 — Trailing-largest reduction
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md`
+- Summary: `Project/A182478/TrailingLargest.lean` proves that each `TrailingLargestWithValue T` is finite and that `TrailingValueBounded` implies `TrailingLargestFinite`. It also proves `InfiniteRemainder`.
+
+## 2026-12-13 — Trailing modular lemmas
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
+- Summary: The same file proves that a trailing block value equals `n % 10^L`, and that the surviving factorial sum determines the trailing residue. `TrailingModularBound` implies `TrailingValueBounded`.
