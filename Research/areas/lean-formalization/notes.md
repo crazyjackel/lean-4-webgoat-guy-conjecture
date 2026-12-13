@@ -19,3 +19,8 @@
 
 - Source: `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`
 - Summary: `Project/A182478/LeadingValue.lean` proves that leading value `0` is impossible, that the leading block is canonical, and that the prefix window and quadratic digit-length bound hold. `LeadingValueBounded` is not proved. The remaining claims are `PrefixWindowBoundsLeadingValue`, `LargeRemainderCannotChangeLeadingDigits`, and `LeadingPartBounded`.
+
+## 2026-12-13 — Large remainder split
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
+- Summary: `Project/A182478/LargeRemainder.lean` proves that large remainders cannot occur for leading values `2` through `6`, and that `LargeRemainderResidual` implies `LargeRemainderCannotChangeLeadingDigits`. The residual claim remains unproved.

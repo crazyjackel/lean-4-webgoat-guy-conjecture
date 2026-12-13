@@ -4,6 +4,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value
 - [2026-12-13T1633-leading-value](sessions/2026-12-13T1633-leading-value/summary.md) — attempt to bound the leading block value
 - [2026-12-13T1615-leading-largest](sessions/2026-12-13T1615-leading-largest/summary.md) — prove or split leading-largest finiteness
 - [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
@@ -30,6 +31,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Prefix window bound](ideas/prefix-window-leading-value.md)
 - [Leading part bounded](ideas/leading-part-bounded.md)
 - [Large remainder impossible](ideas/large-remainder-impossible.md)
+- [Large remainder residual](ideas/large-remainder-residual.md)
 - [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)

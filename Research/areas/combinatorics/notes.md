@@ -14,3 +14,8 @@
 
 - Source: `Research/sessions/2026-12-13T1633-leading-value/examinations/01-leading-prefix.md`
 - Summary: A positive leading block starts with a nonzero digit and equals the canonical decimal digits of its value. The leading block length is therefore the digit length of that value, and the remaining digits form the tail of the prefix window.
+
+## 2026-12-13 — Tail remainder blocks
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
+- Summary: Remainder blocks lie in the tail of a leading-largest witness. Their factorials are bounded by the tail length times `(M - 1)!`, and more tightly by packing blocks of value `M - 1`. The remaining large-remainder comparison is `LargeRemainderResidual`.

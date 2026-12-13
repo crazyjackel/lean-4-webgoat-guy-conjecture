@@ -13,6 +13,8 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `LeadingValueBounded` and `LargeRemainderImpossible` remain named `Prop`s.
 - `Project/A182478/LeadingValue.lean` proves the prefix window and the quadratic digit-length bound.
 - The remaining leading-value gap is recorded as `PrefixWindowBoundsLeadingValue`, `LargeRemainderCannotChangeLeadingDigits`, and `LeadingPartBounded`.
+- `Project/A182478/LargeRemainder.lean` proves the tail-length remainder bound and the large-remainder exclusion for leading values `2` through `6`.
+- `LargeRemainderCannotChangeLeadingDigits` follows from `LargeRemainderResidual`.
 
 ## Examination links
 
@@ -24,3 +26,5 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1615-leading-largest / [02: Remaining leading-largest conjectures](../../sessions/2026-12-13T1615-leading-largest/examinations/02-remaining-conjectures.md)
 - 2026-12-13T1633-leading-value / [01: Leading block prefix and digit length](../../sessions/2026-12-13T1633-leading-value/examinations/01-leading-prefix.md)
 - 2026-12-13T1633-leading-value / [02: Leading-value bound attempt](../../sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md)
+- 2026-12-13T1652-large-remainder / [01: Tail-length remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md)
+- 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)

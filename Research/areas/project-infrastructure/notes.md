@@ -9,3 +9,8 @@
 
 - Source: `Research/sessions/2026-12-13T1054-skill-verify/examinations/01-skill-layout.md`
 - Summary: The researcher skill, session helper, and seeded Research layout can store examination notes for later recall.
+
+## 2026-12-13 — Large remainder module
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
+- Summary: `Project/A182478/LargeRemainder.lean` is imported from `Project.lean` after `just mk-all`. `just check` builds the project with that module.

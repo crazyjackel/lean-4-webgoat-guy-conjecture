@@ -14,6 +14,12 @@ In Lean this is `LargeRemainderCannotChangeLeadingDigits`. The earlier implicati
 
 If the remainder is smaller than the place value, the leading value is the leading part of `m * M!` or one more. The current upper bound `R ≤ D * (M - 1)!` can exceed `M! / (M + 1)`, so it does not force the remainder below the place value.
 
+## Current status
+
+The remainder is at most the tail length times `(M - 1)!`. That bound excludes large remainders for leading values `2` through `6`. For leading values at least `3`, the remainder is also at most the packed bound from blocks of value `M - 1`.
+
+The claim is not proved. It follows from `LargeRemainderResidual`.
+
 ## Next check
 
-Compare the actual remainder with `10^(D - L)` more carefully than the crude bound `D * (M - 1)!`.
+Prove or refute `LargeRemainderResidual`.
