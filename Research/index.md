@@ -4,7 +4,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
-- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value, and reduce trailing-largest finiteness to a trailing-value bound
+- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value, reduce trailing-largest finiteness to a trailing-value bound, and link the two edge classes
 - [2026-12-13T1633-leading-value](sessions/2026-12-13T1633-leading-value/summary.md) — attempt to bound the leading block value
 - [2026-12-13T1615-leading-largest](sessions/2026-12-13T1615-leading-largest/summary.md) — prove or split leading-largest finiteness
 - [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
@@ -41,5 +41,6 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Trailing surviving-sum cases](ideas/trailing-surviving-sum.md)
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
 - [Remaining infinite class](ideas/remaining-infinite-class.md)
+- [Edge finiteness link](ideas/edge-finiteness-link.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)
 - [Pivot tree of second pivots](ideas/pivot-tree.md)

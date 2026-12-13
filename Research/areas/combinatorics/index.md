@@ -22,6 +22,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - A member outside the leading-largest and trailing-largest classes has a middle-pivot witness. The equal-length leading-largest members are finite.
 - Each fixed trailing-value slice is finite. Trailing-largest finiteness follows if the trailing block value is bounded.
 - A single-block trailing-largest witness has trailing value at most `2`. The surviving factorial sum is at most the number of surviving blocks times `(5 * m - 1)!`.
+- Block-order reversal swaps the two edge predicates. Palindromic witnesses with digit-palindromic blocks transfer between the edge classes. Single-block members belong to both classes.
 
 ## Examination links
 
@@ -43,3 +44,4 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1652-large-remainder / [10: Trailing-largest finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)
+- 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)

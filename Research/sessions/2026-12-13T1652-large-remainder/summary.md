@@ -15,6 +15,8 @@
 - [11: Trailing digits and factorial modularity](examinations/11-trailing-modular-constraints.md) — the trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue
 - [12: Trailing-value reconstruction from the surviving sum](examinations/12-trailing-modular-reconstruction.md) — for trailing value at least `5`, the trailing value is recovered from the surviving factorial sum
 - [13: Remaining surviving-sum cases](examinations/13-trailing-surviving-sum-cases.md) — a bound on the surviving-sum cases implies `TrailingModularBound`
+- [14: Reversal transfer between the edge classes](examinations/14-edge-reversal-transfer.md) — block reversal swaps the two largest-block predicates, and palindromic digit-palindrome witnesses transfer between the edge classes
+- [15: Edge-finiteness equivalence](examinations/15-edge-finiteness-equivalence.md) — both edge classes share the last-digit and last-two-digit residues, and `EdgeFinitenessEquivalent` remains a named claim
 
 ## Areas touched
 
@@ -36,6 +38,7 @@
 - Trailing value bounded
 - Trailing modular bound
 - Trailing surviving-sum cases
+- Edge finiteness link
 - Middle-pivot remainder
 - Prefix window bound
 - Prefix-window large remainder bound
@@ -54,3 +57,7 @@
 - `TrailingValueBounded` and `TrailingModularBound` remain open.
 - For trailing value at least `5`, the trailing value equals the surviving sum when that sum is below `10^(digitLength T)`.
 - `TrailingSurvivingSumBelowModulus`, `TrailingSurvivingSumBounded`, and `TrailingSurvivingSumLarge` remain open.
+- Block-order reversal preserves the factorial sum and swaps leading-largest witnesses with trailing-largest witnesses. Digit reversal changes the number unless the digits form a palindrome.
+- Palindromic witnesses whose blocks are digit palindromes transfer between the edge classes. Single-block members belong to both classes and equal `1` or `2`.
+- Both edge classes share the last-digit residue from blocks of value less than `5`, and the last-two-digit residue from blocks of value less than `10`.
+- `EdgeFinitenessEquivalent` and `PalindromicEdgeTransfer` remain open. `LeadingLargestFinite` and `TrailingLargestFinite` remain open.

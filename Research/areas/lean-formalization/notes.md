@@ -1,5 +1,10 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Edge link module
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
+- Summary: `Project/A182478/EdgeLink.lean` proves the reversal transfer and names `EdgeFinitenessEquivalent` and `PalindromicEdgeTransfer`.
+
 ## 2026-12-13 — Empty starting library
 
 - Source: `Research/sessions/2026-12-13T1054-skill-setup/examinations/01-project-state.md`

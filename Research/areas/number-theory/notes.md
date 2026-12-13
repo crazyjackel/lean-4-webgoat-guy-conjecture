@@ -1,5 +1,10 @@
 # Notes: number-theory
 
+## 2026-12-13 — Edge finiteness link
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
+- Summary: Both edge classes share the last-digit residue from blocks of value less than `5` and the last-two-digit residue from blocks of value less than `10`. `EdgeFinitenessEquivalent` names the claim that the two finiteness statements are equivalent, and that claim remains open.
+
 ## 2026-12-13 — Finite or infinite
 
 - Source: `Research/sessions/2026-12-13T1102-a182478/examinations/01-a182478-encoding.md`

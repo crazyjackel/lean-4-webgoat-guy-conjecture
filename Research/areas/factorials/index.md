@@ -23,6 +23,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - The packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2` attains the tighter packed bound.
 - Factorials of values at least `5` are divisible by `10`, and factorials of values at least `10` are divisible by `100`. Divisibility by a power of `10` passes to every larger factorial.
 - For `T ≥ 5`, `10^(digitLength T)` divides `T!`. A surviving block for modulus `10^m` has value less than `5 * m`.
+- Both edge classes share the last-digit residue from blocks of value less than `5`, and the last-two-digit residue from blocks of value less than `10`.
 
 ## Examination links
 
@@ -41,3 +42,4 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1652-large-remainder / [08: Tightness of the tighter packed remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md)
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
+- 2026-12-13T1652-large-remainder / [15: Edge-finiteness equivalence](../../sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md)

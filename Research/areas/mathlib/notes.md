@@ -39,3 +39,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
 - Summary: `Nat.factorial_eq_prod_range_add_one` writes `T!` as the product of `1` through `T`. `Finset.prod_image` and `Finset.prod_dvd_prod_of_subset` then show that the product of the first `d` multiples of `p` divides `T!` when `p * d ≤ T`. `Nat.Coprime.pow` combines the powers of `2` and `5`.
+
+## 2026-12-13 — Digit reversal and reversed blocks
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`
+- Summary: `Nat.digits_ofDigits` recovers the digits of a reversed representation when the last digit is nonzero. `Nat.digits_def'` identifies the last digit with the residue modulo `10`. `Nat.ofDigits_append_zero` and `Nat.ofDigits_lt_base_pow_length` show that a trailing zero makes the reversed value smaller than the original number. `List.map_reverse` and `List.dropLast_append_getLast` describe the reversed blocks.

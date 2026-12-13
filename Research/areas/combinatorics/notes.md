@@ -1,5 +1,10 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Edge reversal
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`
+- Summary: Reversing the block order preserves the factorial sum and swaps leading-largest witnesses with trailing-largest witnesses. Palindromic witnesses whose blocks are digit palindromes transfer between the two edge classes. Single-block members belong to both classes and equal `1` or `2`.
+
 ## 2026-12-13 — Block partitions
 
 - Source: `Research/sessions/2026-12-13T1054-skill-setup/examinations/02-a182478-target.md`

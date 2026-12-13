@@ -26,6 +26,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `Project/A182478/TrailingLargest.lean` proves fixed-trailing-value finiteness and the implication from `TrailingValueBounded` to `TrailingLargestFinite`.
 - `TrailingValueBounded` and `TrailingModularBound` remain named `Prop`s.
 - For trailing value at least `5`, the trailing value is recovered from the surviving factorial sum. The remaining claims are `TrailingSurvivingSumBelowModulus`, `TrailingSurvivingSumBounded`, and `TrailingSurvivingSumLarge`.
+- `Project/A182478/EdgeLink.lean` proves the reversal transfer between the edge classes. `EdgeFinitenessEquivalent` and `PalindromicEdgeTransfer` remain named `Prop`s.
 
 ## Examination links
 
@@ -50,3 +51,5 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)
+- 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
+- 2026-12-13T1652-large-remainder / [15: Edge-finiteness equivalence](../../sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md)

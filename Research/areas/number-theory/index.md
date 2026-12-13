@@ -17,6 +17,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - If A182478 is infinite, one of the remaining construction classes is infinite: longer leading-largest members, trailing-largest members that are not leading-largest, or middle-pivot members outside both edge classes.
 - Each fixed trailing-value slice is finite. The trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue.
 - For trailing value at least `5`, the trailing value equals the surviving sum when that sum is below `10^(digitLength T)`. The remaining gap is a bound on that sum.
+- Both edge classes share the last-digit residue from blocks of value less than `5` and the last-two-digit residue from blocks of value less than `10`. `EdgeFinitenessEquivalent` remains open.
 
 ## Examination links
 
@@ -38,3 +39,5 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)
+- 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
+- 2026-12-13T1652-large-remainder / [15: Edge-finiteness equivalence](../../sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md)

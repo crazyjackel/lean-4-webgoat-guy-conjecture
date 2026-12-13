@@ -1,5 +1,10 @@
 # Notes: factorials
 
+## 2026-12-13 — Shared factorial residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
+- Summary: Factorials of values at least `5` vanish modulo `10`, and factorials of values at least `10` vanish modulo `100`. Both edge classes therefore share the last-digit residue of the small-factorial sum and the last-two-digit residue of the factorials of blocks with value less than `10`.
+
 ## 2026-12-13 — Growth and multiples
 
 - Source: `Research/sessions/2026-12-13T1102-a182478/examinations/02-pivot-statements.md`

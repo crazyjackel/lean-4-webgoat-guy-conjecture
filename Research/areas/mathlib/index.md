@@ -16,6 +16,7 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - The packed configuration uses `Nat.ofDigits_digits`. The infinite-class split uses finite unions and `Set.Finite.subset`.
 - Trailing digits use `Nat.self_mod_pow_eq_ofDigits_take` and `Nat.mod_mod_of_dvd`. Factorial modularity uses `Nat.dvd_factorial` and `Nat.factorial_dvd_factorial`.
 - The divisibility of `T!` by `10^d` uses `Nat.factorial_eq_prod_range_add_one`, `Finset.prod_image`, and `Finset.prod_dvd_prod_of_subset`.
+- Digit reversal uses `Nat.digits_ofDigits`, `Nat.digits_def'`, `Nat.ofDigits_append_zero`, and `Nat.ofDigits_lt_base_pow_length`.
 
 ## Examination links
 
@@ -29,3 +30,4 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
+- 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)

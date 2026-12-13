@@ -16,5 +16,6 @@
 - [Trailing surviving-sum cases](trailing-surviving-sum.md) — active — the surviving sum determines the trailing value, and the remaining gap is a bound on that sum
 - [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
 - [Remaining infinite class](remaining-infinite-class.md) — active — longer leading-largest members, trailing-largest members outside the leading-largest class, and middle-pivot members outside both edge classes
+- [Edge finiteness link](edge-finiteness-link.md) — active — reversal and shared residues link the two edge classes, and `EdgeFinitenessEquivalent` remains open
 - [Centered pivot construction](centered-pivot-construction.md) — inbox — study largest blocks in the exact center
 - [Pivot tree of second pivots](pivot-tree.md) — inbox — build a tree from second pivots in the side sets
