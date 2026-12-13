@@ -14,6 +14,9 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - A leading-largest witness with leading value `M ≥ 1` has digit length at most `2 * M^2 + 2`.
 - Remainder blocks lie in the tail, so the remainder is at most the tail length times `(M - 1)!` when the leading value is at least `2`.
 - Blocks of value `M - 1` occupy at least `digitLength (M - 1)` digits, which gives a packed remainder bound.
+- The smaller factorials occupy only the leftover tail digits, which gives a tighter packed remainder bound.
+- For leading value `7`, a remainder at least as large as the place value cannot occur. The remaining large-remainder comparison is `LargeRemainderResidualTight`.
+- Short-tail and long-tail cutoffs apply for every leading value. The remaining comparison is `LargeRemainderMiddleBand`.
 
 ## Examination links
 
@@ -25,3 +28,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1633-leading-value / [02: Leading-value bound attempt](../../sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md)
 - 2026-12-13T1652-large-remainder / [01: Tail-length remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
+- 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
+- 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
+- 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
+- 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)

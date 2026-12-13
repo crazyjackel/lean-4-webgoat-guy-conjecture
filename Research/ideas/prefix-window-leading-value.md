@@ -1,6 +1,6 @@
 # Idea: Prefix window bound
 
-- Status: inbox
+- Status: active
 - Areas: combinatorics, factorials, number-theory
 - Origin: `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`
 
@@ -14,6 +14,14 @@ In Lean this is `PrefixWindowBoundsLeadingValue`. It implies `LeadingValueBounde
 
 The prefix identity `n / 10^(D - L) = M` is the remaining constraint after the single-block case is settled.
 
+## Current status
+
+The current proved facts do not establish the bound. The identity identifies the leading digits, and it does not by itself bound `M`.
+
+`RemainderBelowPlace` and `LeadingPartBounded` imply the bound. `LargeRemainderCannotChangeLeadingDigits` and `LeadingPartBounded` also imply it. `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded` imply it as well. `LargeRemainderEventuallyImpossible` and `LeadingPartBounded` imply it.
+
+The remaining gap is `LeadingPartBounded` together with either `PrefixWindowLargeRemainderBounded` or `LargeRemainderEventuallyImpossible`.
+
 ## Next check
 
-Use `n = m * M! + R` together with `n / 10^(D - L) = M` and `D ≤ 2 * M^2 + 2`.
+Prove `LeadingPartBounded`, and prove `LargeRemainderMiddleBand` or `LargeRemainderEventuallyImpossible`.

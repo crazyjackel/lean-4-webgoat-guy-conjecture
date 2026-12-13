@@ -15,6 +15,12 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - The remaining leading-value gap is recorded as `PrefixWindowBoundsLeadingValue`, `LargeRemainderCannotChangeLeadingDigits`, and `LeadingPartBounded`.
 - `Project/A182478/LargeRemainder.lean` proves the tail-length remainder bound and the large-remainder exclusion for leading values `2` through `6`.
 - `LargeRemainderCannotChangeLeadingDigits` follows from `LargeRemainderResidual`.
+- Leading value `7` is excluded by `large_remainder_impossible_of_leading_seven`.
+- `LargeRemainderResidualTight` implies `LargeRemainderResidual` and `LargeRemainderCannotChangeLeadingDigits`.
+- `PrefixWindowBoundsLeadingValue` follows from `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`. The bound itself is not proved.
+- `LargeRemainderMiddleBand` implies `LargeRemainderResidualTight`.
+- `LargeRemainderEventuallyImpossible` implies `PrefixWindowLargeRemainderBounded`.
+- A bound on the leading part of `m * M!` implies `LeadingPartBounded`.
 
 ## Examination links
 
@@ -28,3 +34,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1633-leading-value / [02: Leading-value bound attempt](../../sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md)
 - 2026-12-13T1652-large-remainder / [01: Tail-length remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
+- 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
+- 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
+- 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
+- 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)

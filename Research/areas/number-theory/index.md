@@ -12,7 +12,8 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - Each fixed leading-value slice of the leading-largest class is finite. Boundedness of the leading block value would make that class finite.
 - Leading value `0` cannot occur. If the whole digit string is the leading block, the leading value is `1` or `2`.
 - The prefix window gives `n / 10^(D - L) = M` for a leading-largest witness with leading value `M`.
-- A remainder at least as large as the trailing place value cannot occur for leading values `2` through `6`. The remaining large-remainder comparison is `LargeRemainderResidual`.
+- A remainder at least as large as the trailing place value cannot occur for leading values `2` through `7`. The remaining large-remainder comparison is `LargeRemainderMiddleBand`.
+- The prefix-window bound on the leading value follows from `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`. The current proved facts do not establish that bound.
 
 ## Examination links
 
@@ -24,3 +25,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T1633-leading-value / [02: Leading-value bound attempt](../../sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md)
 - 2026-12-13T1652-large-remainder / [01: Tail-length remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
+- 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
+- 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
+- 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
+- 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)

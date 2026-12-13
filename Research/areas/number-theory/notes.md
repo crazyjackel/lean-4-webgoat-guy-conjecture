@@ -19,3 +19,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md`
 - Summary: For leading values `2` through `6`, a remainder at least as large as the trailing place value cannot occur. If the prefix window lies entirely below `M!`, no such witness exists. The remaining comparison is `LargeRemainderResidual`.
+
+## 2026-12-13 — Leading value seven
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`
+- Summary: For leading value `7`, a remainder at least as large as the place value cannot occur. Tail lengths other than `3` are excluded by the tail bound or by the prefix window. Tail length `3` forces multiplicity `1` and three blocks of value `6`, whose sum `7200` does not match the four-digit number `7666`.
+
+## 2026-12-13 — Prefix-window reductions
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md`
+- Summary: The longer-than-block leading-value bound follows from a bound on the small-remainder case and a bound on the large-remainder case. The prefix identity does not by itself bound the leading value.
+
+## 2026-12-13 — Middle tail band
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`
+- Summary: A leading-value witness has tail length above the short-tail cutoff determined by the digit length of `M!`. A large remainder has tail length below the long-tail cutoff determined by the digit length of `(M - 1)!`. The remaining comparison is `LargeRemainderMiddleBand`.
+
+## 2026-12-13 — Eventual exclusion and leading part
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
+- Summary: If large remainders cannot occur from some leading value onward, the large-remainder side is bounded. If the leading part of `m * M!` is bounded on the small-remainder side, then `LeadingPartBounded` holds. Neither bound is proved.

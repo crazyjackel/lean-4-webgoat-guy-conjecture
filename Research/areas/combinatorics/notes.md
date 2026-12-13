@@ -19,3 +19,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
 - Summary: Remainder blocks lie in the tail of a leading-largest witness. Their factorials are bounded by the tail length times `(M - 1)!`, and more tightly by packing blocks of value `M - 1`. The remaining large-remainder comparison is `LargeRemainderResidual`.
+
+## 2026-12-13 — Leftover-digit packing
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`
+- Summary: Smaller remainder factorials occupy only the tail digits left after the blocks of value `M - 1`. That tighter packed bound, together with the remainder forced by the prefix window, excludes leading value `7`. The remaining comparison is `LargeRemainderResidualTight`.
+
+## 2026-12-13 — Longer-than-block leading values
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md`
+- Summary: A bound on longer witnesses splits into the case where the remainder is below the place value and the case where it reaches the place value. The prefix identity identifies the leading digits and does not by itself bound the leading value.
+
+## 2026-12-13 — Uniform tail cutoffs
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`
+- Summary: A short tail puts the prefix window below `M!`. A long tail puts `t * (M - 1)!` below the place value. A large remainder therefore has tail length in the middle band, for every leading value in the range of those comparisons.
+
+## 2026-12-13 — Eventual large-remainder exclusion
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
+- Summary: If large remainders cannot occur from some leading value onward, the large-remainder side of the longer-than-block case is bounded. The middle-band claim remains the uniform gap.

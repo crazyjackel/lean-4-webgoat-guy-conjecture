@@ -14,6 +14,12 @@ In Lean this is `LargeRemainderResidual`. If it holds, then `LargeRemainderCanno
 
 The tail-length bound already excludes leading values `2` through `6`. The packed bound excludes the cases where that bound stays below the place value. The remaining cases still need a comparison that uses the digits of the witness.
 
+## Current status
+
+The tighter packed bound charges smaller factorials only against the leftover tail digits. Leading value `7` is closed. The remaining cases are `LargeRemainderResidualTight`, for leading values at least `8`.
+
+Uniform short-tail and long-tail cutoffs, together with the multiplicity comparison, reduce that claim to `LargeRemainderMiddleBand`. If the middle-band claim holds, then `LargeRemainderResidualTight` holds.
+
 ## Next check
 
-Compare the residual remainder with the digits required by the prefix window, starting from the cases where the packed bound is close to the place value.
+Prove `LargeRemainderMiddleBand`, comparing the middle-band remainder with the prefix window for every leading value at least `8`.

@@ -14,6 +14,10 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - A leading-largest witness is at least `M!`, because the leading block contributes `M!`.
 - If the number equals its leading block, then `M = M!`, so the leading value is `1` or `2`.
 - For leading value at least `2`, remainder factorials are at most `(M - 1)!`. For leading value at least `3`, remainder blocks whose value is not `M - 1` contribute at most `(M - 2)!`.
+- The tighter packed bound charges those smaller factorials only against the leftover tail digits.
+- For leading value `7`, three blocks of value `6` contribute `3 * 720`, and the leading block contributes `5040`.
+- If the place value is at most twice `(M - 1)!`, a large remainder forces multiplicity one.
+- The tighter packed bound is at most the tail length times `(M - 1)!`.
 
 ## Examination links
 
@@ -24,3 +28,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1633-leading-value / [02: Leading-value bound attempt](../../sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md)
 - 2026-12-13T1652-large-remainder / [01: Tail-length remainder bound](../../sessions/2026-12-13T1652-large-remainder/examinations/01-tail-remainder-bound.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
+- 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
+- 2026-12-13T1652-large-remainder / [04: Prefix-window bound on the leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md)
+- 2026-12-13T1652-large-remainder / [05: Uniform residual cutoffs](../../sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md)
+- 2026-12-13T1652-large-remainder / [06: Uniform fallback for the leading-value bound](../../sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md)

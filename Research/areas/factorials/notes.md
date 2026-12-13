@@ -19,3 +19,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
 - Summary: Remainder factorials are at most `(M - 1)!`, and the number of remainder blocks is at most the tail length. Blocks of value `M - 1` use at least `digitLength (M - 1)` digits, so the remainder is at most `(t / digitLength (M - 1)) * (M - 1)! + t * (M - 2)!` for leading value at least `3`.
+
+## 2026-12-13 — Leftover factorial contribution
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`
+- Summary: After blocks of value `M - 1` take at least `digitLength (M - 1)` digits each, the smaller factorials contribute at most the leftover length times `(M - 2)!`. For leading value `7` and tail length `3`, the only remainder large enough to reach the forced lower bound uses three blocks of value `6`.
+
+## 2026-12-13 — Multiplicity and the place value
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`
+- Summary: A large remainder forces the multiplicity times `(M - 1)!` below the place value. If the place value is at most twice `(M - 1)!`, the multiplicity is one. The tighter packed bound stays at most the tail length times `(M - 1)!`.

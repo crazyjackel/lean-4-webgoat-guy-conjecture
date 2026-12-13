@@ -24,3 +24,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`
 - Summary: `Project/A182478/LargeRemainder.lean` proves that large remainders cannot occur for leading values `2` through `6`, and that `LargeRemainderResidual` implies `LargeRemainderCannotChangeLeadingDigits`. The residual claim remains unproved.
+
+## 2026-12-13 — Tighter residual split
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`
+- Summary: `Project/A182478/LargeRemainder.lean` proves the tighter packed bound, the forced-remainder exclusion, and the leading-value `7` exclusion. `LargeRemainderResidualTight` implies `LargeRemainderCannotChangeLeadingDigits`. The tighter residual claim remains unproved.
+
+## 2026-12-13 — Prefix-window implications
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md`
+- Summary: The same file proves that `RemainderBelowPlace` and `LeadingPartBounded` imply `PrefixWindowBoundsLeadingValue`, and that `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded` imply the same bound. `PrefixWindowBoundsLeadingValue` is not proved.
+
+## 2026-12-13 — Uniform residual cutoffs
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`
+- Summary: `Project/A182478/LargeRemainder.lean` proves the short-tail cutoff, the long-tail cutoff, and the multiplicity comparison. `LargeRemainderMiddleBand` implies `LargeRemainderResidualTight`. The middle-band claim remains unproved.
+
+## 2026-12-13 — Eventual large-remainder implication
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/06-uniform-leading-value-fallback.md`
+- Summary: The same file proves that `LargeRemainderEventuallyImpossible` implies `PrefixWindowLargeRemainderBounded`, and that a bound on the leading part of `m * M!` implies `LeadingPartBounded`. Neither bound is proved.

@@ -1,6 +1,6 @@
 # Idea: Leading part bounded
 
-- Status: inbox
+- Status: active
 - Areas: combinatorics, factorials, number-theory
 - Origin: `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`
 
@@ -12,7 +12,11 @@ In Lean this is `LeadingPartBounded`. In that case the leading value equals the 
 
 ## Motivation
 
-Together with a proof that large remainders cannot occur, this would bound the leading value.
+Together with a proof that large remainders cannot occur, or that they cannot occur from some leading value onward, this would bound the leading value.
+
+## Current status
+
+If the leading part of `m * M!` is bounded whenever the remainder is below the place value, then `LeadingPartBounded` holds. Verified by `leadingPartBounded_of_quotient_bound`. The bound itself is not proved.
 
 ## Next check
 

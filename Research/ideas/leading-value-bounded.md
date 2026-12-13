@@ -20,4 +20,4 @@ The bound itself is not proved. The remaining case is a witness longer than its 
 
 ## Next check
 
-Prove `PrefixWindowBoundsLeadingValue`, or prove both `LargeRemainderResidual` and `LeadingPartBounded`. `LargeRemainderResidual` implies `LargeRemainderCannotChangeLeadingDigits`.
+Prove `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`, or prove both `LargeRemainderMiddleBand` and `LeadingPartBounded`. `LargeRemainderMiddleBand` implies `LargeRemainderCannotChangeLeadingDigits`, which together with `LeadingPartBounded` implies `PrefixWindowBoundsLeadingValue`.
