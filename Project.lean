@@ -18,5 +18,6 @@ import Project.A182478.Palindromic.Trailing
 import Project.A182478.Palindromic.TwoBlock
 import Project.A182478.Palindromic.TwoBlockBase
 import Project.A182478.PivotClass
+import Project.A182478.PivotTree
 import Project.A182478.TrailingLargest
 import Project.Example

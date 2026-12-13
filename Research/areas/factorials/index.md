@@ -31,6 +31,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - For `M ≥ 12`, `1000 * M ^ 3 ≤ M!`, which bounds short three-block palindromic leading values by `11`. A value at most `4` has factorial at most `24`.
 - For each fixed exponent `k` and coefficient `C`, `C * M ^ k ≤ M!` for all sufficiently large `M`. If every middle value is at most `4`, the middle factorial sum is at most `24` times the number of middle blocks.
 - A one-block member equals `1` or `2`, because a single-block factorial sum equals the number itself.
+- A next-highest pivot is a maximal factorial among the blocks other than one maximal index. Its factorial may equal the largest factorial when several blocks share the maximum.
 
 ## Examination links
 
@@ -61,3 +62,5 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1652-large-remainder / [27: Three-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md)
 - 2026-12-13T1652-large-remainder / [29: N-block induction from the three-block classes](../../sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md)
 - 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
+- 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)
+- 2026-12-13T2047-pivot-tree / [03: Pivot trees of the known middle-largest examples](../../sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md)

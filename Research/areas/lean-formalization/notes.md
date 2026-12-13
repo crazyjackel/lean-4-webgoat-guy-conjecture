@@ -1,5 +1,15 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Pivot-tree module
+
+- Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md`
+- Summary: `Project/A182478/PivotTree.lean` imports `Project.A182478.PivotClass` and defines `localPivotIndex`, `leftChild`, `rightChild`, `pivotTreeDepth`, and `pivotTreeBranchCount`. It proves `pivotTreeStep_of_middlePivot`, `exists_nextHighestPivot`, and `pivotTreeDepth_le_length`. `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain named claims.
+
+## 2026-12-13 — Non-palindromic trailing-largest partial bounds
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md`
+- Summary: `Project/A182478/NonPalindromicTrailing.lean` proves the block-value bound for trailing value at least `2`, finiteness of the bounded trailing-length subclass, finiteness of the one-digit trailing subclass, the surviving-block constraints for trailing value at least `5`, and finiteness of the bounded block-length subclass. `NonPalindromicTrailingValueBounded` remains a named claim.
+
 ## 2026-12-13 — Non-palindromic trailing-largest module
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`

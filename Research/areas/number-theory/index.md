@@ -28,6 +28,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - Palindromic members are finite if only finitely many block counts occur and each occurring class is finite. A one-block palindromic member equals `1` or `2`.
 - If the palindromic leading-largest class is finite, `LeadingLargestFinite` holds exactly when the non-palindromic leading-largest class is finite. That class is finite if its leading values are bounded.
 - If the palindromic trailing-largest class is finite, `TrailingLargestFinite` holds exactly when the non-palindromic trailing-largest class is finite. That class is finite if its trailing values are bounded.
+- For trailing value at least `5`, the surviving sum at modulus `10 ^ digitLength T` is nonzero, and some earlier block has value less than `5 * digitLength T`. If that sum is below the modulus, the trailing value is at most the number of surviving blocks times `(5 * digitLength T - 1)!`.
 
 ## Examination links
 
@@ -68,3 +69,4 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
 - 2026-12-13T2036-nonpalindromic-leading / [01: Non-palindromic leading-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md)
 - 2026-12-13T2036-nonpalindromic-leading / [02: Non-palindromic trailing-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md)
+- 2026-12-13T2036-nonpalindromic-leading / [03: Non-palindromic trailing-largest boundedness](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md)

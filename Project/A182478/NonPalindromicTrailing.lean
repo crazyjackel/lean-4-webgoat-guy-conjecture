@@ -1,4 +1,5 @@
 import Project.A182478.Palindromic.Basic
+import Project.A182478.Palindromic.Trailing
 import Project.A182478.TrailingLargest
 
 /-!
@@ -453,5 +454,239 @@ theorem nonPalindromicTrailingModularBound_of_surviving_bounds
   refine ⟨B, ?_⟩
   intro n T init b hnp hT hS hL hval _ _ _
   exact hB T ⟨n, ⟨init, b, hT, hS, hL, hval⟩, hnp⟩
+
+/-- If `T ≥ 2` and `k! ≤ T!`, then `k ≤ T`. -/
+theorem le_of_factorial_le_of_two_le {k T : ℕ} (hT : 2 ≤ T)
+    (h : Nat.factorial k ≤ Nat.factorial T) : k ≤ T := by
+  by_contra hgt
+  have hlt : T < k := Nat.lt_of_not_ge hgt
+  have : Nat.factorial T < Nat.factorial k :=
+    Nat.factorial_lt_of_lt (by omega) hlt
+  exact (Nat.not_lt_of_ge h) this
+
+/-- Every block of a trailing-largest witness with trailing value at least `2`
+has value at most that trailing value. -/
+theorem blockValue_le_trailing_of_two_le {init : List (List ℕ)} {b c : List ℕ}
+    {T : ℕ}
+    (hL : TrailingIsLargest (init ++ [b]))
+    (hval : blockValue b = T)
+    (hT : 2 ≤ T)
+    (hc : c ∈ init ++ [b]) :
+    blockValue c ≤ T := by
+  have hfac : blockFactorial c ≤ blockFactorial b :=
+    trailing_largest_factorial_le hL hc
+  have : Nat.factorial (blockValue c) ≤ Nat.factorial T := by
+    simpa [blockFactorial, hval] using hfac
+  exact le_of_factorial_le_of_two_le hT this
+
+theorem blockValue_le_two_of_trailing_two {init : List (List ℕ)} {b c : List ℕ}
+    (hL : TrailingIsLargest (init ++ [b]))
+    (hval : blockValue b = 2)
+    (hc : c ∈ init ++ [b]) :
+    blockValue c ≤ 2 :=
+  blockValue_le_trailing_of_two_le hL hval (by decide) hc
+
+theorem blockValue_le_three_of_trailing_three {init : List (List ℕ)} {b c : List ℕ}
+    (hL : TrailingIsLargest (init ++ [b]))
+    (hval : blockValue b = 3)
+    (hc : c ∈ init ++ [b]) :
+    blockValue c ≤ 3 :=
+  blockValue_le_trailing_of_two_le hL hval (by decide) hc
+
+theorem blockValue_le_four_of_trailing_four {init : List (List ℕ)} {b c : List ℕ}
+    (hL : TrailingIsLargest (init ++ [b]))
+    (hval : blockValue b = 4)
+    (hc : c ∈ init ++ [b]) :
+    blockValue c ≤ 4 :=
+  blockValue_le_trailing_of_two_le hL hval (by decide) hc
+
+theorem nonPalindromicTrailingLargestWithValue_two_finite :
+    (NonPalindromicTrailingLargestWithValue 2).Finite :=
+  nonPalindromicTrailingLargestWithValue_finite 2
+
+theorem nonPalindromicTrailingLargestWithValue_three_finite :
+    (NonPalindromicTrailingLargestWithValue 3).Finite :=
+  nonPalindromicTrailingLargestWithValue_finite 3
+
+theorem nonPalindromicTrailingLargestWithValue_four_finite :
+    (NonPalindromicTrailingLargestWithValue 4).Finite :=
+  nonPalindromicTrailingLargestWithValue_finite 4
+
+theorem nonPalindromicTrailing_value_two_to_four_union_finite :
+    (NonPalindromicTrailingLargestWithValue 2 ∪
+      NonPalindromicTrailingLargestWithValue 3 ∪
+      NonPalindromicTrailingLargestWithValue 4).Finite :=
+  ((nonPalindromicTrailingLargestWithValue_two_finite.union
+      nonPalindromicTrailingLargestWithValue_three_finite).union
+    nonPalindromicTrailingLargestWithValue_four_finite)
+
+/-- A trailing block of length at most `L` has value less than `10 ^ L`. -/
+theorem trailing_value_lt_pow_of_length_le {n L : ℕ} {init : List (List ℕ)}
+    {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hlen : b.length ≤ L) :
+    blockValue b < 10 ^ L :=
+  blockValue_lt_pow_of_length_le (hT.2.1 b (by simp)) hlen
+
+/-- Non-palindromic trailing-largest members that have a trailing-largest witness
+whose trailing block has length at most `L`. -/
+def NonPalindromicTrailingLargestOfTrailingLengthAtMost (L : ℕ) : Set ℕ :=
+  { n | digitReversal n ≠ n ∧
+      ∃ init b,
+        IsTruncation n (init ++ [b]) ∧
+        truncationSum (init ++ [b]) = n ∧
+        TrailingIsLargest (init ++ [b]) ∧
+        b.length ≤ L }
+
+theorem nonPalindromicTrailingLargestOfTrailingLengthAtMost_finite (L : ℕ) :
+    (NonPalindromicTrailingLargestOfTrailingLengthAtMost L).Finite := by
+  let slices : Set ℕ :=
+    ⋃ T ∈ (Finset.range (10 ^ L) : Set ℕ),
+      NonPalindromicTrailingLargestWithValue T
+  have hsub :
+      NonPalindromicTrailingLargestOfTrailingLengthAtMost L ⊆ slices := by
+    intro n hn
+    obtain ⟨hnp, init, b, hT, hS, hLrg, hlen⟩ := hn
+    have hlt : blockValue b < 10 ^ L :=
+      trailing_value_lt_pow_of_length_le hT hlen
+    refine Set.mem_iUnion.2 ⟨blockValue b, Set.mem_iUnion.2 ⟨?_, ?_⟩⟩
+    · exact Finset.mem_coe.mpr (Finset.mem_range.mpr hlt)
+    · exact ⟨⟨init, b, hT, hS, hLrg, rfl⟩, hnp⟩
+  have hfin : slices.Finite :=
+    (Finset.range (10 ^ L)).finite_toSet.biUnion fun _ _ =>
+      nonPalindromicTrailingLargestWithValue_finite _
+  exact hfin.subset hsub
+
+/-- Non-palindromic trailing-largest members that have a trailing-largest witness
+whose trailing block has length `1`. -/
+def NonPalindromicTrailingLargestOfOneDigitTrailing : Set ℕ :=
+  { n | digitReversal n ≠ n ∧
+      ∃ init b,
+        IsTruncation n (init ++ [b]) ∧
+        truncationSum (init ++ [b]) = n ∧
+        TrailingIsLargest (init ++ [b]) ∧
+        b.length = 1 }
+
+theorem trailing_value_le_nine_of_one_digit {n : ℕ} {init : List (List ℕ)}
+    {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hlen : b.length = 1) :
+    blockValue b ≤ 9 := by
+  have hlt : blockValue b < 10 ^ 1 :=
+    trailing_value_lt_pow_of_length_le hT (by omega)
+  exact Nat.le_pred_of_lt (by simpa using hlt)
+
+theorem nonPalindromicTrailingLargestOfOneDigitTrailing_finite :
+    NonPalindromicTrailingLargestOfOneDigitTrailing.Finite :=
+  (nonPalindromicTrailingLargestOfTrailingLengthAtMost_finite 1).subset
+    fun _ hn => by
+      obtain ⟨hnp, init, b, hT, hS, hL, hlen⟩ := hn
+      exact ⟨hnp, init, b, hT, hS, hL, by omega⟩
+
+/-- For trailing value at least `5`, the trailing block does not contribute to
+the surviving factorial sum at modulus `10 ^ digitLength T`. -/
+theorem trailing_block_dvd_of_five_le {T : ℕ} {b : List ℕ}
+    (hge : 5 ≤ T) (hval : blockValue b = T) :
+    10 ^ digitLength T ∣ blockFactorial b := by
+  simpa [blockFactorial, hval] using ten_pow_digitLength_dvd_factorial hge
+
+theorem exists_mem_of_survivingFactorialSum_ne_zero
+    {bs : List (List ℕ)} {m : ℕ}
+    (h : survivingFactorialSum bs m ≠ 0) :
+    ∃ c ∈ bs, ¬ 10 ^ m ∣ blockFactorial c := by
+  induction bs with
+  | nil =>
+    simp [survivingFactorialSum] at h
+  | cons c rest ih =>
+    by_cases hsurv : ¬ 10 ^ m ∣ blockFactorial c
+    · exact ⟨c, by simp, hsurv⟩
+    · have hdvd : 10 ^ m ∣ blockFactorial c := not_not.mp hsurv
+      have hrest : survivingFactorialSum rest m ≠ 0 := by
+        intro hz
+        apply h
+        simpa [survivingFactorialSum, hdvd] using hz
+      obtain ⟨d, hd, hds⟩ := ih hrest
+      exact ⟨d, by simp [hd], hds⟩
+
+/-- For a trailing-largest witness with trailing value at least `5`, the
+surviving sum at modulus `10 ^ digitLength T` is nonzero. -/
+theorem survivingFactorialSum_ne_zero_of_five_le {n T : ℕ}
+    {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T) :
+    survivingFactorialSum (init ++ [b]) (digitLength T) ≠ 0 := by
+  intro hz
+  have hlt :
+      survivingFactorialSum (init ++ [b]) (digitLength T) <
+        10 ^ digitLength T := by
+    rw [hz]
+    exact Nat.pow_pos (by decide : 0 < 10)
+  have heq := trailing_eq_surviving_of_lt hT hS hval hge hlt
+  have : T = 0 := heq.trans hz
+  omega
+
+/-- For a trailing-largest witness with trailing value at least `5`, some block
+other than the trailing block has value less than `5 * digitLength T`. -/
+theorem exists_earlier_block_value_lt_of_five_le {n T : ℕ}
+    {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T) :
+    ∃ c ∈ init, blockValue c < 5 * digitLength T := by
+  have hne :=
+    survivingFactorialSum_ne_zero_of_five_le hT hS hval hge
+  obtain ⟨c, hc, hsurv⟩ :=
+    exists_mem_of_survivingFactorialSum_ne_zero hne
+  have hm : 1 ≤ digitLength T :=
+    Nat.succ_le_of_lt (digitLength_pos_of_ne_zero (by omega : T ≠ 0))
+  have hlt : blockValue c < 5 * digitLength T :=
+    surviving_value_lt_of_not_dvd hm
+      (by simpa [blockFactorial] using hsurv)
+  have hcinit : c ∈ init := by
+    simp at hc
+    rcases hc with hc | hcb
+    · exact hc
+    · subst hcb
+      exact (hsurv (trailing_block_dvd_of_five_le hge hval)).elim
+  exact ⟨c, hcinit, hlt⟩
+
+/-- If the surviving sum is below the modulus and the trailing value is at least
+`5`, then the trailing value is at most the number of surviving blocks times
+`(5 * digitLength T - 1)!`. -/
+theorem trailing_le_surviving_count_mul {n T : ℕ}
+    {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T)
+    (hlt :
+      survivingFactorialSum (init ++ [b]) (digitLength T) <
+        10 ^ digitLength T) :
+    T ≤
+      ((init ++ [b]).filter fun c =>
+          decide (¬ 10 ^ digitLength T ∣ blockFactorial c)).length *
+        Nat.factorial (5 * digitLength T - 1) := by
+  have heq := trailing_eq_surviving_of_lt hT hS hval hge hlt
+  have hm : 1 ≤ digitLength T :=
+    Nat.succ_le_of_lt (digitLength_pos_of_ne_zero (by omega : T ≠ 0))
+  have hle :=
+    survivingFactorialSum_le (init ++ [b]) (digitLength T) hm
+  rwa [← heq] at hle
+
+/-- Non-palindromic trailing-largest members that have a witnessing truncation
+whose blocks all have length at most `L`. -/
+def NonPalindromicTrailingLargestOfBlockLengthAtMost (L : ℕ) : Set ℕ :=
+  { n | n ∈ NonPalindromicTrailingLargestMembers ∧
+      ∃ bs, IsTruncation n bs ∧ truncationSum bs = n ∧
+        BlocksOfLengthAtMost L bs }
+
+theorem nonPalindromicTrailingLargestOfBlockLengthAtMost_finite (L : ℕ) :
+    (NonPalindromicTrailingLargestOfBlockLengthAtMost L).Finite :=
+  (boundedBlockLengthMembers_finite L).subset fun _ hn => by
+    obtain ⟨_, bs, hT, hS, hlen⟩ := hn
+    exact ⟨bs, hT, hS, hlen⟩
 
 end A182478

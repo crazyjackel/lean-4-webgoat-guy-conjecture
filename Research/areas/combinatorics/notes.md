@@ -1,5 +1,15 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Pivot trees of middle-largest witnesses
+
+- Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md`
+- Summary: A middle-pivot witness has at least three blocks, and both side sets are nonempty. A nonempty side set is leading-largest, trailing-largest, or middle-pivot. The children of a local pivot are strictly shorter than the parent, and the pivot-tree depth is at most the list length. `40585` does not branch at the root. `6402374184741226` branches, and its branches end at leading-largest, trailing-largest, or singleton sides. Depth and branching bounds remain named claims.
+
+## 2026-12-13 — Non-palindromic trailing-largest boundedness
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md`
+- Summary: A trailing block of length at most `L` has value less than `10 ^ L`, so the non-palindromic trailing-largest members with such a witness are finite. The one-digit trailing subclass is finite, and the subclass whose blocks all have length at most `L` is finite. Every block of a trailing-largest witness with trailing value at least `2` has value at most that trailing value. A uniform bound on the trailing value remains open.
+
 ## 2026-12-13 — Non-palindromic trailing-largest split
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`

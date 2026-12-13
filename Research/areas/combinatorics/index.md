@@ -33,6 +33,8 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - Palindromic members are finite if the block count is bounded and each fixed block-count class is finite. Block count `0` is empty, and block count `1` is finite.
 - Leading-largest members split into palindromic and non-palindromic classes. Equal-length non-palindromic leading-largest members are empty, and non-palindromic leading-largest finiteness follows from a bound on the non-palindromic leading value.
 - Trailing-largest members split into palindromic and non-palindromic classes. Single-block non-palindromic trailing-largest members are empty, non-palindromic slices of trailing value at most `1` are empty, and non-palindromic trailing-largest finiteness follows from a bound on the non-palindromic trailing value.
+- Non-palindromic trailing-largest members with a trailing block of length at most `L` are finite. The one-digit trailing subclass is finite, and the subclass whose blocks all have length at most `L` is finite. A uniform bound on the trailing value remains open.
+- A middle-pivot witness has a pivot tree. Both side sets are nonempty, and each nonempty side set is leading-largest, trailing-largest, or middle-pivot. The depth of one witness is at most its block count. `40585` does not branch at the root, and `6402374184741226` branches.
 
 ## Examination links
 
@@ -72,6 +74,10 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
 - 2026-12-13T2036-nonpalindromic-leading / [01: Non-palindromic leading-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md)
 - 2026-12-13T2036-nonpalindromic-leading / [02: Non-palindromic trailing-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md)
+- 2026-12-13T2036-nonpalindromic-leading / [03: Non-palindromic trailing-largest boundedness](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md)
 - 2026-12-13T1652-large-remainder / [32: Two-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md)
 - 2026-12-13T1652-large-remainder / [33: Three-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md)
 - 2026-12-13T1652-large-remainder / [34: Block-count induction from the two-block and three-block bases](../../sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md)
+- 2026-12-13T2047-pivot-tree / [01: Pivot-tree definitions](../../sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md)
+- 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)
+- 2026-12-13T2047-pivot-tree / [03: Pivot trees of the known middle-largest examples](../../sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md)

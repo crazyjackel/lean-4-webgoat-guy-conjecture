@@ -24,6 +24,7 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - Two-block emptiness uses `Nat.digits_def'` and `Nat.eq_of_mul_eq_mul_left`. The three-block short-length bound uses `Nat.pow_mul`, `Nat.mul_pow`, and `Nat.le_induction`.
 - The fixed-count short-length bound uses `Nat.factorial_succ`, `Nat.pow_mul`, and `Nat.mul_pow`. The n-block sum uses `List.sum_append`.
 - The block-count union uses `Set.Finite.biUnion` and `Finset.range`. Empty truncations use `List.length_eq_zero_iff`.
+- Next-highest pivots use `Finset.exists_max_image`. Fixed-example factorial checks use `List.range`, `List.all_eq_true`, and `List.getD`. Local pivots and pivot-tree depth use `Classical.choose`.
 
 ## Examination links
 
@@ -55,3 +56,4 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [32: Two-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md)
 - 2026-12-13T1652-large-remainder / [33: Three-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md)
 - 2026-12-13T1652-large-remainder / [34: Block-count induction from the two-block and three-block bases](../../sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md)
+- 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)

@@ -1,5 +1,10 @@
 # Notes: factorials
 
+## 2026-12-13 — Next-highest block factorials
+
+- Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md`
+- Summary: Among the blocks other than one maximal-factorial index, a next-highest factorial exists when the list has at least two blocks. That index is a second pivot. On the known examples, the maximum of `40585` is `8!`, the left maximum of `6402374184741226` is `7!`, and the right maximum is `12!`.
+
 ## 2026-12-13 — One-digit block factorials
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md`

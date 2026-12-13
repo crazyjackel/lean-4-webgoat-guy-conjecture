@@ -1,5 +1,10 @@
 # Notes: computation
 
+## 2026-12-13 — Pivot trees of known middle-largest witnesses
+
+- Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md`
+- Summary: `40585` with blocks `4|0|5|8|5` has its maximum at `8!`. The left side is trailing-largest, the right side is a single block, and the tree does not branch at the root. `6402374184741226` is a centered pivot whose tree branches. Its left maximum is `7!`, its right maximum is `12!`, and the branches end at leading-largest, trailing-largest, or singleton sides. `145` is trailing-largest.
+
 ## 2026-12-13 — Known members checked in Lean
 
 - Source: `Research/sessions/2026-12-13T1102-a182478/examinations/03-known-examples.md`

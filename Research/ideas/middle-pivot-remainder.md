@@ -16,6 +16,8 @@ This isolates the remaining infinite case, if one exists.
 
 `RemainingAreMiddlePivot` is proved. Members outside the leading-largest and trailing-largest classes have a middle-pivot witness. If `seq` is infinite and both edge classes are finite, the members outside both classes are infinite, and those members are middle-pivot members.
 
+The pivot tree of a middle-pivot witness is developed in `Project/A182478/PivotTree.lean`. Every middle-pivot witness has a tree step, and the depth of one witness is at most its block count. The tree does not replace `SideSetBound` or `SideSetLengthBound`, and it does not prove finiteness of middle-pivot members outside both edge classes.
+
 ## Next check
 
 Bound the left and right side sets of middle-pivot members, and decide whether the middle-pivot members outside both edge classes are finite.

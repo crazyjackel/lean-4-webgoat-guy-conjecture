@@ -1,5 +1,10 @@
 # Notes: mathlib
 
+## 2026-12-13 — Finite maxima for next-highest pivots
+
+- Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md`
+- Summary: `Finset.exists_max_image` selects a maximal factorial among the indices other than a chosen maximal index. `List.range`, `List.all_eq_true`, and `List.getD` check factorial comparisons on the fixed example witnesses. `Classical.choose` selects a maximal index for the local pivot and for the depth recursion.
+
 ## 2026-12-13 — Dependency pin
 
 - Source: `Research/sessions/2026-12-13T1054-skill-setup/examinations/01-project-state.md`

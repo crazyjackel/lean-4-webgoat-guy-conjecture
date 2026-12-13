@@ -24,6 +24,18 @@ The modular bound `NonPalindromicTrailingModularBound` implies `NonPalindromicTr
 
 Finiteness of the palindromic trailing-largest class does not by itself prove finiteness of the non-palindromic class. If the palindromic class is finite and the non-palindromic trailing values are bounded, then `TrailingLargestFinite` holds.
 
+## Partial bounds
+
+If `T ≥ 2` and `k! ≤ T!`, then `k ≤ T`. Every block of a trailing-largest witness with trailing value at least `2` therefore has value at most that trailing value. For trailing values `2`, `3`, and `4`, every block value is at most `2`, `3`, and `4` respectively, and those slices are finite.
+
+A trailing block of length at most `L` has value less than `10 ^ L`. The non-palindromic trailing-largest members that have a witness whose trailing block has length at most `L` are finite. A one-digit trailing block has value at most `9`, and those members are finite.
+
+For trailing value at least `5`, the trailing block does not contribute to the surviving sum at modulus `10 ^ digitLength T`, that surviving sum is nonzero, and some earlier block has value less than `5 * digitLength T`. If the surviving sum is below the modulus, the trailing value is at most the number of surviving blocks times `(5 * digitLength T - 1)!`.
+
+The non-palindromic trailing-largest members that have a witness whose blocks all have length at most `L` are finite.
+
+These results do not give a uniform bound on the trailing value. The surviving-count estimate still depends on the number of surviving blocks.
+
 ## Next check
 
-Bound the non-palindromic trailing values through the surviving-sum cases, then apply `nonPalindromicTrailingLargestFinite_of_below_and_bounded` or `nonPalindromicTrailingLargestFinite_of_surviving_bounds`.
+Bound the trailing value when the trailing block is longer than a fixed length, through the surviving-sum cases, then apply `nonPalindromicTrailingLargestFinite_of_below_and_bounded` or `nonPalindromicTrailingLargestFinite_of_surviving_bounds`.

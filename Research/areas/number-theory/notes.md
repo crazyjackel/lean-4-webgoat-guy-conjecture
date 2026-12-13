@@ -1,5 +1,10 @@
 # Notes: number-theory
 
+## 2026-12-13 — Non-palindromic trailing surviving-block constraints
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md`
+- Summary: For trailing value at least `5`, the trailing block does not contribute to the surviving sum at modulus `10 ^ digitLength T`, that sum is nonzero, and some earlier block has value less than `5 * digitLength T`. If the sum is below the modulus, the trailing value is at most the number of surviving blocks times `(5 * digitLength T - 1)!`. That estimate does not bound the trailing value independently of the number of surviving blocks.
+
 ## 2026-12-13 — Non-palindromic trailing-largest finiteness
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`

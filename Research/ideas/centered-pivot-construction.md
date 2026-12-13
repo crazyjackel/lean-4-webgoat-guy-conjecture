@@ -1,6 +1,6 @@
 # Idea: Centered pivot construction
 
-- Status: inbox
+- Status: active
 - Areas: combinatorics, computation
 - Origin: `Research/sessions/2026-12-13T1102-a182478/examinations/02-pivot-statements.md`
 
@@ -12,6 +12,10 @@ Study members whose largest block is in the exact center, with equally many bloc
 
 A centered construction could produce many members, or show that such patterns are rigid.
 
+## Current status
+
+The witness `6|4|02|3|7|4|18|4|7|4|12|2|6` of `6402374184741226` is a centered pivot. Verified by `centeredPivot_A5`. Both sides are middle-pivot, so the pivot tree branches. The left side has maximum `7!`, and the right side has maximum `12!`. The value `4` occurs on both sides of the pivot. The branches end at leading-largest, trailing-largest, or singleton sides.
+
 ## Next check
 
-Compare left and right block values around the largest block in known centered examples.
+Compare left and right block values around the largest block in known centered examples, and decide whether a centered pivot forces a rigid side-set pattern.

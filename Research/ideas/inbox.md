@@ -19,6 +19,6 @@
 - [Edge finiteness link](edge-finiteness-link.md) — active — reversal and shared residues link the two edge classes, and `EdgeFinitenessEquivalent` remains open
 - [Palindromic block-factorion finiteness](palindromic-members-finite.md) — active — two-block palindromic members are empty, several three-block length classes have bounded leading value, and palindromic members are finite if the block count is bounded and each fixed block-count class is finite
 - [Non-palindromic leading-largest finiteness](nonpalindromic-leading-largest-finite.md) — active — reduced to `NonPalindromicLeadingValueBounded`; if the palindromic leading-largest class is finite, this is equivalent to leading-largest finiteness
-- [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; if the palindromic trailing-largest class is finite, this is equivalent to trailing-largest finiteness
-- [Centered pivot construction](centered-pivot-construction.md) — inbox — study largest blocks in the exact center
-- [Pivot tree of second pivots](pivot-tree.md) — inbox — build a tree from second pivots in the side sets
+- [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; bounded trailing-block length and bounded block length give finite subclasses, and the uniform trailing-value bound remains open
+- [Centered pivot construction](centered-pivot-construction.md) — active — `6402374184741226` is a centered pivot whose tree branches, and the value `4` occurs on both sides
+- [Pivot tree of second pivots](pivot-tree.md) — active — middle-pivot witnesses have a tree step; `40585` does not branch at the root, and `6402374184741226` branches
