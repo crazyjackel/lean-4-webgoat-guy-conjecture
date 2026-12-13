@@ -32,6 +32,10 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - For each fixed exponent `k` and coefficient `C`, `C * M ^ k ≤ M!` for all sufficiently large `M`. If every middle value is at most `4`, the middle factorial sum is at most `24` times the number of middle blocks.
 - A one-block member equals `1` or `2`, because a single-block factorial sum equals the number itself.
 - A next-highest pivot is a maximal factorial among the blocks other than one maximal index. Its factorial may equal the largest factorial when several blocks share the maximum.
+- When the remainder is below the trailing place value, the leading value is the leading part of `m * M!`, or one more. A bound on that leading part is `LeadingPartBounded`.
+- For `M ≥ 8`, `10 * (M + 1) ≤ (M - 1)!`. Together with `10 ^ digitLength M ≤ 10 * M`, this shows that a leading-largest witness whose tail length equals `digitLength M` cannot have leading value at least `8`.
+- If the remainder is zero, every block has the leading value, and that leading value is at most `4`. For leading value at least `5`, `10^(M / 5)` divides `M!`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value is impossible, because `3` divides `(M - 1)!` and does not divide a power of `10`.
+- For the witness `145`, the surviving factorials at modulus `10` are `1!` and `4!`, and their sum is `25`. Every factorial is at least `1`, so a surviving sum is at least the number of surviving blocks. `4! = 24` is at least `10`.
 
 ## Examination links
 
@@ -64,3 +68,8 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
 - 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)
 - 2026-12-13T2047-pivot-tree / [03: Pivot trees of the known middle-largest examples](../../sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md)
+- 2026-12-13T2054-leading-value-bound / [01: Inputs required for the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md)
+- 2026-12-13T2110-trailing-surviving-sum / [01: Below-modulus counterexample](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md)
+- 2026-12-13T2110-trailing-surviving-sum / [03: Below-modulus constraints and the large-sum case](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/03-below-modulus-constraints.md)
+- 2026-12-13T2104-palindrome-leading-bound / [02: Palindromic small-remainder leading values](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md)
+- 2026-12-13T2036-nonpalindromic-leading / [04: Leading-part bound](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md)

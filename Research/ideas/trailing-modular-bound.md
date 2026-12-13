@@ -20,6 +20,8 @@ For trailing value at least `5`, the trailing value equals the surviving sum mod
 
 If the surviving sum is below the modulus and that sum is bounded, then `TrailingModularBound` holds. If the below-modulus sum is bounded and the large case has bounded trailing values, then `TrailingModularBound` holds.
 
+`TrailingSurvivingSumBelowModulus` is false, by the witness `145`. Trailing values at most `9` are bounded by `9`. `TrailingModularBound` follows from `TrailingSurvivingSumBelowModulusBoundedFromTen` and `TrailingSurvivingSumLargeFromTen`. Both claims remain open, so `TrailingModularBound` is not claimed.
+
 ## Next check
 
-Bound the surviving sum below the modulus, and bound the trailing value when the surviving sum is at least the modulus.
+Bound the below-modulus surviving sums for trailing values at least `10`, and bound the trailing value when `T ≥ 10` and the surviving sum is at least the modulus.

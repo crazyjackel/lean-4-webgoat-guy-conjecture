@@ -1,24 +1,25 @@
 # Ideas inbox
 
 - [Prove A182478 finite or infinite](prove-a182478-finite-or-infinite.md) — active — decide `FiniteSequence` or `InfiniteSequence`
-- [Leading-largest members are finite](leading-largest-finite.md) — active — reduced to bounded leading block values
-- [Leading value bounded](leading-value-bounded.md) — active — single-block case is bounded; longer witnesses remain
-- [Prefix window bound](prefix-window-leading-value.md) — active — longer-than-block bound reduced to `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`
+- [Leading-largest members are finite](leading-largest-finite.md) — active — reduced to bounded leading block values; the bound gives finiteness of the leading-largest class and of the longer leading-largest class
+- [Leading value bounded](leading-value-bounded.md) — active — assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`; equivalent to the palindromic and non-palindromic leading-value bounds
+- [Palindrome links to the leading-value bound](palindrome-leading-value-links.md) — active — the global bound splits into the palindromic and non-palindromic halves; the equal-tail palindromic small-remainder case has leading value at most `7`
+- [Prefix window bound](prefix-window-leading-value.md) — active — longer-than-block bound follows from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`
 - [Prefix-window large remainder bound](prefix-window-large-remainder-bounded.md) — active — bound leading values when the longer witness has a remainder at least the place value
-- [Leading part bounded](leading-part-bounded.md) — active — bound the leading value when the remainder is below the place value
+- [Leading part bounded](leading-part-bounded.md) — active — remainder zero implies leading value at most `4`; the positive-remainder bound remains open; the palindromic equal-tail case is at most `7`
 - [Large remainder impossible](large-remainder-impossible.md) — active — reduced to `LargeRemainderMiddleBandTight`
 - [Large remainder residual](large-remainder-residual.md) — active — remaining large-remainder comparison for leading values at least `8`
 - [Large remainder middle band](large-remainder-middle-band.md) — active — remaining large-remainder comparison in the middle tail band
 - [Large remainder middle-band tight](large-remainder-middle-band-tight.md) — active — remaining middle-band comparison after the tail-length, multiplicity, and interval bounds
-- [Trailing-largest members are finite](trailing-largest-finite.md) — active — reduced to bounded trailing block values
-- [Trailing value bounded](trailing-value-bounded.md) — active — bound the trailing block value of a trailing-largest witness
-- [Trailing modular bound](trailing-modular-bound.md) — active — modular constraints on the trailing digits bound the trailing value
-- [Trailing surviving-sum cases](trailing-surviving-sum.md) — active — the surviving sum determines the trailing value, and the remaining gap is a bound on that sum
+- [Trailing-largest members are finite](trailing-largest-finite.md) — active — reduced to bounded trailing block values; the surviving-sum route remains open for `T ≥ 10`
+- [Trailing value bounded](trailing-value-bounded.md) — active — bound the trailing block value of a trailing-largest witness; values at most `9` are bounded, and the surviving-sum route remains open for `T ≥ 10`
+- [Trailing modular bound](trailing-modular-bound.md) — active — modular constraints recover the trailing value; the below-modulus universality claim is false, and the bound remains open for `T ≥ 10`
+- [Trailing surviving-sum cases](trailing-surviving-sum.md) — active — `145` shows the surviving sum can reach the modulus; the remaining gap is a bound for trailing values at least `10`
 - [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
-- [Remaining infinite class](remaining-infinite-class.md) — active — longer leading-largest members, trailing-largest members outside the leading-largest class, and middle-pivot members outside both edge classes
+- [Remaining infinite class](remaining-infinite-class.md) — active — a leading-value bound makes the longer leading-largest class finite, leaving the trailing class and the middle-pivot remainder
 - [Edge finiteness link](edge-finiteness-link.md) — active — reversal and shared residues link the two edge classes, and `EdgeFinitenessEquivalent` remains open
 - [Palindromic block-factorion finiteness](palindromic-members-finite.md) — active — two-block palindromic members are empty, several three-block length classes have bounded leading value, and palindromic members are finite if the block count is bounded and each fixed block-count class is finite
-- [Non-palindromic leading-largest finiteness](nonpalindromic-leading-largest-finite.md) — active — reduced to `NonPalindromicLeadingValueBounded`; if the palindromic leading-largest class is finite, this is equivalent to leading-largest finiteness
-- [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; bounded trailing-block length and bounded block length give finite subclasses, and the uniform trailing-value bound remains open
+- [Non-palindromic leading-largest finiteness](nonpalindromic-leading-largest-finite.md) — active — follows from `LeadingValueBounded`, and otherwise reduces to `NonPalindromicLeadingValueBounded`, the remaining non-palindromic half of the global bound
+- [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; `145` shows the below-modulus claim is false, and the uniform trailing-value bound remains open
 - [Centered pivot construction](centered-pivot-construction.md) — active — `6402374184741226` is a centered pivot whose tree branches, and the value `4` occurs on both sides
 - [Pivot tree of second pivots](pivot-tree.md) — active — middle-pivot witnesses have a tree step; `40585` does not branch at the root, and `6402374184741226` branches

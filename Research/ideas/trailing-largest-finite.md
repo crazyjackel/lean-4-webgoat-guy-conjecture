@@ -36,6 +36,8 @@ The trailing value equals `n % 10^L`. Factorials of values at least `5` vanish m
 
 Trailing-largest members split into palindromic and non-palindromic classes. If the palindromic trailing-largest class is finite, `TrailingLargestFinite` holds exactly when the non-palindromic class is finite. Non-palindromic trailing-largest finiteness follows from `NonPalindromicTrailingValueBounded`. A palindromic trailing-value bound does not bound a non-palindromic witness, and palindromic trailing-largest finiteness does not by itself prove non-palindromic trailing-largest finiteness.
 
+The surviving sum need not stay below the modulus: `145` has surviving sum `25` at modulus `10`. Trailing values at most `9` are bounded by `9`. `TrailingLargestFinite` follows from a bound on the below-modulus sums for `T ≥ 10` and a bound on the large-sum case for `T ≥ 10`. Both claims remain open, so `TrailingLargestFinite` is not claimed.
+
 ## Next check
 
-Bound the surviving factorial sum below the modulus, and bound the trailing value when that sum is at least the modulus. Then apply `trailingLargestFinite_of_trailingValueBounded`.
+Bound the below-modulus surviving sums for trailing values at least `10`, and bound the trailing value when `T ≥ 10` and the surviving sum is at least the modulus. Then apply `trailingLargestFinite_of_trailingValueBounded`.

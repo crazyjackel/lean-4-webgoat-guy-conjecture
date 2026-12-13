@@ -1,5 +1,10 @@
 # Notes: number-theory
 
+## 2026-12-13 — Leading-value bound route
+
+- Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`
+- Summary: `LeadingValueBounded` needs a small-remainder bound on every leading-largest witness, and a middle-band exclusion of large remainders for leading values at least `8`. A palindromic bound, or a non-palindromic-only bound, does not supply the global leading-value bound.
+
 ## 2026-12-13 — Non-palindromic trailing surviving-block constraints
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/03-nonpalindromic-trailing-bound.md`
@@ -119,3 +124,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md`
 - Summary: A two-block palindromic witness is impossible, including when it is not leading-largest. A longer trailing block with leading value `1`, `2`, or `4` leaves the candidate trailing value `24`, and that case makes a power of `10` divisible by `3`. A three-block long-trailing residue with trailing value at least `5` forces the trailing value to equal the middle factorial, and the remaining value `24` forces `10 ^ digitLength M` to divide `24!`.
+
+## 2026-12-13 — Palindromic suffix and the small remainder
+
+- Source: `Research/sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md`
+- Summary: The last digit of a palindromic leading-largest witness equals the first digit of `M`. When the tail length equals `digitLength M`, the remainder is below that place value, and `10 ^ digitLength M` divides `M!`, the remainder equals `digitReversal M`. The global leading-value bound remains unclaimed.
+
+## 2026-12-13 — Surviving sum of 145
+
+- Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md`
+- Summary: The witness `145` with blocks `1`, `4`, and `5` has trailing value `5`. At modulus `10`, the surviving sum is `25`, which is at least the modulus. The digits reverse to `541`, so the witness is not a palindrome. The claim that every surviving sum stays below the modulus is false.
+
+## 2026-12-13 — Small-remainder leading values
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
+- Summary: A small-remainder leading-largest witness with remainder zero has leading value at most `4`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value cannot occur. `LeadingPartBounded` remains open and reduces to the positive-remainder case.

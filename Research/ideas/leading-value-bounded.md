@@ -18,6 +18,10 @@ The leading block of a positive member is the canonical decimal representation o
 
 The bound itself is not proved. The remaining case is a witness longer than its leading block.
 
+`Project/A182478/LeadingValueBound.lean` assembles `LeadingValueBounded` from `LeadingPartBounded` and `LargeRemainderMiddleBandTight` through the prefix-window implications. Those two inputs remain open, so the bound is not claimed.
+
+`LeadingValueBounded` is equivalent to the conjunction of `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`. A palindromic bound alone does not give the global bound. Both halves remain open.
+
 ## Next check
 
-Prove `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`, or prove both `LargeRemainderMiddleBand` and `LeadingPartBounded`. `LargeRemainderMiddleBand` implies `LargeRemainderCannotChangeLeadingDigits`, which together with `LeadingPartBounded` implies `PrefixWindowBoundsLeadingValue`.
+Prove `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`, then apply `leadingValueBounded_of_palindromic_and_nonPalindromic`. The earlier route is to prove `LeadingPartBounded` and `LargeRemainderMiddleBandTight`, then apply `leadingValueBounded_of_leadingPart_and_middleBandTight`.

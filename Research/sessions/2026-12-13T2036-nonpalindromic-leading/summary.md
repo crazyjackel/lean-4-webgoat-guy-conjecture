@@ -5,6 +5,7 @@
 - [01: Non-palindromic leading-largest split](examinations/01-nonpalindromic-leading-split.md) — the leading-largest class splits into palindromic and non-palindromic parts, and non-palindromic finiteness follows from a bound on the non-palindromic leading value
 - [02: Non-palindromic trailing-largest split](examinations/02-nonpalindromic-trailing-split.md) — the trailing-largest class splits into palindromic and non-palindromic parts, and non-palindromic finiteness follows from a bound on the non-palindromic trailing value
 - [03: Non-palindromic trailing-largest boundedness](examinations/03-nonpalindromic-trailing-bound.md) — bounded trailing-block length, one-digit trailing blocks, and bounded block length give finite subclasses, and the uniform trailing-value bound remains open
+- [04: Leading-part bound](examinations/04-leading-part-bounded.md) — remainder zero implies leading value at most `4`, a short tail is impossible for leading value at least `5`, and the positive-remainder bound remains open
 
 ## Areas touched
 
@@ -12,11 +13,13 @@
 - number-theory
 - lean-formalization
 - computation
+- factorials
 
 ## Ideas
 
 - Non-palindromic leading-largest finiteness
 - Non-palindromic trailing-largest finiteness
+- Leading part bounded
 
 ## Carry forward
 
@@ -37,3 +40,7 @@
 - If the surviving sum is below the modulus, the trailing value is at most the number of surviving blocks times `(5 * digitLength T - 1)!`.
 - Non-palindromic trailing-largest members with a witness whose blocks all have length at most `L` are finite.
 - A uniform bound on the non-palindromic trailing value remains open, including witnesses whose trailing block is arbitrarily long.
+- Remainder zero forces every block to have the leading value, and that case has leading value at most `4`.
+- A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible.
+- `LeadingPartBounded` follows from a bound on the positive-remainder case. That bound is named `LeadingPartPositiveRemainderBounded` and remains open.
+- `LeadingPartBounded` is not proved. A quotient bound, once available, hands off to the existing leading-value lemmas.

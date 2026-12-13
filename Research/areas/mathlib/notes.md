@@ -1,5 +1,10 @@
 # Notes: mathlib
 
+## 2026-12-13 — Finite unions for leading-value slices
+
+- Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md`
+- Summary: A bound on the leading value makes `LeadingLargestMembers` a finite union of the finite slices `LeadingLargestWithValue M`, using `Set.Finite.subset` and a finite union over `Finset.range`. The assembly itself uses the existing prefix-window implications and does not add a Mathlib declaration.
+
 ## 2026-12-13 — Finite maxima for next-highest pivots
 
 - Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md`
@@ -94,3 +99,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md`
 - Summary: `Nat.mod_mod_of_dvd` reduces a residue modulo `10 ^ digitLength M` to a residue modulo `10`, `100`, or `1000`. `Nat.div_add_mod` and `Nat.mul_div_le` compare a trailing value with `10 ^ (T / 5)`. `Nat.pow_dvd_pow` transfers divisibility from `10 ^ 5` to a higher power of `10`. `List.dropLast_append_getLast` writes a list of length at least `2` as a leading block, a middle list, and a trailing block.
+
+## 2026-12-13 — Factorial induction and modular remainder
+
+- Source: `Research/sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md`
+- Summary: `Nat.le_induction` proves the factorial comparison for `M ≥ 8`. `Nat.mul_factorial_pred` rewrites `M!` as `M * (M - 1)!`. `Nat.add_mod` and `Nat.mod_eq_of_lt` identify a small remainder with the residue of the member when the factorial multiple vanishes modulo the place value.
+
+## 2026-12-13 — Decidable surviving sums
+
+- Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md`
+- Summary: `decide` evaluates `digitLength 5`, `digitReversal 145`, and the surviving factorial sum of the blocks of `145`. `Nat.factorial_pos` shows that every surviving term is at least `1`.

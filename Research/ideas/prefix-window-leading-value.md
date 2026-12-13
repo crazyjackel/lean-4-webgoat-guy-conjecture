@@ -20,8 +20,8 @@ The current proved facts do not establish the bound. The identity identifies the
 
 `RemainderBelowPlace` and `LeadingPartBounded` imply the bound. `LargeRemainderCannotChangeLeadingDigits` and `LeadingPartBounded` also imply it. `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded` imply it as well. `LargeRemainderEventuallyImpossible` and `LeadingPartBounded` imply it.
 
-The remaining gap is `LeadingPartBounded` together with either `PrefixWindowLargeRemainderBounded` or `LargeRemainderEventuallyImpossible`.
+`prefixWindowBoundsLeadingValue_of_leadingPart_and_middleBandTight` obtains `PrefixWindowBoundsLeadingValue` from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`. Both inputs remain open, so the longer-than-block bound is not claimed.
 
 ## Next check
 
-Prove `LeadingPartBounded`, and prove `LargeRemainderMiddleBand` or `LargeRemainderEventuallyImpossible`.
+Prove `LeadingPartBounded`, and prove `LargeRemainderMiddleBandTight`.

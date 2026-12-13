@@ -1,5 +1,10 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Leading-value bound assembly
+
+- Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md`
+- Summary: A bound on the leading value of every leading-largest witness makes the leading-largest class finite. The same bound gives finiteness of the non-palindromic leading-largest class, the palindromic leading-largest subclass, and the longer leading-largest class. The bound itself remains open, pending `LeadingPartBounded` and `LargeRemainderMiddleBandTight`.
+
 ## 2026-12-13 — Pivot trees of middle-largest witnesses
 
 - Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md`
@@ -139,3 +144,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md`
 - Summary: If the block count of a witnessing truncation is bounded and each fixed block-count class is finite, then the palindromic members are finite. The same conclusion follows if only finitely many block counts occur and each occurring class is finite. Block count `0` is empty, and block count `1` is finite.
+
+## 2026-12-13 — Palindrome links to the leading-value bound
+
+- Source: `Research/sessions/2026-12-13T2104-palindrome-leading-bound/examinations/01-palindromic-nonpalindromic-split.md`
+- Summary: A leading-largest witness is either a palindrome or not. The palindromic and non-palindromic leading-value bounds therefore imply `LeadingValueBounded`, with bound equal to the maximum of the two bounds. A palindromic small-remainder witness whose tail length equals the leading-block length has leading value at most `7`. The remaining non-palindromic half is `NonPalindromicLeadingValueBounded`. The global bound is not claimed.
+
+## 2026-12-13 — Trailing values at most 9
+
+- Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/02-reduction-from-ten.md`
+- Summary: A trailing value at most `9` is already bounded by `9`. The remaining surviving-sum bounds are the below-modulus sums for trailing values at least `10`, and the large-sum case for those same values. Those two bounds imply the trailing-value bound, which is not claimed.
+
+## 2026-12-13 — Small-remainder leading part
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
+- Summary: When the remainder is below the place value, the leading part of `m * M!` is `M` or `M - 1`, and the corresponding quotient intervals hold. Remainder zero implies leading value at most `4`. A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible. The positive-remainder bound remains open, so `LeadingPartBounded` is not claimed.

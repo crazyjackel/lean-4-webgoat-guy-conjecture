@@ -1,5 +1,10 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Leading-value assembly
+
+- Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/02-leading-value-assembly.md`
+- Summary: `Project/A182478/LeadingValueBound.lean` records `LeadingPartBoundInput` and `LargeRemainderMiddleBandTightInput`, then derives `LeadingValueBounded` through `LargeRemainderCannotChangeLeadingDigits`, `PrefixWindowLargeRemainderBounded`, and `PrefixWindowBoundsLeadingValue`. The bound is not claimed unconditionally. From the bound, the module derives the leading-largest finiteness consequences.
+
 ## 2026-12-13 — Pivot-tree module
 
 - Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md`
@@ -144,3 +149,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md`
 - Summary: `Project/A182478/Palindromic/TwoBlockBase.lean` proves that palindromic members with a two-block witness are empty, and that the per-count leading-value bound holds for block counts `0`, `1`, and `2`. `ThreeBlockBase.lean` bounds several three-block length classes and names the remaining length bound. `BlockCountInduction.lean` proves finiteness of the small-middle many-block class whose factorial sum stays below the modulus. `PalindromicThreeBlockLeadingValueBounded`, `PalindromicSmallMiddleManyBlocksValueBounded`, and `PalindromicBlockCountLeadingFinite` remain unproved.
+
+## 2026-12-13 — Palindromic split of the leading-value bound
+
+- Source: `Research/sessions/2026-12-13T2104-palindrome-leading-bound/examinations/01-palindromic-nonpalindromic-split.md`
+- Summary: `LeadingValueBound.lean` proves `leadingValueBounded_of_palindromic_and_nonPalindromic` and the corresponding equivalence. It also proves the equal-tail bound of `7`, the remainder identity with `digitReversal M`, and the reduction of `PalindromicLeadingPartBounded` to the other-tail bound. `LeadingValueBounded` remains unclaimed.
+
+## 2026-12-13 — Trailing surviving-sum module
+
+- Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/02-reduction-from-ten.md`
+- Summary: `TrailingSurvivingSum.lean` proves that `TrailingSurvivingSumBelowModulus` is false, names the remaining bounds for trailing values at least `10`, and derives the conditional trailing-value implications. `TrailingValueBounded` remains unclaimed.
+
+## 2026-12-13 — Leading-part comparison module
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
+- Summary: `Project/A182478/LeadingPart.lean` records the small-remainder leading-part intervals, proves that remainder zero implies leading value at most `4`, and proves that a short tail is impossible for leading value at least `5`. `LeadingPartPositiveRemainderBounded` remains a named `Prop` and implies `LeadingPartBounded`. The quotient-bound handoff lemmas apply the existing leading-value implications once a quotient bound is available. `LeadingPartBounded` is not claimed.

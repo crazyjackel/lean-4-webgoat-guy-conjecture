@@ -20,8 +20,12 @@ Equal-length non-palindromic leading-largest members are empty, because an equal
 
 The small-remainder bound is `NonPalindromicLeadingPartBounded`. The large-remainder bound is `NonPalindromicPrefixWindowLargeRemainderBounded`. Together they imply `NonPalindromicLeadingValueBounded`. `LeadingPartBounded` implies the small-remainder bound, and `LargeRemainderCannotChangeLeadingDigits` implies the large-remainder bound.
 
+`LeadingValueBounded` implies `NonPalindromicLeadingValueBounded` and `NonPalindromicLeadingLargestFinite`. Those consequences stay conditional until the global leading-value bound is proved.
+
+`NonPalindromicLeadingValueBounded` is the remaining non-palindromic half of `LeadingValueBounded`. Together with `PalindromicLeadingValueBounded`, it implies the global bound. The small-remainder part of this half is `NonPalindromicLeadingPartBounded`, and the large-remainder part is `NonPalindromicPrefixWindowLargeRemainderBounded`.
+
 Finiteness of the palindromic leading-largest class does not by itself prove finiteness of the non-palindromic class. If the palindromic class is finite and the non-palindromic leading values are bounded, then `LeadingLargestFinite` holds.
 
 ## Next check
 
-Prove `NonPalindromicLeadingPartBounded` and `NonPalindromicPrefixWindowLargeRemainderBounded`, then apply `nonPalindromicLeadingLargestFinite_of_leadingPart_and_largeRemainder`.
+Prove `NonPalindromicLeadingPartBounded` and `NonPalindromicPrefixWindowLargeRemainderBounded`, then apply `nonPalindromicLeadingLargestFinite_of_leadingPart_and_largeRemainder`. The global route is to prove `LeadingValueBounded` and apply `nonPalindromicLeadingLargestFinite_of_leadingValueBounded_global`.

@@ -1,5 +1,10 @@
 # Notes: factorials
 
+## 2026-12-13 — Leading part of a small remainder
+
+- Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`
+- Summary: If the remainder is below the trailing place value, the leading value equals the leading part of `m * M!`, or one more. `LeadingPartBounded` asks for a uniform bound on that leading value. The bound remains open and is one of the two inputs to `LeadingValueBounded`.
+
 ## 2026-12-13 — Next-highest block factorials
 
 - Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md`
@@ -89,3 +94,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md`
 - Summary: A trailing value at least `15` has `10 ^ (T / 5)` dividing `T!`, and `T < 10 ^ (T / 5)`. A middle value at most `4` has factorial `1`, `2`, `6`, or `24`. The residue then forces the trailing value to equal that middle factorial, and the remaining case forces `10 ^ digitLength M` to divide `24!`.
+
+## 2026-12-13 — Factorial growth against the equal-tail place value
+
+- Source: `Research/sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md`
+- Summary: For `M ≥ 1`, `10 ^ digitLength M ≤ 10 * M`. For `M ≥ 8`, `10 * (M + 1) ≤ (M - 1)!`, so `M!` is at least `(M + 1) * 10 ^ digitLength M`. A leading-largest witness is at least `M!`, while the prefix window places it below `(M + 1)` times the place value. When the tail length equals `digitLength M`, that comparison forces the leading value to be at most `7`.
+
+## 2026-12-13 — Surviving factorials below the modulus
+
+- Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/03-below-modulus-constraints.md`
+- Summary: Every surviving factorial is at most the surviving sum, and every factorial is at least `1`. A sum below the modulus therefore keeps each surviving factorial and the surviving count below the modulus. For digit length `1`, a surviving value is at most `4`, and a sum below `10` excludes `4! = 24`.
+
+## 2026-12-13 — Trailing zeros and the zero remainder
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
+- Summary: Remainder zero forces every block to have the leading value. For leading value at least `5`, `10^(M / 5)` divides `M!`, and the last block then contradicts that divisibility unless the leading value is at most `4`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value is impossible, because `3` divides `(M - 1)!` and does not divide a power of `10`.

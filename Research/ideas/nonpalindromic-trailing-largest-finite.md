@@ -36,6 +36,8 @@ The non-palindromic trailing-largest members that have a witness whose blocks al
 
 These results do not give a uniform bound on the trailing value. The surviving-count estimate still depends on the number of surviving blocks.
 
+`NonPalindromicTrailingSurvivingSumBelowModulus` is false, by the witness `145`. Trailing values at most `9` are bounded by `9`. The non-palindromic trailing-value bound follows from a bound on the below-modulus sums for `T ≥ 10` and a bound on the large-sum case for `T ≥ 10`. Both claims remain open.
+
 ## Next check
 
-Bound the trailing value when the trailing block is longer than a fixed length, through the surviving-sum cases, then apply `nonPalindromicTrailingLargestFinite_of_below_and_bounded` or `nonPalindromicTrailingLargestFinite_of_surviving_bounds`.
+Bound the non-palindromic below-modulus surviving sums for trailing values at least `10`, and bound the trailing value when `T ≥ 10` and the surviving sum is at least the modulus. Then apply `nonPalindromicTrailingLargestFinite_of_belowModulus_and_large_from_ten`.

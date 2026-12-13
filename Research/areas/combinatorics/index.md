@@ -35,6 +35,10 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - Trailing-largest members split into palindromic and non-palindromic classes. Single-block non-palindromic trailing-largest members are empty, non-palindromic slices of trailing value at most `1` are empty, and non-palindromic trailing-largest finiteness follows from a bound on the non-palindromic trailing value.
 - Non-palindromic trailing-largest members with a trailing block of length at most `L` are finite. The one-digit trailing subclass is finite, and the subclass whose blocks all have length at most `L` is finite. A uniform bound on the trailing value remains open.
 - A middle-pivot witness has a pivot tree. Both side sets are nonempty, and each nonempty side set is leading-largest, trailing-largest, or middle-pivot. The depth of one witness is at most its block count. `40585` does not branch at the root, and `6402374184741226` branches.
+- `LeadingValueBounded` follows from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`. The bound is not proved. If it holds, the leading-largest class, the non-palindromic leading-largest class, the palindromic leading-largest subclass, and the longer leading-largest class are finite.
+- `LeadingValueBounded` is equivalent to the conjunction of `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`. A palindromic small-remainder witness whose tail length equals the leading-block length has leading value at most `7`. The remaining non-palindromic half is `NonPalindromicLeadingValueBounded`.
+- When the remainder is below the place value, the leading part of `m * M!` is `M` or `M - 1`. Remainder zero implies leading value at most `4`. A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible. The positive-remainder bound remains open, so `LeadingPartBounded` is not claimed.
+- Trailing values at most `9` are bounded by `9`. A below-modulus surviving sum keeps the surviving count below the modulus. The trailing-value bound remains open.
 
 ## Examination links
 
@@ -81,3 +85,11 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T2047-pivot-tree / [01: Pivot-tree definitions](../../sessions/2026-12-13T2047-pivot-tree/examinations/01-pivot-tree-definitions.md)
 - 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)
 - 2026-12-13T2047-pivot-tree / [03: Pivot trees of the known middle-largest examples](../../sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md)
+- 2026-12-13T2054-leading-value-bound / [02: Assembly of the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/02-leading-value-assembly.md)
+- 2026-12-13T2054-leading-value-bound / [03: Claims that follow from the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md)
+- 2026-12-13T2104-palindrome-leading-bound / [01: Split of the leading-value bound](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/01-palindromic-nonpalindromic-split.md)
+- 2026-12-13T2104-palindrome-leading-bound / [02: Palindromic small-remainder leading values](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md)
+- 2026-12-13T2104-palindrome-leading-bound / [03: Remaining non-palindromic half](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/03-nonpalindromic-half.md)
+- 2026-12-13T2110-trailing-surviving-sum / [02: Reduction to trailing values at least 10](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/02-reduction-from-ten.md)
+- 2026-12-13T2110-trailing-surviving-sum / [03: Below-modulus constraints and the large-sum case](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/03-below-modulus-constraints.md)
+- 2026-12-13T2036-nonpalindromic-leading / [04: Leading-part bound](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md)

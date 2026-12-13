@@ -36,6 +36,10 @@ The per-count leading-value bound holds for block counts `0`, `1`, and `2`. A th
 
 If the palindromic leading-largest class is finite, `LeadingLargestFinite` holds exactly when the non-palindromic leading-largest class is finite. Non-palindromic finiteness follows from `NonPalindromicLeadingValueBounded`.
 
+Once `LeadingValueBounded` holds, `leadingLargestFinite_of_leadingValueBounded` gives `LeadingLargestFinite`, and the palindromic leading-largest subclass is finite. The longer leading-largest class is then finite as well. `LeadingLargestFinite` is not claimed, because `LeadingValueBounded` is not proved.
+
+`LeadingValueBounded` is equivalent to the conjunction of the palindromic and non-palindromic leading-value bounds. A palindromic small-remainder witness whose tail length equals the leading-block length has leading value at most `7`. That subclass bound does not give `LeadingLargestFinite`.
+
 ## Next check
 
 Bound the leading value in the longer-than-block case, then apply `leadingLargestFinite_of_leadingValueBounded`. For the non-palindromic class, bound the non-palindromic leading value and apply `nonPalindromicLeadingLargestFinite_of_leadingValueBounded`.

@@ -25,6 +25,9 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - The fixed-count short-length bound uses `Nat.factorial_succ`, `Nat.pow_mul`, and `Nat.mul_pow`. The n-block sum uses `List.sum_append`.
 - The block-count union uses `Set.Finite.biUnion` and `Finset.range`. Empty truncations use `List.length_eq_zero_iff`.
 - Next-highest pivots use `Finset.exists_max_image`. Fixed-example factorial checks use `List.range`, `List.all_eq_true`, and `List.getD`. Local pivots and pivot-tree depth use `Classical.choose`.
+- A bounded leading value uses a finite union of finite slices over `Finset.range`, together with `Set.Finite.subset`.
+- The equal-tail leading-value bound uses `Nat.pow_succ`, `Nat.mul_factorial_pred`, `Nat.le_induction`, `Nat.add_mod`, and `Nat.mod_eq_of_lt`.
+- The surviving-sum counterexample uses `decide` on `digitLength`, `digitReversal`, and the filtered factorial sum. The count bound uses `Nat.factorial_pos`.
 
 ## Examination links
 
@@ -57,3 +60,6 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [33: Three-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md)
 - 2026-12-13T1652-large-remainder / [34: Block-count induction from the two-block and three-block bases](../../sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md)
 - 2026-12-13T2047-pivot-tree / [02: Existence of a pivot-tree step](../../sessions/2026-12-13T2047-pivot-tree/examinations/02-pivot-tree-step.md)
+- 2026-12-13T2054-leading-value-bound / [03: Claims that follow from the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md)
+- 2026-12-13T2104-palindrome-leading-bound / [02: Palindromic small-remainder leading values](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md)
+- 2026-12-13T2110-trailing-surviving-sum / [01: Below-modulus counterexample](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md)

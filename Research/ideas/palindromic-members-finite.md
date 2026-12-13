@@ -80,6 +80,8 @@ A witness with at least two blocks has the form `b :: middle ++ [c]`. Removing a
 
 If the three-block leading-value bound holds, and if the per-count leading-value bound holds for every block count at least `4`, then every fixed-count leading-largest palindromic class is finite. That per-count bound does not follow for every block count from the two-block base, the three-block base, and the inductive step alone. `PalindromicBlockCountLeadingFinite` remains unproved.
 
+A palindromic small-remainder witness whose tail length equals `digitLength M` has leading value at most `7`. The remaining palindromic small-remainder tails are named by `PalindromicLeadingPartOtherTailBounded`. This subclass bound does not prove `PalindromicLeadingValueBounded` or `PalindromicMembersFinite`.
+
 ## Next check
 
-Bound the leading value of the remaining three-block length classes, and bound the leading value of small-middle witnesses whose middle factorial sum reaches the modulus.
+Bound the leading value of the remaining three-block length classes, bound the leading value of small-middle witnesses whose middle factorial sum reaches the modulus, and bound the remaining palindromic small-remainder tails.
