@@ -6,6 +6,7 @@
 - [02: Non-palindromic trailing-largest split](examinations/02-nonpalindromic-trailing-split.md) — the trailing-largest class splits into palindromic and non-palindromic parts, and non-palindromic finiteness follows from a bound on the non-palindromic trailing value
 - [03: Non-palindromic trailing-largest boundedness](examinations/03-nonpalindromic-trailing-bound.md) — bounded trailing-block length, one-digit trailing blocks, and bounded block length give finite subclasses, and the uniform trailing-value bound remains open
 - [04: Leading-part bound](examinations/04-leading-part-bounded.md) — remainder zero implies leading value at most `4`, a short tail is impossible for leading value at least `5`, and the positive-remainder bound remains open
+- [05: Leading-smallest and trailing-smallest witnesses](examinations/05-edge-smallest.md) — a trailing-smallest witness has trailing value at most `4`, mixed slices of fixed leading value are finite, and mixed finiteness follows from a bound on the mixed leading value
 
 ## Areas touched
 
@@ -20,6 +21,9 @@
 - Non-palindromic leading-largest finiteness
 - Non-palindromic trailing-largest finiteness
 - Leading part bounded
+- Leading-smallest members
+- Trailing-smallest members
+- Leading-largest trailing-smallest class
 
 ## Carry forward
 
@@ -44,3 +48,7 @@
 - A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible.
 - `LeadingPartBounded` follows from a bound on the positive-remainder case. That bound is named `LeadingPartPositiveRemainderBounded` and remains open.
 - `LeadingPartBounded` is not proved. A quotient bound, once available, hands off to the existing leading-value lemmas.
+- A trailing-smallest witness has trailing value at most `4`. A mixed leading-largest trailing-smallest witness therefore has trailing value at most `4`.
+- Each mixed slice of fixed leading value is finite. A bound on the mixed leading value implies finiteness of the mixed class. That value bound is not claimed.
+- Fixed smallest-value slices are not finite by the largest-slice argument. Finiteness of the leading-smallest and trailing-smallest classes is not claimed.
+- A leading-smallest witness with leading value at least `5` has `10 ^ (S / 5)` dividing the member. That divisibility does not yet bound the leading-smallest value.

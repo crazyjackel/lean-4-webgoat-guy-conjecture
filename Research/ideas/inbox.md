@@ -23,3 +23,19 @@
 - [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; `145` shows the below-modulus claim is false, and the uniform trailing-value bound remains open
 - [Centered pivot construction](centered-pivot-construction.md) — active — `6402374184741226` is a centered pivot whose tree branches, and the value `4` occurs on both sides
 - [Pivot tree of second pivots](pivot-tree.md) — active — middle-pivot witnesses have a tree step; `40585` does not branch at the root, and `6402374184741226` branches
+- [Zeros and nearby factorials](zero-counting-nearby-factorials.md) — inbox — a padding zero preserves the block value, and nearby values in one range of length `5` have factorials with the same trailing-zero count
+- [Prime valuations of block factorials](prime-factorial-moduli.md) — active — the trailing residue is `0` when every block value reaches the survival threshold; this does not bound an arbitrary trailing value
+- [Side-sum subtraction and factorial ranking](side-sum-subtraction.md) — inbox — matching side multisets differ in factorial sum by the unmatched factorials; on `6402374184741226` the sides differ by `12! − 3!`
+- [Last-digit control by values underneath 5!](last-digit-under-five-factorial.md) — active — values less than `5` control the last digit completely; the surviving-value counts occupy modular classes modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`
+- [Last-digit classes and finite partitions](last-digit-finite-classes.md) — active — finiteness of every last-digit class implies finiteness of the category; other finite partitions help bounding when they constrain a value, a length, or a count
+- [Small-value finite members](small-value-finite-members.md) — formalized — members with a witness whose block values are all at most `9` are finite; a member outside that class has a block of value at least `10` in every witnessing truncation
+- [Leading-smallest members](leading-smallest-members.md) — active — a smallest leading block of value at least `2` forces every block value to be at least that value; finiteness of the class is not claimed
+- [Trailing-smallest members](trailing-smallest-members.md) — active — a trailing-smallest witness has trailing value at most `4`; finiteness of the class is not claimed
+- [Leading-largest trailing-smallest class](leading-largest-trailing-smallest.md) — active — mixed slices of fixed leading value are finite, the mixed trailing value is at most `4`, and mixed finiteness follows from a bound on the mixed leading value
+- [Combination conjectures](combination-conjectures.md) — inbox — unverified conjectures that combine smallest edges, last digits, palindromes, small values, equal edges, pivot trees, padding zeros, and remainders
+- [Trailing-smallest last-digit parity](trailing-smallest-last-digit-parity.md) — inbox — a smallest-edge witness with edge value at least `2` is conjectured to have even last digit
+- [Palindromic leading-smallest value at most 4](palindromic-leading-smallest-value.md) — inbox — a palindromic leading-smallest witness is conjectured to have leading value at most `4`
+- [Small-value reduction to values at least 10](small-value-reduction-from-ten.md) — inbox — mixed, trailing-largest, and middle-pivot members with maximal value at most `9` are conjectured to lie in `SmallValueMembers 9`
+- [Equal largest-and-smallest edges](equal-largest-smallest-edges.md) — inbox — an edge that is both largest and smallest is conjectured to force equal block values
+- [Leading-smallest trailing-largest class](leading-smallest-trailing-largest.md) — inbox — the opposite mixed class constrains block values between the two edge values
+- [Odd members and blocks of value 0 or 1](odd-members-zero-one-blocks.md) — inbox — an odd member is conjectured to have an odd number of blocks of value `0` or `1`

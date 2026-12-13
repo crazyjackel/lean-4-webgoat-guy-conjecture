@@ -1,5 +1,30 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Small-value members module
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`
+- Summary: `Project/A182478/SmallValueMembers.lean` imports `Project.A182478.Palindromic.Leading` and `Project.A182478.LastDigitClasses`. It proves `smallValue_sum_le_nine`, `digitLength_lt_of_smallValue_nine`, `smallValueMembers_nine_finite`, `smallValueMembers_four_finite`, `oneDigitBlockMembers_subset_smallValue`, and `exists_blockValue_ge_ten_of_not_smallValue`. The category intersections are finite by subset of `SmallValueMembers 9`.
+
+## 2026-12-13 — Combination conjectures and existing declarations
+
+- Source: `Research/sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md`
+- Summary: The combination conjectures name `blockValue_ge_of_trailing_smallest`, `blockValue_le_of_leading_largest`, `smallValueMembers_nine_finite`, `last_digit_zero_of_forall_blockValue_ge_five`, and `remainder_zero_leading_value_le_four`. The conjectures are unverified, and no Lean claim was added. The opposite mixed class is not yet defined.
+
+## 2026-12-13 — Last-digit control lemmas
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/02-nonzero-last-digit.md`
+- Summary: `Project/A182478/PrimeFactorialModuli.lean` records `last_digit_controlled_by_values_lt_five`, `smallFactorialSum_eq_zero_of_forall_ge_five`, `exists_blockValue_lt_five_of_last_digit_ne_zero`, and `smallFactorialSum_mod10_eq_zero_of_last_digit_zero`.
+
+## 2026-12-13 — Edge-smallest module
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md`
+- Summary: `Project/A182478/EdgeSmallest.lean` defines the smallest-edge predicates and the mixed class. It proves `trailing_smallest_value_lt_five`, `mixed_trailing_value_le_four`, `leadingLargestTrailingSmallestWithValue_finite`, and `leadingLargestTrailingSmallestFinite_of_valueBounded`. Mixed finiteness and the smallest-class finiteness claims remain unclaimed.
+
+## 2026-12-13 — Prime factorial moduli module
+
+- Source: `Research/sessions/2026-12-13T2134-prime-factorial-moduli/examinations/03-impossible-all-large.md`
+- Summary: `Project/A182478/PrimeFactorialModuli.lean` imports `Project.A182478.TrailingLargest`. It proves the lower-bound divisibility lemmas, the vanishing trailing residue, and `not_all_blocks_ge_survival_threshold`. `TrailingValueBounded`, `TrailingLargestFinite`, and `TrailingModularBound` remain unclaimed.
+
 ## 2026-12-13 — Leading-value assembly
 
 - Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/02-leading-value-assembly.md`
@@ -164,3 +189,13 @@
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
 - Summary: `Project/A182478/LeadingPart.lean` records the small-remainder leading-part intervals, proves that remainder zero implies leading value at most `4`, and proves that a short tail is impossible for leading value at least `5`. `LeadingPartPositiveRemainderBounded` remains a named `Prop` and implies `LeadingPartBounded`. The quotient-bound handoff lemmas apply the existing leading-value implications once a quotient bound is available. `LeadingPartBounded` is not claimed.
+
+## 2026-12-13 — Modular classes of last-digit combinations
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: `PrimeFactorialModuli.lean` defines `valueLtFactorialSum` and proves the member congruences modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`. It records the last-digit class modulo `10` as `smallFactorialSum bs % 10`, and the last-digit classes modulo `2` and modulo `5`.
+
+## 2026-12-13 — Last-digit class module
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md`
+- Summary: `LastDigitClasses.lean` defines the residue, last-digit, last-two-digit, first-digit, and count-residue classes, and proves the finite-union implications. The last-digit implication is applied to the leading, trailing, largest, smallest, palindromic, and non-palindromic categories. None of those classes is claimed to be finite.

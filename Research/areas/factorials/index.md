@@ -23,6 +23,11 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - The packed configuration of blocks of value `M - 1` and leftover blocks of value `M - 2` attains the tighter packed bound.
 - Factorials of values at least `5` are divisible by `10`, and factorials of values at least `10` are divisible by `100`. Divisibility by a power of `10` passes to every larger factorial.
 - For `T ≥ 5`, `10^(digitLength T)` divides `T!`. A surviving block for modulus `10^m` has value less than `5 * m`.
+- If `0 < d` and `d ≤ k`, then `d` divides `k!`. A lower bound on every block value therefore forces the corresponding divisibility of every block factorial.
+- A value less than `5` has factorial less than `5!`, and a value at least `5` has factorial at least `5!`. A factorial of a value at least `5` is divisible by `10`.
+- Blocks of value `0` or `1` contribute `1` to the last-digit sum, value `2` contributes `2`, value `3` contributes `6`, and value `4` contributes `4`.
+- A block whose value is at least a positive modulus `m` has factorial divisible by `m`. The surviving factorials for each small modulus determine the residue class of the member.
+- The counts of values less than `5` determine the last digit, and their residues determine the count-residue class of a witnessing truncation.
 - Both edge classes share the last-digit residue from blocks of value less than `5`, and the last-two-digit residue from blocks of value less than `10`.
 - A two-digit palindrome cannot equal a factorial sum of its one-block or two-block partitions.
 - A one-digit block has factorial at most `9!`, so a one-digit-block member is at most `digitLength n * 9!`.
@@ -36,6 +41,11 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - For `M ≥ 8`, `10 * (M + 1) ≤ (M - 1)!`. Together with `10 ^ digitLength M ≤ 10 * M`, this shows that a leading-largest witness whose tail length equals `digitLength M` cannot have leading value at least `8`.
 - If the remainder is zero, every block has the leading value, and that leading value is at most `4`. For leading value at least `5`, `10^(M / 5)` divides `M!`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value is impossible, because `3` divides `(M - 1)!` and does not divide a power of `10`.
 - For the witness `145`, the surviving factorials at modulus `10` are `1!` and `4!`, and their sum is `25`. Every factorial is at least `1`, so a surviving sum is at least the number of surviving blocks. `4! = 24` is at least `10`.
+- For `k ≥ 5`, the number of trailing zeros of `k!` is the number of factors of `5` in `k!`. A larger factorial is divisible by every smaller factorial. A repeated value `v` contributes a multiple of `v!`.
+- Values `0` and `1` both have factorial `1`, the global minimum, so a leading or trailing block of value `0` or `1` is smallest whenever it occurs. For a smallest value at least `2`, a larger factorial forces a larger value.
+- If every block value is at least `5 * d`, then `10 ^ d` divides the truncation sum. A trailing-smallest witness has trailing value at most `4`, because a trailing value at least `5` would force trailing zeros that contradict that value.
+- Combination conjectures, all unverified: factorials of values at least `2` are even, so a witness whose block values are all at least `2` has even last digit. An odd member then has an odd number of blocks of value `0` or `1`. A trailing-smallest witness with trailing value `4` has last digit determined by the count of blocks of value `4`.
+- A block value of at most `9` has factorial at most `9!`. A witness whose block values are all at most `9` therefore satisfies `n ≤ digitLength n * 9!`. A block value of at most `4` has factorial at most `24`.
 
 ## Examination links
 
@@ -71,5 +81,17 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T2054-leading-value-bound / [01: Inputs required for the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md)
 - 2026-12-13T2110-trailing-surviving-sum / [01: Below-modulus counterexample](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md)
 - 2026-12-13T2110-trailing-surviving-sum / [03: Below-modulus constraints and the large-sum case](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/03-below-modulus-constraints.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [01: Zeros and nearby factorials](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/01-zero-counting.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [02: Prime valuations of block factorials](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/02-prime-factorial-moduli.md)
+- 2026-12-13T2134-prime-factorial-moduli / [01: Divisibility from a block-value lower bound](../../sessions/2026-12-13T2134-prime-factorial-moduli/examinations/01-divisibility-from-lower-bound.md)
+- 2026-12-13T2134-prime-factorial-moduli / [03: Impossible all-large trailing case](../../sessions/2026-12-13T2134-prime-factorial-moduli/examinations/03-impossible-all-large.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [03: Side-sum subtraction on the centered example](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md)
 - 2026-12-13T2104-palindrome-leading-bound / [02: Palindromic small-remainder leading values](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md)
 - 2026-12-13T2036-nonpalindromic-leading / [04: Leading-part bound](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md)
+- 2026-12-13T2036-nonpalindromic-leading / [05: Leading-smallest and trailing-smallest witnesses](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [01: Last-digit control by values underneath 5!](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [04: Combinations for each last digit](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [05: Modular classes for last-digit combinations](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [08: Other finite partitions for bounding](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md)
+- 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)

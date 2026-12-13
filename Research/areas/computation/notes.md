@@ -1,5 +1,20 @@
 # Notes: computation
 
+## 2026-12-13 — Last-digit combinations of listed terms
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md`
+- Summary: Every witnessing truncation of the 53 listed OEIS terms satisfies the last-digit congruence and the parity condition on the count of values `0` or `1`. This is computational evidence for those terms.
+
+## 2026-12-13 — Values less than 5 in listed terms
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/03-last-digit-zero.md`
+- Summary: Every witnessing truncation of the 53 terms listed by OEIS A182478 contains a block of value less than `5`, including members whose last digit is `0`. This is computational evidence for those terms.
+
+## 2026-12-13 — Smallest-edge classification of short members
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md`
+- Summary: A bounded search of members with digit length at most `6` and block values at most `12` found mixed witnesses only for `1` and `2`, leading-smallest witnesses for `1`, `2`, and `145`, and trailing-smallest witnesses only for `1` and `2`. This is computational evidence only and does not prove finiteness.
+
 ## 2026-12-13 — Pivot trees of known middle-largest witnesses
 
 - Source: `Research/sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md`
@@ -29,3 +44,18 @@
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
 - Summary: An exhaustive search of leading-largest block sequences for leading values `1` through `10` found small-remainder witnesses only for `1` and `2`. This is computational evidence only.
+
+## 2026-12-13 — Side sums of the centered example
+
+- Source: `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md`
+- Summary: Direct evaluation gives left sum `5816` and right sum `479007410` for the centered witness of `6402374184741226`. Subtracting `3!` from the left and `12!` from the right leaves `5810` on both sides. This is computational evidence for that example.
+
+## 2026-12-13 — Small factorial residues
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: The factorial residues used by the modular classes are `0! = 1`, `1! = 1`, `2! = 2`, `3! = 6`, `4! = 24`, and `5! = 120`. The Lean proofs evaluate the needed divisibilities and residues with `decide`.
+
+## 2026-12-13 — Last-digit classes of the categories
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md`
+- Summary: The last-digit classes are defined by the residue `n % 10`. No computational census of those classes was required for the finite-union implications.

@@ -1,5 +1,20 @@
 # Notes: mathlib
 
+## 2026-12-13 — Factorial comparison for small block values
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`
+- Summary: `Nat.factorial_le` bounds the factorial of a block value at most `9` by `9!`, and the factorial of a block value at most `4` by `4!`. `Set.finite_le_nat` supplies the finite set of naturals at most the digit-length bound, and `Set.Finite.subset` places the small-value members inside that set.
+
+## 2026-12-13 — Factorial comparison with 5!
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md`
+- Summary: `Nat.factorial_le` compares factorials of values below `5` with `4!`, and compares `5!` with the factorial of a larger value. `List.filter_eq_nil_iff` shows that the small factorial sum is `0` when every block value is at least `5`.
+
+## 2026-12-13 — Factorial divisibility for a lower bound
+
+- Source: `Research/sessions/2026-12-13T2134-prime-factorial-moduli/examinations/01-divisibility-from-lower-bound.md`
+- Summary: `Nat.dvd_factorial` supplies the divisibility of `k!` by a positive `d` at most `k`. `List.filter_eq_nil_iff` shows that the surviving factorial sum is `0` when every block factorial is divisible by the modulus. `Nat.mod_eq_zero_of_dvd` and `Nat.mod_eq_of_lt` turn a vanishing residue into a zero trailing value when that value is below the modulus.
+
 ## 2026-12-13 — Finite unions for leading-value slices
 
 - Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md`
@@ -109,3 +124,13 @@
 
 - Source: `Research/sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md`
 - Summary: `decide` evaluates `digitLength 5`, `digitReversal 145`, and the surviving factorial sum of the blocks of `145`. `Nat.factorial_pos` shows that every surviving term is at least `1`.
+
+## 2026-12-13 — Factorial divisibility and residue reduction
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: `Nat.dvd_factorial` shows that a positive modulus divides a factorial once the value reaches the modulus. `Nat.mod_mod_of_dvd` reduces a last digit modulo `10` to the classes modulo `2` and modulo `5`.
+
+## 2026-12-13 — Finite unions of residue classes
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md`
+- Summary: `Set.Finite.biUnion` over `Finset.range m` turns finiteness of every residue class into finiteness of the set. `Nat.ofDigits_append` and `Nat.ofDigits_lt_base_pow_length` identify the leading digit with the quotient by the remaining place value.

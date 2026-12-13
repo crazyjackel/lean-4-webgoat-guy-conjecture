@@ -14,6 +14,10 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - Among the 53 terms listed by OEIS A182478, a search of witnessing truncations found leading-largest witnesses only for `1` and `2`, both palindromes. This is computational evidence only.
 - The pivot tree of `40585` does not branch at the root. The pivot tree of `6402374184741226` branches, and the branches end at leading-largest, trailing-largest, or singleton sides. `145` is trailing-largest. These facts are proved in Lean for the recorded witnesses.
 - An exhaustive search of leading-largest block sequences for leading values `1` through `10` found small-remainder witnesses only for `1` and `2`. This is computational evidence only.
+- On `6402374184741226`, the left factorial sum minus `3!` and the right factorial sum minus `12!` are both `5810`. This is computational evidence for that example.
+- A bounded search of members with digit length at most `6` and block values at most `12` found members `1`, `2`, `145`, and `40585`. Mixed witnesses occurred only for `1` and `2`. Leading-smallest witnesses occurred for `1`, `2`, and `145`. Trailing-smallest witnesses occurred only for `1` and `2`. This is computational evidence only.
+- Every witnessing truncation of the 53 terms listed by OEIS A182478 contains a block of value less than `5`, including members whose last digit is `0`. This is computational evidence only.
+- Every witnessing truncation of those listed terms satisfies the last-digit congruence for the counts of values less than `5`. This is computational evidence only.
 
 ## Examination links
 
@@ -23,5 +27,9 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-13T1652-large-remainder / [03: Tighter packed bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md)
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T2036-nonpalindromic-leading / [01: Non-palindromic leading-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [03: Side-sum subtraction on the centered example](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md)
 - 2026-12-13T2047-pivot-tree / [03: Pivot trees of the known middle-largest examples](../../sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md)
 - 2026-12-13T2036-nonpalindromic-leading / [04: Leading-part bound](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md)
+- 2026-12-13T2036-nonpalindromic-leading / [05: Leading-smallest and trailing-smallest witnesses](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [03: Last digit zero](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/03-last-digit-zero.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [04: Combinations for each last digit](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md)

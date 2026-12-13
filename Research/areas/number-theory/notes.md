@@ -1,5 +1,35 @@
 # Notes: number-theory
 
+## 2026-12-13 — Finite members with block values at most 9
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`
+- Summary: Members with a witness whose block values are all at most `9` are finite, because the digit length is bounded. `SmallValueMembers 4` is finite and is contained in that class. A member outside the class has a block of value at least `10` in every witnessing truncation. The intersections with the named categories and with each last-digit class of `seq` are finite. Finiteness of the sequence and of those categories is not claimed.
+
+## 2026-12-13 — Combination conjectures from last digits and palindromes
+
+- Source: `Research/sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md`
+- Summary: A palindromic leading-smallest witness is conjectured to have leading value at most `4`, because leading value at least `5` forces last digit `0`. An odd last digit is conjectured to force an odd count of blocks of value `0` or `1`. These claims are unverified.
+
+## 2026-12-13 — Last-digit combinations underneath 5!
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md`
+- Summary: For last digit `L`, the counts of blocks of value `0` or `1`, `2`, `3`, and `4` satisfy `A + 2B + 6C + 4D ≡ L (mod 10)`. The count of values `0` or `1` has the same parity as `L`. Each last digit is produced by `125` residue classes, so the combinations are limited by that congruence.
+
+## 2026-12-13 — Last-digit control by values underneath 5!
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md`
+- Summary: Values less than `5` control the last digit completely. A nonzero last digit requires a block of value less than `5`. A last digit of `0` means those values contribute a multiple of `10`, and that control does not by itself force such a block.
+
+## 2026-12-13 — Trailing-smallest value bound
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md`
+- Summary: A trailing-smallest witness has trailing value at most `4`, and a mixed leading-largest trailing-smallest witness has the same trailing-value bound. A leading-smallest witness with leading value at least `5` has `10 ^ (S / 5)` dividing the member. Mixed finiteness follows from a bound on the mixed leading value, and that bound is not claimed.
+
+## 2026-12-13 — Prime factorial moduli
+
+- Source: `Research/sessions/2026-12-13T2134-prime-factorial-moduli/examinations/02-vanishing-trailing-residue.md`
+- Summary: A lower bound on every block value forces the corresponding divisibility of the member. When every block value reaches the survival threshold, the trailing residue is `0`. A trailing value at least `5` cannot have every block value at least `5 * digitLength T`. This does not prove a uniform trailing-value bound, because a witness can contain a block below the threshold.
+
 ## 2026-12-13 — Leading-value bound route
 
 - Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`
@@ -139,3 +169,23 @@
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
 - Summary: A small-remainder leading-largest witness with remainder zero has leading value at most `4`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value cannot occur. `LeadingPartBounded` remains open and reduces to the positive-remainder case.
+
+## 2026-12-13 — Prime valuations of block factorials
+
+- Source: `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/02-prime-factorial-moduli.md`
+- Summary: If every block value is at least a prime `p`, then `p` divides every block factorial and divides the member. The condition depends on size relative to `p`, not on whether the value is prime. A block survives modulus `10^m` only when its value is less than `5m`.
+
+## 2026-12-13 — Modular classes of surviving values
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: A block whose value is at least a positive modulus contributes `0` modulo that modulus. The member is congruent to the factorials of the surviving values. The counts occupy a residue class modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`, and those classes limit the counts.
+
+## 2026-12-13 — Last-digit classes modulo 10, 2, and 5
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/06-last-digit-classes.md`
+- Summary: The last digit is the class modulo `10`. It determines the class modulo `2`, which is the parity of the count of values `0` or `1`, and the class modulo `5`, which is `A + 2B + C + 4D` modulo `5`.
+
+## 2026-12-13 — Last-digit classes and finite partitions
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md`
+- Summary: If every last-digit class of a category is finite, then the category is finite. A palindrome does not end in `0`, so palindromic finiteness follows from the classes of last digits `1` through `9`. The classes themselves are not claimed to be finite.

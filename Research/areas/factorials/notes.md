@@ -1,5 +1,35 @@
 # Notes: factorials
 
+## 2026-12-13 — Factorials of block values at most 9
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`
+- Summary: A block value of at most `9` has factorial at most `9!`, and a block value of at most `4` has factorial at most `24`. If every block value is at most `9`, the member is at most `digitLength n * 9!`. If every block value is at most `4`, the member is at most `digitLength n * 24`.
+
+## 2026-12-13 — Combination conjectures from factorial parity
+
+- Source: `Research/sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md`
+- Summary: Factorials of values at least `2` are even. A witness whose block values are all at least `2` is conjectured to have even last digit, and an odd member is conjectured to have an odd number of blocks of value `0` or `1`. These claims are unverified.
+
+## 2026-12-13 — Small factorial contributions to the last digit
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md`
+- Summary: Blocks of value `0` or `1` contribute `1`, value `2` contributes `2`, value `3` contributes `6`, and value `4` contributes `4`. Their counts determine the last digit through `A + 2B + 6C + 4D`.
+
+## 2026-12-13 — Factorials underneath 5!
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md`
+- Summary: A value less than `5` has factorial less than `5!`, and a value at least `5` has factorial at least `5!`. A block of value at least `5` contributes `0` to the last digit.
+
+## 2026-12-13 — Smallest-edge factorial comparison
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md`
+- Summary: Values `0` and `1` both have factorial `1`. For a smallest value at least `2`, a larger factorial forces a larger value. If every block value is at least `5 * d`, then `10 ^ d` divides the truncation sum. A trailing-smallest witness has trailing value at most `4`.
+
+## 2026-12-13 — Divisibility from a block-value lower bound
+
+- Source: `Research/sessions/2026-12-13T2134-prime-factorial-moduli/examinations/01-divisibility-from-lower-bound.md`
+- Summary: If `0 < d` and `d ≤ k`, then `d` divides `k!`. If every block value is at least `G`, and `0 < d ≤ G`, then `d` divides every block factorial. If `5 * m ≤ G`, then `10 ^ m` divides every block factorial. The argument uses the size of the block value.
+
 ## 2026-12-13 — Leading part of a small remainder
 
 - Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`
@@ -109,3 +139,18 @@
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
 - Summary: Remainder zero forces every block to have the leading value. For leading value at least `5`, `10^(M / 5)` divides `M!`, and the last block then contradicts that divisibility unless the leading value is at most `4`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value is impossible, because `3` divides `(M - 1)!` and does not divide a power of `10`.
+
+## 2026-12-13 — Trailing zeros and factorial divisibility
+
+- Source: `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/01-zero-counting.md`
+- Summary: For `k ≥ 5`, the trailing-zero count of `k!` is the number of factors of `5`. A larger factorial is divisible by every smaller factorial, so `3! × 6!` and `3! × 12!` both divide `18!`. A repeated value contributes a multiple of its factorial.
+
+## 2026-12-13 — Surviving factorial residues
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: Values at least `2` vanish modulo `2`, values at least `3` vanish modulo `3` and modulo `6`, values at least `4` vanish modulo `4` and modulo `8`, values at least `5` vanish modulo `5` and modulo `10`, and values at least `6` vanish modulo `9`. The remaining factorials determine the residue class.
+
+## 2026-12-13 — Count residues of surviving values
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md`
+- Summary: The counts of values `0` or `1`, `2`, `3`, and `4` determine the last digit. Their residues modulo `10`, `5`, `5`, and `5` give finitely many count-residue classes. A further bound on the counts would be needed to make a class finite.

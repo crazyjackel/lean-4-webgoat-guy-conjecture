@@ -39,6 +39,17 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - `LeadingValueBounded` is equivalent to the conjunction of `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`. A palindromic small-remainder witness whose tail length equals the leading-block length has leading value at most `7`. The remaining non-palindromic half is `NonPalindromicLeadingValueBounded`.
 - When the remainder is below the place value, the leading part of `m * M!` is `M` or `M - 1`. Remainder zero implies leading value at most `4`. A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible. The positive-remainder bound remains open, so `LeadingPartBounded` is not claimed.
 - Trailing values at most `9` are bounded by `9`. A below-modulus surviving sum keeps the surviving count below the modulus. The trailing-value bound remains open.
+- A trailing witness with trailing value at least `5` must contain a block whose value is below `5 * digitLength T`. That exclusion does not bound the trailing value.
+- A padding zero preserves the block value while changing the digit length. On `6402374184741226`, the side factorial sums differ by `12! − 3!` after the unmatched values are removed.
+- A leading-smallest witness has a leading block of minimal factorial, and a trailing-smallest witness has a trailing block of minimal factorial. A single-block witness is both largest and smallest. On a two-block witness, leading-largest holds exactly when trailing-smallest holds, and leading-smallest holds exactly when trailing-largest holds.
+- If a smallest edge has value at least `2`, every block value is at least that edge value. A smallest edge of value `S` gives `block count * S! ≤ n`. Fixed smallest-value slices are not finite by the largest-slice argument.
+- A mixed leading-largest trailing-smallest witness with leading value at least `2` and trailing value at least `2` has every block value between the trailing value and the leading value. Equal leading and trailing values of at least `2` force leading value at most `4`.
+- Each mixed slice of fixed leading value is finite. A bound on the mixed leading value implies finiteness of the mixed class. That value bound is not claimed.
+- A witnessing truncation with no block of value less than `5` has small factorial sum `0`. A nonzero last digit therefore requires such a block.
+- The counts of the surviving block values are limited by the residue class of the member modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`.
+- A category is the union of its ten last-digit classes. The same finite-union pattern applies to residue classes, last-two-digit classes, first-digit classes, and count-residue classes. A partition helps bounding when its slices constrain a value, a length, or a count.
+- Combination conjectures, all unverified, include even last digits for smallest-edge witnesses of value at least `2`, a palindromic leading-smallest value of at most `4`, a reduction of mixed and trailing-largest members with maximal value at most `9` to `SmallValueMembers 9`, equal block values when an edge is both largest and smallest, and the opposite mixed class of leading-smallest trailing-largest witnesses.
+- Members with a witnessing truncation whose block values are all at most `9` are finite, including padded blocks. A member outside that class has a block of value at least `10` in every witnessing truncation. The intersections of that finite set with the named categories are finite.
 
 ## Examination links
 
@@ -92,4 +103,15 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T2104-palindrome-leading-bound / [03: Remaining non-palindromic half](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/03-nonpalindromic-half.md)
 - 2026-12-13T2110-trailing-surviving-sum / [02: Reduction to trailing values at least 10](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/02-reduction-from-ten.md)
 - 2026-12-13T2110-trailing-surviving-sum / [03: Below-modulus constraints and the large-sum case](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/03-below-modulus-constraints.md)
+- 2026-12-13T2134-prime-factorial-moduli / [03: Impossible all-large trailing case](../../sessions/2026-12-13T2134-prime-factorial-moduli/examinations/03-impossible-all-large.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [01: Zeros and nearby factorials](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/01-zero-counting.md)
+- 2026-12-13T2126-zero-prime-factorial-ranking / [03: Side-sum subtraction on the centered example](../../sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md)
 - 2026-12-13T2036-nonpalindromic-leading / [04: Leading-part bound](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md)
+- 2026-12-13T2036-nonpalindromic-leading / [05: Leading-smallest and trailing-smallest witnesses](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [02: Nonzero last digit requires a value less than 5](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/02-nonzero-last-digit.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [05: Modular classes for last-digit combinations](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [07: Last-digit classes and finite partitions](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [08: Other finite partitions for bounding](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md)
+- 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)

@@ -1,5 +1,30 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Finite members with block values at most 9
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`
+- Summary: A witnessing truncation whose block values are all at most `9` satisfies `n ≤ digitLength n * 9!`, including padded blocks. Those members are finite. A member outside that class has a block of value at least `10` in every witnessing truncation. The intersections with the named categories and with each last-digit class of `seq` are finite.
+
+## 2026-12-13 — Combination conjectures
+
+- Source: `Research/sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md`
+- Summary: Unverified combinations include even last digits for smallest-edge witnesses of value at least `2`, a palindromic leading-smallest value of at most `4`, a small-value reduction for maximal values at most `9`, equal block values when an edge is both largest and smallest, and the opposite mixed class.
+
+## 2026-12-13 — Blocks of value less than 5
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/02-nonzero-last-digit.md`
+- Summary: A witnessing truncation with no block of value less than `5` has small factorial sum `0`. A nonzero last digit therefore requires such a block. Last digit `0` does not by itself force such a block.
+
+## 2026-12-13 — Leading-smallest and trailing-smallest witnesses
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md`
+- Summary: A smallest edge of value at least `2` forces every block value to be at least that edge value. On a two-block witness, leading-largest is equivalent to trailing-smallest, and leading-smallest is equivalent to trailing-largest. Mixed slices of fixed leading value are finite. Fixed smallest-value slices are not finite by the largest-slice argument.
+
+## 2026-12-13 — Blocks below the survival threshold
+
+- Source: `Research/sessions/2026-12-13T2134-prime-factorial-moduli/examinations/03-impossible-all-large.md`
+- Summary: A trailing witness with trailing value at least `5` cannot have every block value at least the survival threshold for its digit length. Some block must stay below that threshold. The remaining trailing-value gap is a bound on witnesses that contain such a smaller block.
+
 ## 2026-12-13 — Leading-value bound assembly
 
 - Source: `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md`
@@ -159,3 +184,18 @@
 
 - Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`
 - Summary: When the remainder is below the place value, the leading part of `m * M!` is `M` or `M - 1`, and the corresponding quotient intervals hold. Remainder zero implies leading value at most `4`. A small remainder with leading value at least `5` and tail length at most `M / 5` is impossible. The positive-remainder bound remains open, so `LeadingPartBounded` is not claimed.
+
+## 2026-12-13 — Zeros and side-sum subtraction
+
+- Source: `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md`
+- Summary: A padding zero preserves the block value, as `02` does for value `2`. On `6402374184741226`, the two sides share `6` once, `4` twice, `7` once, and `2` once. After `3!` is removed from the left and `12!` is removed from the right, both side sums equal `5810`.
+
+## 2026-12-13 — Count classes of surviving values
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
+- Summary: The counts of values `0` or `1`, `2`, `3`, `4`, and `5` are limited by the residue class of the member. The classes constrain those counts and do not bound them.
+
+## 2026-12-13 — Finite partitions for bounding
+
+- Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md`
+- Summary: Residue classes, last-two-digit classes, first-digit classes, and count-residue classes split a category into finitely many pieces. A partition helps bounding when its slices constrain a value, a length, or a count. Digit length modulo a fixed modulus gives finitely many classes that still contain members of unbounded size.

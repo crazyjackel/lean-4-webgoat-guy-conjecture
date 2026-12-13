@@ -28,6 +28,11 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - A bounded leading value uses a finite union of finite slices over `Finset.range`, together with `Set.Finite.subset`.
 - The equal-tail leading-value bound uses `Nat.pow_succ`, `Nat.mul_factorial_pred`, `Nat.le_induction`, `Nat.add_mod`, and `Nat.mod_eq_of_lt`.
 - The surviving-sum counterexample uses `decide` on `digitLength`, `digitReversal`, and the filtered factorial sum. The count bound uses `Nat.factorial_pos`.
+- The lower-bound divisibility uses `Nat.dvd_factorial`. The vanishing surviving sum uses `List.filter_eq_nil_iff`. The vanishing residue uses `Nat.mod_eq_zero_of_dvd` and `Nat.mod_eq_of_lt`.
+- The comparison of a factorial with `5!` uses `Nat.factorial_le`. The empty small-value filter uses `List.filter_eq_nil_iff`.
+- The surviving-value congruences use `Nat.dvd_factorial`, `Nat.mod_eq_zero_of_dvd`, `Nat.add_mod`, and `Nat.mod_mod_of_dvd`. The small-value cases use `interval_cases`.
+- The finite residue partitions use `Set.Finite.biUnion`, `Finset.range`, and `Nat.mod_lt`. The leading-digit identity uses `Nat.ofDigits_append` and `Nat.ofDigits_lt_base_pow_length`.
+- The small-value bound uses `Nat.factorial_le`. Finiteness of the small-value class uses `Set.finite_le_nat`, `Set.Finite.subset`, and `Nat.pow_le_pow_right`.
 
 ## Examination links
 
@@ -63,3 +68,8 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T2054-leading-value-bound / [03: Claims that follow from the leading-value bound](../../sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md)
 - 2026-12-13T2104-palindrome-leading-bound / [02: Palindromic small-remainder leading values](../../sessions/2026-12-13T2104-palindrome-leading-bound/examinations/02-palindromic-small-remainder.md)
 - 2026-12-13T2110-trailing-surviving-sum / [01: Below-modulus counterexample](../../sessions/2026-12-13T2110-trailing-surviving-sum/examinations/01-below-modulus-counterexample.md)
+- 2026-12-13T2134-prime-factorial-moduli / [01: Divisibility from a block-value lower bound](../../sessions/2026-12-13T2134-prime-factorial-moduli/examinations/01-divisibility-from-lower-bound.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [01: Last-digit control by values underneath 5!](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [05: Modular classes for last-digit combinations](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [07: Last-digit classes and finite partitions](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md)
+- 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
