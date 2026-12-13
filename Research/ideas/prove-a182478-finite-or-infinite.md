@@ -14,4 +14,4 @@ This is the main question for OEIS A182478.
 
 ## Next check
 
-Try the leading-largest and trailing-largest finiteness claims, then study middle-pivot members.
+Finish leading-largest finiteness by bounding the leading block value, then study trailing-largest and middle-pivot members.

@@ -4,6 +4,8 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-13T1633-leading-value](sessions/2026-12-13T1633-leading-value/summary.md) — attempt to bound the leading block value
+- [2026-12-13T1615-leading-largest](sessions/2026-12-13T1615-leading-largest/summary.md) — prove or split leading-largest finiteness
 - [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
 - [2026-12-13T1054-skill-verify](sessions/2026-12-13T1054-skill-verify/summary.md) — skill and Research layout verification
 - [2026-12-13T1054-skill-setup](sessions/2026-12-13T1054-skill-setup/summary.md) — initial project examination while creating the Lean mathematics researcher skill
@@ -24,6 +26,10 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [inbox](ideas/inbox.md)
 - [Prove A182478 finite or infinite](ideas/prove-a182478-finite-or-infinite.md)
 - [Leading-largest members are finite](ideas/leading-largest-finite.md)
+- [Leading value bounded](ideas/leading-value-bounded.md)
+- [Prefix window bound](ideas/prefix-window-leading-value.md)
+- [Leading part bounded](ideas/leading-part-bounded.md)
+- [Large remainder impossible](ideas/large-remainder-impossible.md)
 - [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)
