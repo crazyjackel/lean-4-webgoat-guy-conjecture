@@ -16,4 +16,4 @@ Each fixed trailing-value slice is finite. A bound on the trailing value therefo
 
 ## Next check
 
-Use the trailing-digit modular constraints to bound the trailing value.
+Bound the surviving factorial sum below the modulus, and bound the trailing value when that sum is at least the modulus. Either route can imply `TrailingValueBounded`.

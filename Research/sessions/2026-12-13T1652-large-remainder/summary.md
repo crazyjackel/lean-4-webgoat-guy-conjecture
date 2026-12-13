@@ -13,6 +13,8 @@
 - [09: Remaining classes that could be infinite](examinations/09-remaining-infinite-class.md) — `RemainingAreMiddlePivot` is proved, and an infinite sequence forces one of the named remaining classes to be infinite
 - [10: Trailing-largest finiteness reduction](examinations/10-trailing-largest-reduction.md) — each fixed trailing-value slice is finite, and `TrailingValueBounded` implies `TrailingLargestFinite`
 - [11: Trailing digits and factorial modularity](examinations/11-trailing-modular-constraints.md) — the trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue
+- [12: Trailing-value reconstruction from the surviving sum](examinations/12-trailing-modular-reconstruction.md) — for trailing value at least `5`, the trailing value is recovered from the surviving factorial sum
+- [13: Remaining surviving-sum cases](examinations/13-trailing-surviving-sum-cases.md) — a bound on the surviving-sum cases implies `TrailingModularBound`
 
 ## Areas touched
 
@@ -33,6 +35,7 @@
 - Trailing-largest members are finite
 - Trailing value bounded
 - Trailing modular bound
+- Trailing surviving-sum cases
 - Middle-pivot remainder
 - Prefix window bound
 - Prefix-window large remainder bound
@@ -49,3 +52,5 @@
 - If `seq` is infinite, then the longer leading-largest members, the trailing-largest members that are not leading-largest, or the middle-pivot members outside both edge classes are infinite.
 - `TrailingLargestFinite` follows from `TrailingValueBounded`. The trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue.
 - `TrailingValueBounded` and `TrailingModularBound` remain open.
+- For trailing value at least `5`, the trailing value equals the surviving sum when that sum is below `10^(digitLength T)`.
+- `TrailingSurvivingSumBelowModulus`, `TrailingSurvivingSumBounded`, and `TrailingSurvivingSumLarge` remain open.

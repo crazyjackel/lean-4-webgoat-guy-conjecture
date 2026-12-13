@@ -20,4 +20,4 @@ The trailing value equals `n % 10^L`. Factorials of values at least `5` vanish m
 
 ## Next check
 
-Use the surviving factorial sum to bound the trailing value, then apply `trailingLargestFinite_of_trailingValueBounded`.
+Bound the surviving factorial sum below the modulus, and bound the trailing value when that sum is at least the modulus. Then apply `trailingLargestFinite_of_trailingValueBounded`.

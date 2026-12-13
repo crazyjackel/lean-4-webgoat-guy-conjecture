@@ -64,3 +64,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
 - Summary: The same file proves that a trailing block value equals `n % 10^L`, and that the surviving factorial sum determines the trailing residue. `TrailingModularBound` implies `TrailingValueBounded`.
+
+## 2026-12-13 — Trailing-value reconstruction
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
+- Summary: For trailing value at least `5`, the trailing value equals the surviving sum modulo `10^(digitLength T)`, and equals the surviving sum when that sum is below the modulus. A single-block trailing-largest witness has trailing value at most `2`.
+
+## 2026-12-13 — Surviving-sum implications
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md`
+- Summary: If the surviving sum is below the modulus and that sum is bounded, then `TrailingModularBound` holds. If the below-modulus sum is bounded and the large case has bounded trailing values, then `TrailingModularBound` holds. Those surviving-sum claims remain unproved.

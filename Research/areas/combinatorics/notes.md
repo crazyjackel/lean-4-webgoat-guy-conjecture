@@ -59,3 +59,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md`
 - Summary: A trailing-largest witness with trailing value `T` has sum at most the digit length times `T!`. Each fixed trailing-value slice is therefore finite. Trailing values `0` and `1` give finite slices. The remaining gap is a bound on the trailing value.
+
+## 2026-12-13 — Surviving blocks
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
+- Summary: A single-block trailing-largest witness has trailing value at most `2`. Surviving blocks for modulus `10^m` have value less than `5 * m`, and their factorial sum is at most the number of surviving blocks times `(5 * m - 1)!`.

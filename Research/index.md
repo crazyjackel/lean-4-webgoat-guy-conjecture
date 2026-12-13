@@ -38,6 +38,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
 - [Trailing value bounded](ideas/trailing-value-bounded.md)
 - [Trailing modular bound](ideas/trailing-modular-bound.md)
+- [Trailing surviving-sum cases](ideas/trailing-surviving-sum.md)
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
 - [Remaining infinite class](ideas/remaining-infinite-class.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)

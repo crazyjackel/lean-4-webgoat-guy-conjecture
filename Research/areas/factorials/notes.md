@@ -44,3 +44,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
 - Summary: Factorials of values at least `5` end in `0`. Factorials of values at least `10` end in `00`. The last digits of `0!` through `4!` are `1`, `1`, `2`, `6`, and `4`. A factorial divisible by a power of `10` contributes nothing to the corresponding residue of the truncation sum.
+
+## 2026-12-13 — Divisibility by a power of ten
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
+- Summary: If `5 * d ≤ T`, then `10^d` divides `T!`. For `T ≥ 5`, this applies with `d = digitLength T`. A factorial not divisible by `10^m` comes from a value less than `5 * m`.

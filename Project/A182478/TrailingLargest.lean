@@ -1,6 +1,7 @@
 import Project.A182478.PivotClass
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Data.Nat.Factorial.BigOperators
 import Mathlib.Data.Nat.ModEq
 
 /-!
@@ -458,5 +459,334 @@ theorem trailingLargestFinite_of_trailingModularBound
     (hB : TrailingModularBound) : TrailingLargestFinite :=
   trailingLargestFinite_of_trailingValueBounded
     (trailingValueBounded_of_trailingModularBound hB)
+
+/-- If the trailing block is the whole digit string, the trailing value is at most `2`. -/
+theorem trailing_value_le_two_of_single_block {n T : ℕ} {b : List ℕ}
+    (hT : IsTruncation n [b])
+    (hS : truncationSum [b] = n)
+    (hval : blockValue b = T) :
+    T ≤ 2 := by
+  have hnfac : n = Nat.factorial T := by
+    simpa [truncationSum, blockFactorial, hval] using hS.symm
+  have hmod : T = n % 10 ^ b.length := by
+    simpa [hval] using trailing_value_eq_mod (init := []) hT
+  have hlen : b.length = digitLength n := by
+    have hflat : b = decimalDigits n := by
+      simpa using hT.2.2
+    simp [digitLength, hflat]
+  have hnlt : n < 10 ^ digitLength n := lt_pow_digitLength n
+  have hnT : n = T := by
+    have : n % 10 ^ digitLength n = n := Nat.mod_eq_of_lt hnlt
+    simpa [hlen, this] using hmod.symm
+  have hfac : T = Nat.factorial T := hnT.symm.trans hnfac
+  by_cases hsmall : T ≤ 2
+  · exact hsmall
+  · have hge : 3 ≤ T := by omega
+    have hlt : T < Nat.factorial T := Nat.lt_factorial_self hge
+    exact (Nat.ne_of_lt hlt hfac).elim
+
+theorem trailing_block_length_ge_digitLength_of_truncation {n : ℕ}
+    {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hv : blockValue b ≠ 0) :
+    digitLength (blockValue b) ≤ b.length :=
+  trailing_block_length_ge_digitLength (hT.2.1 b (by simp)).2 hv
+
+theorem five_mul_le_ten_pow_pred : ∀ d, 2 ≤ d → 5 * d ≤ 10 ^ (d - 1)
+  | 0, h => by omega
+  | 1, h => by omega
+  | 2, _ => by decide
+  | d + 3, _ => by
+    have ih : 5 * (d + 2) ≤ 10 ^ (d + 1) :=
+      five_mul_le_ten_pow_pred (d + 2) (by omega)
+    have hmul : 10 * (5 * (d + 2)) ≤ 10 * 10 ^ (d + 1) :=
+      Nat.mul_le_mul_left 10 ih
+    have hpow : 10 * 10 ^ (d + 1) = 10 ^ (d + 2) := by
+      rw [Nat.mul_comm, ← Nat.pow_succ]
+    have hstep : 5 * (d + 3) ≤ 10 * (5 * (d + 2)) := by omega
+    have : d + 3 - 1 = d + 2 := by omega
+    rw [this]
+    exact le_trans hstep (le_trans hmul (le_of_eq hpow))
+
+theorem digitLength_eq_one_of_lt_ten {T : ℕ} (hpos : 1 ≤ T) (hlt : T < 10) :
+    digitLength T = 1 := by
+  have hge : 1 ≤ digitLength T :=
+    Nat.succ_le_of_lt (digitLength_pos_of_ne_zero (by omega))
+  have hle : digitLength T ≤ 1 := by
+    have : T < 10 ^ 1 := by simpa using hlt
+    have hlen : (Nat.digits 10 T).length ≤ 1 :=
+      (Nat.digits_length_le_iff (by decide : 1 < 10) T).mpr this
+    simpa [digitLength, decimalDigits, List.length_reverse] using hlen
+  exact le_antisymm hle hge
+
+theorem digitLength_ten : digitLength 10 = 2 := by
+  decide
+
+theorem five_mul_digitLength_le {T : ℕ} (hT : 5 ≤ T) :
+    5 * digitLength T ≤ T := by
+  by_cases hsmall : T < 10
+  · have hlen : digitLength T = 1 :=
+      digitLength_eq_one_of_lt_ten (by omega) hsmall
+    simp [hlen]
+    exact hT
+  · have hge : 10 ≤ T := Nat.le_of_not_gt hsmall
+    have hlen : 2 ≤ digitLength T := by
+      have := digitLength_mono hge
+      simpa [digitLength_ten] using this
+    have hpow : 10 ^ (digitLength T - 1) ≤ T :=
+      pow_digitLength_le (by omega)
+    exact le_trans (five_mul_le_ten_pow_pred _ hlen) hpow
+
+theorem pow_dvd_factorial_of_mul_le {p d T : ℕ} (hp : 1 ≤ p)
+    (h : p * d ≤ T) : p ^ d ∣ Nat.factorial T := by
+  let s : Finset ℕ := (Finset.range d).image fun i => p * (i + 1)
+  have himage : s.prod id = ∏ i ∈ Finset.range d, p * (i + 1) := by
+    refine Finset.prod_image ?_
+    intro i _ j _ hij
+    have := Nat.eq_of_mul_eq_mul_left (Nat.succ_le_iff.mp hp) hij
+    omega
+  have hprod :
+      (∏ i ∈ Finset.range d, p * (i + 1)) =
+        p ^ d * Nat.factorial d := by
+    rw [Finset.prod_mul_distrib, Finset.prod_const, Finset.card_range]
+    congr 1
+    exact (Nat.factorial_eq_prod_range_add_one d).symm
+  have hsub : s ⊆ (Finset.range T).image fun i => i + 1 := by
+    intro x hx
+    obtain ⟨i, hi, rfl⟩ := Finset.mem_image.mp hx
+    have hi' : i < d := Finset.mem_range.mp hi
+    have hxle : p * (i + 1) ≤ T :=
+      le_trans (Nat.mul_le_mul_left p (Nat.succ_le_of_lt hi')) h
+    have hxpos : 1 ≤ p * (i + 1) :=
+      Nat.succ_le_of_lt (Nat.mul_pos (Nat.succ_le_iff.mp hp) (Nat.succ_pos i))
+    refine Finset.mem_image.mpr ⟨p * (i + 1) - 1, ?_, ?_⟩
+    · exact Finset.mem_range.mpr (Nat.sub_lt_left_of_lt_add hxpos (by omega))
+    · omega
+  have hinj : ∀ i ∈ Finset.range T, ∀ j ∈ Finset.range T, i + 1 = j + 1 → i = j := by
+    intro i _ j _ hij
+    omega
+  have hfac :
+      ((Finset.range T).image fun i => i + 1).prod id = Nat.factorial T := by
+    rw [Finset.prod_image hinj]
+    exact (Nat.factorial_eq_prod_range_add_one T).symm
+  have hdvd : s.prod id ∣ Nat.factorial T := by
+    have := Finset.prod_dvd_prod_of_subset s
+      ((Finset.range T).image fun i => i + 1) id hsub
+    simpa [hfac] using this
+  have : p ^ d ∣ s.prod id := by
+    rw [himage, hprod]
+    exact Nat.dvd_mul_right _ _
+  exact Nat.dvd_trans this hdvd
+
+theorem ten_pow_dvd_factorial_of_mul_le {d T : ℕ} (h : 5 * d ≤ T) :
+    10 ^ d ∣ Nat.factorial T := by
+  have h2 : 2 * d ≤ T := le_trans (Nat.mul_le_mul_right d (by decide : 2 ≤ 5)) h
+  have hdvd2 : 2 ^ d ∣ Nat.factorial T := pow_dvd_factorial_of_mul_le (by decide) h2
+  have hdvd5 : 5 ^ d ∣ Nat.factorial T := pow_dvd_factorial_of_mul_le (by decide) h
+  have hcop : Nat.Coprime (2 ^ d) (5 ^ d) :=
+    Nat.Coprime.pow d d (by decide : Nat.Coprime 2 5)
+  have hdvd : 2 ^ d * 5 ^ d ∣ Nat.factorial T :=
+    Nat.Coprime.mul_dvd_of_dvd_of_dvd hcop hdvd2 hdvd5
+  have hpow : 10 ^ d = 2 ^ d * 5 ^ d := by
+    rw [show (10 : ℕ) = 2 * 5 from rfl, Nat.mul_pow]
+  rwa [hpow]
+
+theorem ten_pow_digitLength_dvd_factorial {T : ℕ} (hT : 5 ≤ T) :
+    10 ^ digitLength T ∣ Nat.factorial T :=
+  ten_pow_dvd_factorial_of_mul_le (five_mul_digitLength_le hT)
+
+theorem trailing_eq_surviving_mod {n T : ℕ} {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T) :
+    T = survivingFactorialSum (init ++ [b]) (digitLength T) %
+      10 ^ digitLength T := by
+  have hlen : digitLength T ≤ b.length := by
+    have := trailing_block_length_ge_digitLength_of_truncation hT (by omega : blockValue b ≠ 0)
+    simpa [hval] using this
+  have hdvd := ten_pow_digitLength_dvd_factorial hge
+  have hmod := trailing_mod_eq_surviving hT hS hval hlen hdvd
+  have hlt : T < 10 ^ digitLength T := lt_pow_digitLength T
+  have : T % 10 ^ digitLength T = T := Nat.mod_eq_of_lt hlt
+  exact this.symm.trans hmod
+
+theorem trailing_eq_surviving_of_lt {n T : ℕ} {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T)
+    (hlt :
+      survivingFactorialSum (init ++ [b]) (digitLength T) <
+        10 ^ digitLength T) :
+    T = survivingFactorialSum (init ++ [b]) (digitLength T) := by
+  have heq := trailing_eq_surviving_mod hT hS hval hge
+  have hmod :
+      survivingFactorialSum (init ++ [b]) (digitLength T) % 10 ^ digitLength T =
+        survivingFactorialSum (init ++ [b]) (digitLength T) :=
+    Nat.mod_eq_of_lt hlt
+  exact heq.trans hmod
+
+theorem surviving_value_lt_of_not_dvd {k m : ℕ} (_hm : 1 ≤ m)
+    (h : ¬ 10 ^ m ∣ Nat.factorial k) : k < 5 * m := by
+  by_contra hge
+  have hle : 5 * m ≤ k := Nat.le_of_not_gt hge
+  exact h (ten_pow_dvd_factorial_of_mul_le hle)
+
+theorem survivingFactorialSum_le (bs : List (List ℕ)) (m : ℕ) (hm : 1 ≤ m) :
+    survivingFactorialSum bs m ≤
+      (bs.filter fun b => decide (¬ 10 ^ m ∣ blockFactorial b)).length *
+        Nat.factorial (5 * m - 1) := by
+  refine sum_map_le_length_mul
+    (bs.filter fun b => decide (¬ 10 ^ m ∣ blockFactorial b))
+    blockFactorial (Nat.factorial (5 * m - 1)) ?_
+  intro b hb
+  have hsurv : ¬ 10 ^ m ∣ blockFactorial b :=
+    of_decide_eq_true (List.mem_filter.mp hb).2
+  have hlt : blockValue b < 5 * m :=
+    surviving_value_lt_of_not_dvd hm (by simpa [blockFactorial] using hsurv)
+  have : blockValue b ≤ 5 * m - 1 := Nat.le_pred_of_lt hlt
+  exact Nat.factorial_le this
+
+/-- For a trailing-largest witness with trailing value at least `5`, the surviving
+sum at modulus `10^(digitLength T)` is smaller than that modulus. -/
+def TrailingSurvivingSumBelowModulus : Prop :=
+  ∀ (n T : ℕ) (init : List (List ℕ)) (b : List ℕ),
+    5 ≤ T →
+    IsTruncation n (init ++ [b]) →
+    truncationSum (init ++ [b]) = n →
+    TrailingIsLargest (init ++ [b]) →
+    blockValue b = T →
+      survivingFactorialSum (init ++ [b]) (digitLength T) <
+        10 ^ digitLength T
+
+/-- The surviving sum below the modulus is bounded on trailing-largest witnesses. -/
+def TrailingSurvivingSumBounded : Prop :=
+  ∃ B : ℕ, ∀ (n T : ℕ) (init : List (List ℕ)) (b : List ℕ),
+    5 ≤ T →
+    IsTruncation n (init ++ [b]) →
+    truncationSum (init ++ [b]) = n →
+    TrailingIsLargest (init ++ [b]) →
+    blockValue b = T →
+    survivingFactorialSum (init ++ [b]) (digitLength T) <
+      10 ^ digitLength T →
+      survivingFactorialSum (init ++ [b]) (digitLength T) ≤ B
+
+/-- Trailing values are bounded when the surviving sum is at least the modulus. -/
+def TrailingSurvivingSumLarge : Prop :=
+  ∃ B : ℕ, ∀ (n T : ℕ) (init : List (List ℕ)) (b : List ℕ),
+    5 ≤ T →
+    IsTruncation n (init ++ [b]) →
+    truncationSum (init ++ [b]) = n →
+    TrailingIsLargest (init ++ [b]) →
+    blockValue b = T →
+    10 ^ digitLength T ≤
+      survivingFactorialSum (init ++ [b]) (digitLength T) →
+      T ≤ B
+
+theorem trailing_value_le_of_surviving_bounded
+    {n T B : ℕ} {init : List (List ℕ)} {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T)
+    (hlt :
+      survivingFactorialSum (init ++ [b]) (digitLength T) <
+        10 ^ digitLength T)
+    (hB : survivingFactorialSum (init ++ [b]) (digitLength T) ≤ B) :
+    T ≤ B := by
+  have heq := trailing_eq_surviving_of_lt hT hS hval hge hlt
+  rwa [heq]
+
+theorem trailingValueBounded_of_below_and_bounded
+    (hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded) :
+    TrailingValueBounded := by
+  obtain ⟨B, hB⟩ := hBound
+  refine ⟨max 4 B, ?_⟩
+  intro T hne
+  obtain ⟨n, hn⟩ := hne
+  obtain ⟨init, b, hT, hS, hL, hval⟩ := hn
+  by_cases hsmall : T < 5
+  · exact le_trans (by omega : T ≤ 4) (le_max_left _ _)
+  · have hge : 5 ≤ T := Nat.le_of_not_gt hsmall
+    have hlt := hBelow n T init b hge hT hS hL hval
+    have hle := hB n T init b hge hT hS hL hval hlt
+    have := trailing_value_le_of_surviving_bounded hT hS hval hge hlt hle
+    exact le_trans this (le_max_right _ _)
+
+theorem trailingValueBounded_of_surviving_bounds
+    (_hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded)
+    (hLarge : TrailingSurvivingSumLarge) :
+    TrailingValueBounded := by
+  obtain ⟨B1, hB1⟩ := hBound
+  obtain ⟨B2, hB2⟩ := hLarge
+  refine ⟨max 4 (max B1 B2), ?_⟩
+  intro T hne
+  obtain ⟨n, hn⟩ := hne
+  obtain ⟨init, b, hT, hS, hL, hval⟩ := hn
+  by_cases hsmall : T < 5
+  · exact le_trans (by omega : T ≤ 4) (le_max_left _ _)
+  · have hge : 5 ≤ T := Nat.le_of_not_gt hsmall
+    by_cases hlt :
+        survivingFactorialSum (init ++ [b]) (digitLength T) <
+          10 ^ digitLength T
+    · have hle := hB1 n T init b hge hT hS hL hval hlt
+      have := trailing_value_le_of_surviving_bounded hT hS hval hge hlt hle
+      exact le_trans this (le_trans (le_max_left B1 B2) (le_max_right 4 _))
+    · have hgeSum :
+          10 ^ digitLength T ≤
+            survivingFactorialSum (init ++ [b]) (digitLength T) :=
+        Nat.le_of_not_gt hlt
+      have := hB2 n T init b hge hT hS hL hval hgeSum
+      exact le_trans this (le_trans (le_max_right B1 B2) (le_max_right 4 _))
+
+theorem trailingLargestFinite_of_below_and_bounded
+    (hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded) :
+    TrailingLargestFinite :=
+  trailingLargestFinite_of_trailingValueBounded
+    (trailingValueBounded_of_below_and_bounded hBelow hBound)
+
+theorem trailingLargestFinite_of_surviving_bounds
+    (hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded)
+    (hLarge : TrailingSurvivingSumLarge) :
+    TrailingLargestFinite :=
+  trailingLargestFinite_of_trailingValueBounded
+    (trailingValueBounded_of_surviving_bounds hBelow hBound hLarge)
+
+theorem trailingModularBound_of_below_and_bounded
+    (hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded) :
+    TrailingModularBound := by
+  obtain ⟨B, hB⟩ := trailingValueBounded_of_below_and_bounded hBelow hBound
+  refine ⟨B, ?_⟩
+  intro n T init b hT hS hL hval _ _ _
+  exact hB T ⟨n, init, b, hT, hS, hL, hval⟩
+
+theorem trailingModularBound_of_surviving_bounds
+    (hBelow : TrailingSurvivingSumBelowModulus)
+    (hBound : TrailingSurvivingSumBounded)
+    (hLarge : TrailingSurvivingSumLarge) :
+    TrailingModularBound := by
+  obtain ⟨B, hB⟩ := trailingValueBounded_of_surviving_bounds hBelow hBound hLarge
+  refine ⟨B, ?_⟩
+  intro n T init b hT hS hL hval _ _ _
+  exact hB T ⟨n, init, b, hT, hS, hL, hval⟩
+
+theorem trailing_eq_surviving_mod_of_large {n T : ℕ} {init : List (List ℕ)}
+    {b : List ℕ}
+    (hT : IsTruncation n (init ++ [b]))
+    (hS : truncationSum (init ++ [b]) = n)
+    (hval : blockValue b = T)
+    (hge : 5 ≤ T)
+    (_hlarge :
+      10 ^ digitLength T ≤
+        survivingFactorialSum (init ++ [b]) (digitLength T)) :
+    T = survivingFactorialSum (init ++ [b]) (digitLength T) %
+      10 ^ digitLength T :=
+  trailing_eq_surviving_mod hT hS hval hge
 
 end A182478

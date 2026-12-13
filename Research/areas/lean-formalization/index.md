@@ -25,6 +25,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `Project/A182478/PivotClass.lean` proves `RemainingAreMiddlePivot` and names the remaining infinite-construction classes.
 - `Project/A182478/TrailingLargest.lean` proves fixed-trailing-value finiteness and the implication from `TrailingValueBounded` to `TrailingLargestFinite`.
 - `TrailingValueBounded` and `TrailingModularBound` remain named `Prop`s.
+- For trailing value at least `5`, the trailing value is recovered from the surviving factorial sum. The remaining claims are `TrailingSurvivingSumBelowModulus`, `TrailingSurvivingSumBounded`, and `TrailingSurvivingSumLarge`.
 
 ## Examination links
 
@@ -47,3 +48,5 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)
 - 2026-12-13T1652-large-remainder / [10: Trailing-largest finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md)
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
+- 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
+- 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)

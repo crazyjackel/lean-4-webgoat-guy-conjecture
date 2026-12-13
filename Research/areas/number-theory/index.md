@@ -16,6 +16,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - The prefix-window bound on the leading value follows from `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`. The current proved facts do not establish that bound.
 - If A182478 is infinite, one of the remaining construction classes is infinite: longer leading-largest members, trailing-largest members that are not leading-largest, or middle-pivot members outside both edge classes.
 - Each fixed trailing-value slice is finite. The trailing value equals `n % 10^L`, and the surviving factorial sum determines the trailing residue.
+- For trailing value at least `5`, the trailing value equals the surviving sum when that sum is below `10^(digitLength T)`. The remaining gap is a bound on that sum.
 
 ## Examination links
 
@@ -35,3 +36,5 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T1652-large-remainder / [09: Remaining classes that could be infinite](../../sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md)
 - 2026-12-13T1652-large-remainder / [10: Trailing-largest finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md)
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
+- 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
+- 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)

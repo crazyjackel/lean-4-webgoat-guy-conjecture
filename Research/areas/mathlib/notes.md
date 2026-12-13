@@ -34,3 +34,8 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
 - Summary: `Nat.self_mod_pow_eq_ofDigits_take` identifies `n % 10^L` with the least significant `L` digits. `Nat.dvd_factorial` and `Nat.factorial_dvd_factorial` show that factorials of large enough values are divisible by powers of `10`. `Nat.mod_mod_of_dvd` compares residues modulo a divisor of a power of `10`.
+
+## 2026-12-13 — Factorial as a product
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
+- Summary: `Nat.factorial_eq_prod_range_add_one` writes `T!` as the product of `1` through `T`. `Finset.prod_image` and `Finset.prod_dvd_prod_of_subset` then show that the product of the first `d` multiples of `p` divides `T!` when `p * d ≤ T`. `Nat.Coprime.pow` combines the powers of `2` and `5`.

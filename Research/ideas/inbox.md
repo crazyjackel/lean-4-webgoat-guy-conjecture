@@ -13,6 +13,7 @@
 - [Trailing-largest members are finite](trailing-largest-finite.md) — active — reduced to bounded trailing block values
 - [Trailing value bounded](trailing-value-bounded.md) — active — bound the trailing block value of a trailing-largest witness
 - [Trailing modular bound](trailing-modular-bound.md) — active — modular constraints on the trailing digits bound the trailing value
+- [Trailing surviving-sum cases](trailing-surviving-sum.md) — active — the surviving sum determines the trailing value, and the remaining gap is a bound on that sum
 - [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
 - [Remaining infinite class](remaining-infinite-class.md) — active — longer leading-largest members, trailing-largest members outside the leading-largest class, and middle-pivot members outside both edge classes
 - [Centered pivot construction](centered-pivot-construction.md) — inbox — study largest blocks in the exact center

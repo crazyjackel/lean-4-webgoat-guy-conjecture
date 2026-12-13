@@ -12,3 +12,4 @@
 - Narrow `LargeRemainderMiddleBand` with comparisons that hold for every leading value at least `8`.
 - Show how tight the current remainder bounds are, and name the classes that could still support an infinite construction.
 - Work on trailing-largest finiteness, using modular constraints on the trailing digits and modularity interactions with factorials.
+- Try to establish `TrailingModularBound`.

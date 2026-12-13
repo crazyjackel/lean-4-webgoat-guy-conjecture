@@ -59,3 +59,13 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`
 - Summary: A trailing block of length `L` has value `n % 10^L`. The last digit of a member equals the sum of the factorials of blocks with value less than `5`, modulo `10`. The surviving factorial sum determines the trailing residue modulo `10^m`.
+
+## 2026-12-13 — Trailing-value reconstruction
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
+- Summary: For trailing value at least `5`, `10^(digitLength T)` divides `T!`, and the trailing value equals the surviving factorial sum modulo that power of `10`. If the surviving sum is smaller than the modulus, the trailing value equals that sum.
+
+## 2026-12-13 — Surviving-sum bound
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md`
+- Summary: A bound on the surviving sum below the modulus, together with a bound on the large surviving-sum case, implies `TrailingModularBound`. Those bounds remain open.

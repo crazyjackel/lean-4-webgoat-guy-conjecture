@@ -14,6 +14,12 @@ In Lean this is `TrailingModularBound`. If it holds, then `TrailingValueBounded`
 
 The trailing value equals `n % 10^L`. Factorials of values at least `5` vanish modulo `10`, and larger factorials vanish modulo higher powers of `10`. The surviving factorial sum therefore determines the trailing residue.
 
+## Current status
+
+For trailing value at least `5`, the trailing value equals the surviving sum modulo `10^(digitLength T)`. If that sum is smaller than the modulus, the trailing value equals the surviving sum. The reconstruction does not by itself bound the trailing value.
+
+If the surviving sum is below the modulus and that sum is bounded, then `TrailingModularBound` holds. If the below-modulus sum is bounded and the large case has bounded trailing values, then `TrailingModularBound` holds.
+
 ## Next check
 
-Bound the trailing value from the surviving factorial sum, including the case where that sum is not smaller than the modulus.
+Bound the surviving sum below the modulus, and bound the trailing value when the surviving sum is at least the modulus.
