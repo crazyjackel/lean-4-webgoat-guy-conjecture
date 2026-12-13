@@ -44,3 +44,48 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`
 - Summary: `Nat.digits_ofDigits` recovers the digits of a reversed representation when the last digit is nonzero. `Nat.digits_def'` identifies the last digit with the residue modulo `10`. `Nat.ofDigits_append_zero` and `Nat.ofDigits_lt_base_pow_length` show that a trailing zero makes the reversed value smaller than the original number. `List.map_reverse` and `List.dropLast_append_getLast` describe the reversed blocks.
+
+## 2026-12-13 — Palindromic digit suffixes
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`
+- Summary: `List.reverse_take` identifies the reverse of a prefix with a suffix of the reversed list. `List.head?_reverse` compares the first and last digits of a palindrome. `Nat.lt_factorial_self` excludes a one-block two-digit palindrome, and `Nat.lt_base_pow_length_digits` bounds a number by a power of `10` given its digit length.
+
+## 2026-12-13 — Leading digits and one-digit factorials
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/18-palindromic-leading-constraints.md`
+- Summary: `List.head_take` identifies the first digit of a prefix with the first digit of the number. `List.reverse_drop` turns the reverse of a suffix into a prefix of the little-endian digits. `Nat.self_mod_pow_eq_ofDigits_take` then recovers `n % 10^L`, and `Nat.ofDigits_digits` recovers `M`. `Nat.factorial_le` bounds the factorial of a one-digit block by `9!`.
+
+## 2026-12-13 — Palindromic trailing residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md`
+- Summary: `Nat.self_mod_pow_eq_ofDigits_take` identifies the suffix value of a palindromic leading-largest member with `digitReversal M`. `Nat.mod_mod_of_dvd` compares the trailing value with that suffix when the trailing block is long enough. `Nat.mod_le` then gives `T ≥ digitReversal M`, and `Nat.mod_eq_of_lt` recovers `T` when the trailing block has length `digitLength M`. `List.dropLast_append_getLast` writes a symmetric witness in trailing form.
+
+## 2026-12-13 — Bounded block values and factorial growth
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md`
+- Summary: `Nat.ofDigits_lt_base_pow_length` bounds a block of length at most `L` by `10 ^ L`, and `Nat.factorial_le` then bounds its factorial by `(10 ^ L - 1)!`. `Nat.pow_succ` and `Nat.pow_mul` compare `10 ^ digitLength M` with `10 * M`. `Nat.le_induction` proves `100 * M ^ 2 ≤ M!` for `M ≥ 7`.
+
+## 2026-12-13 — Padded digits and powers of ten in factorials
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md`
+- Summary: `Nat.digits_ofDigits` recovers a block from its value when the first digit is nonzero. `Nat.digits_zero_of_eq_zero` shows that a zero block value consists of zero digits. `Finset.prod_image` and `Finset.prod_dvd_prod_of_subset` show that the product of the first `k` multiples of `5`, and of `2`, divides `M!` when those multiples are at most `M`. `Nat.Coprime.pow` and `Nat.Coprime.mul_dvd_of_dvd_of_dvd` then give divisibility by `10 ^ k`. `Nat.digits_def'` identifies the digits of `10 ^ k` and of `2 * 10 ^ k`.
+
+## 2026-12-13 — Palindromic two-block digits and three-block residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md`
+- Summary: `Nat.digits_def'` identifies the digits of `d * 10 ^ k` when `1 ≤ d ≤ 9`. `Nat.digits_zero_of_eq_zero` shows that a digit reversal at most `4` leaves only trailing zeros after the first digit. `Nat.eq_of_mul_eq_mul_left` cancels a positive leading value. `Nat.mod_eq_of_lt` recovers a residue smaller than the modulus. `Nat.pow_mul` and `Nat.mul_pow` compare `10 ^ (3 * digitLength M)` with `1000 * M ^ 3`. `Nat.le_induction` proves `1000 * M ^ 3 ≤ M!` for `M ≥ 12`. `Nat.self_le_factorial` compares a trailing value at most `4` with its factorial.
+
+## 2026-12-13 — Factorial growth against a fixed power
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md`
+- Summary: `Nat.factorial_succ` and `Nat.le_mul_of_pos_right` show that `M ≤ M!`. Induction on the exponent then gives, for each `k` and coefficient `C`, a bound `B` such that `C * M ^ k ≤ M!` whenever `B ≤ M`. `Nat.pow_mul` and `Nat.mul_pow` compare `10 ^ (k * digitLength M)` with `10 ^ k * M ^ k`. `List.sum_append` writes the factorial sum of a leading block, the middle blocks, and a trailing block.
+
+## 2026-12-13 — Finite unions of block-count classes
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md`
+- Summary: `Set.Finite.biUnion` shows that a finite union of finite sets is finite. `Finset.range` indexes the block counts at most `K`. `List.length_eq_zero_iff` identifies a list of length `0` with the empty list.
+
+## 2026-12-13 — Two-block residues and three-block factorial divisibility
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md`
+- Summary: `Nat.mod_mod_of_dvd` reduces a residue modulo `10 ^ digitLength M` to a residue modulo `10`, `100`, or `1000`. `Nat.div_add_mod` and `Nat.mul_div_le` compare a trailing value with `10 ^ (T / 5)`. `Nat.pow_dvd_pow` transfers divisibility from `10 ^ 5` to a higher power of `10`. `List.dropLast_append_getLast` writes a list of length at least `2` as a leading block, a middle list, and a trailing block.

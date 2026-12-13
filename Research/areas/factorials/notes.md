@@ -1,5 +1,15 @@
 # Notes: factorials
 
+## 2026-12-13 — One-digit block factorials
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md`
+- Summary: A one-digit block has value at most `9`, so its factorial is at most `9!`. A member split into one-digit blocks is therefore at most `digitLength n * 9!`.
+
+## 2026-12-13 — Two-digit palindromic factorials
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`
+- Summary: A two-digit palindrome cannot equal its own factorial. Two equal digits `a` cannot satisfy `2 * a! = 11 * a` for `a` from `1` to `9`.
+
 ## 2026-12-13 — Shared factorial residues
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
@@ -54,3 +64,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
 - Summary: If `5 * d ≤ T`, then `10^d` divides `T!`. For `T ≥ 5`, this applies with `d = digitLength T`. A factorial not divisible by `10^m` comes from a value less than `5 * m`.
+
+## 2026-12-13 — Trailing zeros of a large leading factorial
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md`
+- Summary: For `M ≥ 100`, `digitLength M ≤ M / 5`, so `10 ^ digitLength M` divides `M!`. A longer-trailing two-block palindromic residue then forces `T! = T`, hence `T = 1` or `T = 2`. The resulting forms of `M` make `M!` a power of `10` or twice a power of `10`, which cannot be divisible by `3`.
+
+## 2026-12-13 — Three-block factorial residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md`
+- Summary: A three-block witness satisfies `n = M! + U! + T!`. For `M ≥ 100`, the leading factorial vanishes modulo `10 ^ digitLength M`, so the low digits are determined by `U! + T!`. If both values are at least `5 * digitLength M`, both factorials vanish modulo that power of `10`. A middle value at most `4` has factorial at most `24`. For `M ≥ 12`, `1000 * M ^ 3 ≤ M!`.
+
+## 2026-12-13 — Middle factorial sums
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md`
+- Summary: The middle factorial sum is the sum of the factorials of the middle blocks. If every middle value is at most `4`, that sum is at most `24` times the number of middle blocks. For each fixed exponent, a constant multiple of a power of `M` is at most `M!` once `M` is large enough.
+
+## 2026-12-13 — Three-block trailing factorials
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md`
+- Summary: A trailing value at least `15` has `10 ^ (T / 5)` dividing `T!`, and `T < 10 ^ (T / 5)`. A middle value at most `4` has factorial `1`, `2`, `6`, or `24`. The residue then forces the trailing value to equal that middle factorial, and the remaining case forces `10 ^ digitLength M` to divide `24!`.

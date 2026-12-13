@@ -4,7 +4,8 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
-- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value, reduce trailing-largest finiteness to a trailing-value bound, and link the two edge classes
+- [2026-12-13T2036-nonpalindromic-leading](sessions/2026-12-13T2036-nonpalindromic-leading/summary.md) — split leading-largest and trailing-largest members into palindromic and non-palindromic classes, and reduce non-palindromic finiteness to a value bound
+- [2026-12-13T1652-large-remainder](sessions/2026-12-13T1652-large-remainder/summary.md) — compare large remainders with the trailing place value, reduce trailing-largest finiteness to a trailing-value bound, link the two edge classes, prove that two-block palindromic members are empty, bound several three-block length classes, and reduce palindromic finiteness to finite block counts
 - [2026-12-13T1633-leading-value](sessions/2026-12-13T1633-leading-value/summary.md) — attempt to bound the leading block value
 - [2026-12-13T1615-leading-largest](sessions/2026-12-13T1615-leading-largest/summary.md) — prove or split leading-largest finiteness
 - [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
@@ -42,5 +43,8 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
 - [Remaining infinite class](ideas/remaining-infinite-class.md)
 - [Edge finiteness link](ideas/edge-finiteness-link.md)
+- [Palindromic block-factorion finiteness](ideas/palindromic-members-finite.md)
+- [Non-palindromic leading-largest finiteness](ideas/nonpalindromic-leading-largest-finite.md)
+- [Non-palindromic trailing-largest finiteness](ideas/nonpalindromic-trailing-largest-finite.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)
 - [Pivot tree of second pivots](ideas/pivot-tree.md)

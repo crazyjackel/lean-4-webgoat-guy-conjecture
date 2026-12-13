@@ -1,0 +1,10 @@
+# Session 2026-12-13T2036-nonpalindromic-leading
+
+- Started: 2026-12-13T20:36:09+00:00
+- Focus: non-palindromic leading-largest and trailing-largest formalization
+- Areas: combinatorics, number-theory, lean-formalization
+
+## Request log
+
+- Formalize non-palindromic leading-largest members, assuming the palindromic leading-largest class is finite, and reduce non-palindromic finiteness to a leading-value bound.
+- Formalize non-palindromic trailing-largest members, using finiteness of the palindromic trailing-largest class for the full trailing-largest class, and reduce non-palindromic finiteness to a trailing-value bound.

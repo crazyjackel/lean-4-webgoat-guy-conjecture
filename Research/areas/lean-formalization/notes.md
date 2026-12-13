@@ -1,5 +1,35 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Non-palindromic trailing-largest module
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`
+- Summary: `Project/A182478/NonPalindromicTrailing.lean` defines the non-palindromic trailing-largest class and proves the split, the finite slices, emptiness of the single-block and small-value non-palindromic cases, and the implication from a non-palindromic trailing-value bound. `NonPalindromicTrailingValueBounded` remains a named claim.
+
+## 2026-12-13 — Non-palindromic leading-largest module
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md`
+- Summary: `Project/A182478/NonPalindromicLeading.lean` defines the non-palindromic leading-largest class and proves the split, the finite slices, and the implication from a non-palindromic leading-value bound. `NonPalindromicLeadingValueBounded` remains a named claim.
+
+## 2026-12-13 — Palindromic finite subclasses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md`
+- Summary: `Project/A182478/Palindromic.lean` proves finiteness for bounded block length and for short-trailing two-block palindromic witnesses. `PalindromicMembersFinite` remains a named `Prop`.
+
+## 2026-12-13 — Palindromic value-bound link
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md`
+- Summary: `Project/A182478/Palindromic.lean` links the palindromic value bounds on the symmetric subclass and records the trailing constraints that relate `T` to `digitReversal M`. `PalindromicValueBoundsEquivalent`, `PalindromicLeadingValueBounded`, and `PalindromicTrailingValueBounded` remain named claims.
+
+## 2026-12-13 — Palindromic value constraints
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md`
+- Summary: `Project/A182478/Palindromic.lean` proves the leading-value split at `10` and finiteness of one-digit-block members. `PalindromicLeadingValueBounded` remains a named `Prop`.
+
+## 2026-12-13 — Palindromic module
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/17-palindromic-finiteness-reduction.md`
+- Summary: `Project/A182478/Palindromic.lean` proves the finite palindromic subclasses and names `PalindromicLeadingValueBounded`, `PalindromicTrailingValueBounded`, `PalindromicDigitLengthBounded`, and `PalindromicMembersFinite`.
+
 ## 2026-12-13 — Edge link module
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
@@ -79,3 +109,28 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md`
 - Summary: If the surviving sum is below the modulus and that sum is bounded, then `TrailingModularBound` holds. If the below-modulus sum is bounded and the large case has bounded trailing values, then `TrailingModularBound` holds. Those surviving-sum claims remain unproved.
+
+## 2026-12-13 — Two-block palindromic finiteness
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md`
+- Summary: `Project/A182478/Palindromic.lean` proves that longer-trailing two-block palindromic leading-largest witnesses have leading value at most `99`, and that `PalindromicTwoBlockLeadingMembers` is finite. `PalindromicMembersFinite` remains a named claim.
+
+## 2026-12-13 — Two-block emptiness and three-block witnesses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md`
+- Summary: `Project/A182478/Palindromic.lean` proves that `PalindromicTwoBlockLeadingMembers` is empty. It defines `PalindromicThreeBlockLeadingMembers` and `middleFactorialSum`, proves the three-block sum and residue constraints, and proves finiteness of the short-length subclass, the small-middle subclass, and the long-trailing small-value subclass. Finiteness of the whole three-block class follows from `PalindromicThreeBlockLeadingValueBounded`, which remains a named claim.
+
+## 2026-12-13 — Palindromic module split and n-block subclasses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md`
+- Summary: The palindromic declarations are split across `Project/A182478/Palindromic/`. `NBlock.lean` proves the n-block sum, length, and residue lemmas, finiteness of each fixed-count short-length class, finiteness of small-middle witnesses with at most `41` middle blocks, and finiteness of long-trailing small-value witnesses with at most `40` middle blocks. Finiteness of the whole n-block class follows from `PalindromicNBlockLeadingValueBounded`, which remains a named claim.
+
+## 2026-12-13 — Palindromic block-count finiteness
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md`
+- Summary: `Project/A182478/Palindromic/BlockCount.lean` defines the fixed block-count classes and proves that a bounded block count, together with finiteness of each fixed-count class, implies `PalindromicMembersFinite`. Block count `0` is empty, and block count `1` is finite. `PalindromicBlockCountBounded`, `PalindromicBlockCountFinite`, and `PalindromicBlockCountLeadingValueBounded` remain named claims.
+
+## 2026-12-13 — Two-block and three-block inductive bases
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md`
+- Summary: `Project/A182478/Palindromic/TwoBlockBase.lean` proves that palindromic members with a two-block witness are empty, and that the per-count leading-value bound holds for block counts `0`, `1`, and `2`. `ThreeBlockBase.lean` bounds several three-block length classes and names the remaining length bound. `BlockCountInduction.lean` proves finiteness of the small-middle many-block class whose factorial sum stays below the modulus. `PalindromicThreeBlockLeadingValueBounded`, `PalindromicSmallMiddleManyBlocksValueBounded`, and `PalindromicBlockCountLeadingFinite` remain unproved.

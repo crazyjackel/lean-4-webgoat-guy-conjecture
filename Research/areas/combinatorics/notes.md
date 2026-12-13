@@ -1,5 +1,45 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Non-palindromic trailing-largest split
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`
+- Summary: Trailing-largest members split into palindromic and non-palindromic classes. A single-block trailing-largest witness forces the member to be `1` or `2`, so the non-palindromic single-block case is empty. Non-palindromic slices of trailing value at most `1` are empty. Non-palindromic finiteness follows from a bound on the non-palindromic trailing value, and that bound follows from the surviving-sum cases.
+
+## 2026-12-13 — Non-palindromic leading-largest split
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md`
+- Summary: Leading-largest members split into palindromic and non-palindromic classes. Equal-length non-palindromic leading-largest members are empty. Non-palindromic finiteness follows from a bound on the non-palindromic leading value, and that bound follows from the small-remainder and large-remainder bounds.
+
+## 2026-12-13 — Bounded block length
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/22-bounded-block-length.md`
+- Summary: A witness whose blocks all have length at most `L` satisfies `n ≤ digitLength n * (10 ^ L - 1)!`, so those members are finite. The palindromic subclass is finite, and the leading value of such a witness is less than `10 ^ L`.
+
+## 2026-12-13 — Two-block palindromic witnesses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md`
+- Summary: A two-block palindromic leading-largest witness satisfies `n = M! + T!`. If the trailing block is at most as long as the leading block, then `M ≤ 6`, and those members are finite. Equal-length two-block witnesses have trailing value `digitReversal M` and the same bound.
+
+## 2026-12-13 — Palindromic value-bound link
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/20-palindromic-value-bound-link.md`
+- Summary: Symmetric digit-palindromic witnesses transfer a bound on the palindromic trailing value to a bound on the leading value, and conversely. Palindromic trailing-largest members are finite if and only if the members with trailing value at least `10` are finite.
+
+## 2026-12-13 — Palindromic trailing length
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md`
+- Summary: A trailing block of nonzero value is at least as long as the digit length of that value, and at most as long as the number. A palindromic leading-largest witness with leading value `M ≥ 1` has trailing block length at most `2 * M^2 + 2`. A single-block witness, and a witness whose leading block is the whole number, have leading value at most `2`.
+
+## 2026-12-13 — Palindromic one-digit blocks
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md`
+- Summary: Members with a one-digit-block witness satisfy `n ≤ digitLength n * 9!`, so they form a finite set. Palindromic one-digit-block witnesses transfer between the leading-largest and trailing-largest classes.
+
+## 2026-12-13 — Palindromic members
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`
+- Summary: Palindromic members of each fixed digit length are finite. Digit length `1` gives exactly `1` and `2`, and there is no two-digit palindromic member. Symmetric digit-palindromic blocks make the first and last blocks equal.
+
 ## 2026-12-13 — Edge reversal
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`
@@ -69,3 +109,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`
 - Summary: A single-block trailing-largest witness has trailing value at most `2`. Surviving blocks for modulus `10^m` have value less than `5 * m`, and their factorial sum is at most the number of surviving blocks times `(5 * m - 1)!`.
+
+## 2026-12-13 — Two-block palindromic leading members
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md`
+- Summary: A short-trailing two-block palindromic leading-largest witness has leading value at most `6`. A longer-trailing witness has leading value at most `99`. Every two-block palindromic leading-largest member therefore has leading value at most `99`, and those members are finite. Witnesses with at least three blocks remain outside this bound.
+
+## 2026-12-13 — Two-block emptiness and three-block subclasses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md`
+- Summary: Palindromic two-block leading-largest members are empty. A three-block palindromic leading-largest witness satisfies `n = M! + U! + T!`. Short middle and trailing blocks give leading value at most `11`. A middle value at most `4`, together with trailing length `digitLength M` and the corresponding divisibility when `M ≥ 100`, gives leading value at most `99`. A trailing block at least as long as the leading block, with both middle and trailing values at most `4`, also gives leading value at most `99`. The whole three-block class is finite if `PalindromicThreeBlockLeadingValueBounded` holds. Witnesses with at least four blocks remain outside this result.
+
+## 2026-12-13 — N-block palindromic subclasses
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md`
+- Summary: An n-block palindromic leading-largest witness satisfies `n = M! + middleFactorialSum middle + T!`. For each fixed block count, short-length witnesses have bounded leading value and form a finite set. Small-middle witnesses with at most `41` middle blocks have leading value at most `99` and are finite. Long-trailing small-value witnesses with at most `40` middle blocks have leading value at most `99` and are finite. The whole n-block class is finite if `PalindromicNBlockLeadingValueBounded` holds.
+
+## 2026-12-13 — Palindromic block counts
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md`
+- Summary: If the block count of a witnessing truncation is bounded and each fixed block-count class is finite, then the palindromic members are finite. The same conclusion follows if only finitely many block counts occur and each occurring class is finite. Block count `0` is empty, and block count `1` is finite.

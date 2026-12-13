@@ -27,6 +27,15 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `TrailingValueBounded` and `TrailingModularBound` remain named `Prop`s.
 - For trailing value at least `5`, the trailing value is recovered from the surviving factorial sum. The remaining claims are `TrailingSurvivingSumBelowModulus`, `TrailingSurvivingSumBounded`, and `TrailingSurvivingSumLarge`.
 - `Project/A182478/EdgeLink.lean` proves the reversal transfer between the edge classes. `EdgeFinitenessEquivalent` and `PalindromicEdgeTransfer` remain named `Prop`s.
+- `Project/A182478/Palindromic.lean` proves the finite palindromic subclasses. `PalindromicMembersFinite` remains a named `Prop`.
+- The same module proves that palindromic leading-largest members are finite if and only if the members with leading value at least `10` are finite, and that one-digit-block members are finite.
+- The same module links the palindromic value bounds on the symmetric subclass. `PalindromicValueBoundsEquivalent` remains a named `Prop`.
+- The same module proves finiteness for bounded block length and for short-trailing two-block palindromic witnesses.
+- The same module proves that `PalindromicTwoBlockLeadingMembers` is empty, and that several three-block palindromic subclasses are finite. `PalindromicThreeBlockLeadingValueBounded` remains a named `Prop`.
+- The palindromic declarations now live under `Project/A182478/Palindromic/`. `Project/A182478/Palindromic/NBlock.lean` proves the n-block sum and residue lemmas, and proves finiteness of several n-block subclasses. `PalindromicNBlockLeadingValueBounded` remains a named `Prop`.
+- `Project/A182478/Palindromic/BlockCount.lean` proves that a bounded block count and finite fixed-count classes imply palindromic finiteness. `PalindromicBlockCountBounded`, `PalindromicBlockCountFinite`, and `PalindromicBlockCountLeadingValueBounded` remain named `Prop`s.
+- `Project/A182478/NonPalindromicLeading.lean` splits leading-largest members into palindromic and non-palindromic classes. If the palindromic class is finite, `LeadingLargestFinite` is equivalent to finiteness of the non-palindromic class. Non-palindromic finiteness follows from `NonPalindromicLeadingValueBounded`. `NonPalindromicLeadingPartBounded` and `NonPalindromicPrefixWindowLargeRemainderBounded` remain named `Prop`s.
+- `Project/A182478/NonPalindromicTrailing.lean` splits trailing-largest members into palindromic and non-palindromic classes. If the palindromic class is finite, `TrailingLargestFinite` is equivalent to finiteness of the non-palindromic class. Non-palindromic finiteness follows from `NonPalindromicTrailingValueBounded`. `NonPalindromicTrailingModularBound` and the non-palindromic surviving-sum claims remain named `Prop`s.
 
 ## Examination links
 
@@ -53,3 +62,21 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)
 - 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
 - 2026-12-13T1652-large-remainder / [15: Edge-finiteness equivalence](../../sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md)
+- 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
+- 2026-12-13T1652-large-remainder / [17: Palindromic finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/17-palindromic-finiteness-reduction.md)
+- 2026-12-13T1652-large-remainder / [18: Palindromic leading-value constraints](../../sessions/2026-12-13T1652-large-remainder/examinations/18-palindromic-leading-constraints.md)
+- 2026-12-13T1652-large-remainder / [19: Palindromic one-digit-block witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md)
+- 2026-12-13T1652-large-remainder / [20: Palindromic leading and trailing value-bound link](../../sessions/2026-12-13T1652-large-remainder/examinations/20-palindromic-value-bound-link.md)
+- 2026-12-13T1652-large-remainder / [21: Trailing constraints on a palindromic leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md)
+- 2026-12-13T1652-large-remainder / [22: Members with bounded block length](../../sessions/2026-12-13T1652-large-remainder/examinations/22-bounded-block-length.md)
+- 2026-12-13T1652-large-remainder / [23: Two-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [24: Longer-trailing two-block palindromic witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md)
+- 2026-12-13T1652-large-remainder / [25: Two-block palindromic leading finiteness](../../sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md)
+- 2026-12-13T1652-large-remainder / [26: Two-block palindromic leading emptiness](../../sessions/2026-12-13T1652-large-remainder/examinations/26-two-block-palindromic-empty.md)
+- 2026-12-13T1652-large-remainder / [27: Three-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [28: Split of the palindromic module](../../sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md)
+- 2026-12-13T1652-large-remainder / [29: N-block induction from the three-block classes](../../sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md)
+- 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
+- 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
+- 2026-12-13T2036-nonpalindromic-leading / [01: Non-palindromic leading-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md)
+- 2026-12-13T2036-nonpalindromic-leading / [02: Non-palindromic trailing-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md)

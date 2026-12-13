@@ -19,3 +19,18 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`
 - Summary: `Project/A182478/EdgeLink.lean` is imported from `Project.lean`. `just check` builds the project with that module.
+
+## 2026-12-13 — Palindromic module
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`
+- Summary: `Project/A182478/Palindromic.lean` is imported from `Project.lean`. `just check` builds the project with that module.
+
+## 2026-12-13 — Palindromic module split
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md`
+- Summary: `Project/A182478/Palindromic.lean` is split into modules under `Project/A182478/Palindromic/`, each under 2500 lines. The original module imports the n-block module. The split procedure is recorded in `.cursor/skills/split-large-files/SKILL.md`.
+
+## 2026-12-13 — Palindromic block-count module
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md`
+- Summary: `Project/A182478/Palindromic/BlockCount.lean` holds the block-count declarations. `Project/A182478/Palindromic.lean` imports that module. `Project.lean` imports `Project.A182478.Palindromic.BlockCount`.

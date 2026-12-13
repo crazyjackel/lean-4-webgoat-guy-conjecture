@@ -1,5 +1,25 @@
 # Notes: number-theory
 
+## 2026-12-13 — Non-palindromic trailing-largest finiteness
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`
+- Summary: If the palindromic trailing-largest class is finite, trailing-largest finiteness is equivalent to finiteness of the non-palindromic trailing-largest class. The palindromic assumption does not by itself bound non-palindromic trailing values. A bound follows from the surviving-sum cases, and the modular hypotheses are already proved for every trailing-largest witness.
+
+## 2026-12-13 — Non-palindromic leading-largest finiteness
+
+- Source: `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md`
+- Summary: If the palindromic leading-largest class is finite, leading-largest finiteness is equivalent to finiteness of the non-palindromic leading-largest class. The palindromic assumption does not by itself bound non-palindromic leading values.
+
+## 2026-12-13 — Palindromic leading-value constraints
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/18-palindromic-leading-constraints.md`
+- Summary: The last digit of a palindromic leading-largest member equals the first digit of `M`, and that digit equals `smallFactorialSum % 10`. If `M ≥ 10`, the last two digits are the reverse of the first two digits of `M`.
+
+## 2026-12-13 — Palindromic finiteness reduction
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/17-palindromic-finiteness-reduction.md`
+- Summary: Palindromic leading-largest members are finite if their leading values are bounded. Palindromic trailing-largest members are finite if their trailing values are bounded. `PalindromicMembersFinite` follows from a bound on the digit length.
+
 ## 2026-12-13 — Edge finiteness link
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`
@@ -74,3 +94,23 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md`
 - Summary: A bound on the surviving sum below the modulus, together with a bound on the large surviving-sum case, implies `TrailingModularBound`. Those bounds remain open.
+
+## 2026-12-13 — Digit reversal equal to one or two
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md`
+- Summary: If `digitReversal M = 1`, then `M = 10 ^ k` for some `k`. If `digitReversal M = 2`, then `M = 2 * 10 ^ k` for some `k`. A power of `10` is congruent to `1` modulo `3`, and twice a power of `10` is congruent to `2` modulo `3`, so neither is divisible by `3`.
+
+## 2026-12-13 — Two-block emptiness and three-block residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/26-two-block-palindromic-empty.md`
+- Summary: A long-trailing two-block palindromic leading-largest witness with `M ≤ 9` equates an even number with an odd number. For `M ≥ 10`, the trailing value is `1`, `2`, or `4`. The cases `1` and `2` contradict divisibility by `3`, and the case `4` gives `n % 100 = 24` while the digits force `n % 100 = 4`. A three-block witness with `M ≥ 100` satisfies `U! + T! ≡ digitReversal M (mod 10 ^ digitLength M)`.
+
+## 2026-12-13 — N-block palindromic residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md`
+- Summary: For `M ≥ 100`, an n-block palindromic leading-largest witness satisfies `middleFactorialSum middle + T! ≡ digitReversal M (mod 10 ^ digitLength M)`. If the trailing block has length `digitLength M` and `T!` is congruent to `T`, then `10 ^ digitLength M` divides the middle factorial sum.
+
+## 2026-12-13 — Two-block palindromic emptiness and three-block residues
+
+- Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md`
+- Summary: A two-block palindromic witness is impossible, including when it is not leading-largest. A longer trailing block with leading value `1`, `2`, or `4` leaves the candidate trailing value `24`, and that case makes a power of `10` divisible by `3`. A three-block long-trailing residue with trailing value at least `5` forces the trailing value to equal the middle factorial, and the remaining value `24` forces `10 ^ digitLength M` to divide `24!`.

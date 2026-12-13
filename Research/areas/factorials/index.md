@@ -24,6 +24,13 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - Factorials of values at least `5` are divisible by `10`, and factorials of values at least `10` are divisible by `100`. Divisibility by a power of `10` passes to every larger factorial.
 - For `T ≥ 5`, `10^(digitLength T)` divides `T!`. A surviving block for modulus `10^m` has value less than `5 * m`.
 - Both edge classes share the last-digit residue from blocks of value less than `5`, and the last-two-digit residue from blocks of value less than `10`.
+- A two-digit palindrome cannot equal a factorial sum of its one-block or two-block partitions.
+- A one-digit block has factorial at most `9!`, so a one-digit-block member is at most `digitLength n * 9!`.
+- The surviving factorial sum can grow with the number of blocks, so the relation between the trailing value and `digitReversal M` does not bound the palindromic leading value.
+- A block of length at most `L` has factorial at most `(10 ^ L - 1)!`. For `M ≥ 7`, `100 * M ^ 2 ≤ M!`, which bounds short-trailing two-block palindromic leading values by `6`.
+- For `M ≥ 12`, `1000 * M ^ 3 ≤ M!`, which bounds short three-block palindromic leading values by `11`. A value at most `4` has factorial at most `24`.
+- For each fixed exponent `k` and coefficient `C`, `C * M ^ k ≤ M!` for all sufficiently large `M`. If every middle value is at most `4`, the middle factorial sum is at most `24` times the number of middle blocks.
+- A one-block member equals `1` or `2`, because a single-block factorial sum equals the number itself.
 
 ## Examination links
 
@@ -43,3 +50,14 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [15: Edge-finiteness equivalence](../../sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md)
+- 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
+- 2026-12-13T1652-large-remainder / [19: Palindromic one-digit-block witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md)
+- 2026-12-13T1652-large-remainder / [21: Trailing constraints on a palindromic leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md)
+- 2026-12-13T1652-large-remainder / [22: Members with bounded block length](../../sessions/2026-12-13T1652-large-remainder/examinations/22-bounded-block-length.md)
+- 2026-12-13T1652-large-remainder / [23: Two-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [24: Longer-trailing two-block palindromic witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md)
+- 2026-12-13T1652-large-remainder / [25: Two-block palindromic leading finiteness](../../sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md)
+- 2026-12-13T1652-large-remainder / [26: Two-block palindromic leading emptiness](../../sessions/2026-12-13T1652-large-remainder/examinations/26-two-block-palindromic-empty.md)
+- 2026-12-13T1652-large-remainder / [27: Three-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [29: N-block induction from the three-block classes](../../sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md)
+- 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)

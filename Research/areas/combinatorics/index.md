@@ -23,6 +23,16 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - Each fixed trailing-value slice is finite. Trailing-largest finiteness follows if the trailing block value is bounded.
 - A single-block trailing-largest witness has trailing value at most `2`. The surviving factorial sum is at most the number of surviving blocks times `(5 * m - 1)!`.
 - Block-order reversal swaps the two edge predicates. Palindromic witnesses with digit-palindromic blocks transfer between the edge classes. Single-block members belong to both classes.
+- Palindromic members of each fixed digit length are finite. There is no two-digit palindromic member.
+- Palindromic leading-largest members are finite if and only if the members with leading value at least `10` are finite. One-digit-block members are finite.
+- On the symmetric palindromic subclass, a bound on either the leading value or the trailing value gives a bound on the other. Palindromic trailing-largest members are finite if and only if the members with trailing value at least `10` are finite.
+- A palindromic leading-largest witness with leading value `M ≥ 1` has trailing block length at most `2 * M^2 + 2`. A single-block witness has leading value at most `2`.
+- Members whose blocks have length at most `L` are finite. A short-trailing two-block palindromic leading-largest witness has leading value at most `6`, and those members are finite.
+- Two-block palindromic leading-largest members are empty. Three-block palindromic leading-largest members with short middle and trailing blocks have leading value at most `11` and are finite.
+- For each fixed block count, short-length palindromic leading-largest members are finite. Small-middle witnesses with at most `41` middle blocks are finite, and long-trailing small-value witnesses with at most `40` middle blocks are finite.
+- Palindromic members are finite if the block count is bounded and each fixed block-count class is finite. Block count `0` is empty, and block count `1` is finite.
+- Leading-largest members split into palindromic and non-palindromic classes. Equal-length non-palindromic leading-largest members are empty, and non-palindromic leading-largest finiteness follows from a bound on the non-palindromic leading value.
+- Trailing-largest members split into palindromic and non-palindromic classes. Single-block non-palindromic trailing-largest members are empty, non-palindromic slices of trailing value at most `1` are empty, and non-palindromic trailing-largest finiteness follows from a bound on the non-palindromic trailing value.
 
 ## Examination links
 
@@ -45,3 +55,23 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [13: Remaining surviving-sum cases](../../sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md)
 - 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
+- 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
+- 2026-12-13T1652-large-remainder / [17: Palindromic finiteness reduction](../../sessions/2026-12-13T1652-large-remainder/examinations/17-palindromic-finiteness-reduction.md)
+- 2026-12-13T1652-large-remainder / [18: Palindromic leading-value constraints](../../sessions/2026-12-13T1652-large-remainder/examinations/18-palindromic-leading-constraints.md)
+- 2026-12-13T1652-large-remainder / [19: Palindromic one-digit-block witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md)
+- 2026-12-13T1652-large-remainder / [20: Palindromic leading and trailing value-bound link](../../sessions/2026-12-13T1652-large-remainder/examinations/20-palindromic-value-bound-link.md)
+- 2026-12-13T1652-large-remainder / [21: Trailing constraints on a palindromic leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md)
+- 2026-12-13T1652-large-remainder / [22: Members with bounded block length](../../sessions/2026-12-13T1652-large-remainder/examinations/22-bounded-block-length.md)
+- 2026-12-13T1652-large-remainder / [23: Two-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [24: Longer-trailing two-block palindromic witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md)
+- 2026-12-13T1652-large-remainder / [25: Two-block palindromic leading finiteness](../../sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md)
+- 2026-12-13T1652-large-remainder / [26: Two-block palindromic leading emptiness](../../sessions/2026-12-13T1652-large-remainder/examinations/26-two-block-palindromic-empty.md)
+- 2026-12-13T1652-large-remainder / [27: Three-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [29: N-block induction from the three-block classes](../../sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md)
+- 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
+- 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
+- 2026-12-13T2036-nonpalindromic-leading / [01: Non-palindromic leading-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md)
+- 2026-12-13T2036-nonpalindromic-leading / [02: Non-palindromic trailing-largest split](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md)
+- 2026-12-13T1652-large-remainder / [32: Two-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md)
+- 2026-12-13T1652-large-remainder / [33: Three-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md)
+- 2026-12-13T1652-large-remainder / [34: Block-count induction from the two-block and three-block bases](../../sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md)

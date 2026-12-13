@@ -17,5 +17,8 @@
 - [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
 - [Remaining infinite class](remaining-infinite-class.md) — active — longer leading-largest members, trailing-largest members outside the leading-largest class, and middle-pivot members outside both edge classes
 - [Edge finiteness link](edge-finiteness-link.md) — active — reversal and shared residues link the two edge classes, and `EdgeFinitenessEquivalent` remains open
+- [Palindromic block-factorion finiteness](palindromic-members-finite.md) — active — two-block palindromic members are empty, several three-block length classes have bounded leading value, and palindromic members are finite if the block count is bounded and each fixed block-count class is finite
+- [Non-palindromic leading-largest finiteness](nonpalindromic-leading-largest-finite.md) — active — reduced to `NonPalindromicLeadingValueBounded`; if the palindromic leading-largest class is finite, this is equivalent to leading-largest finiteness
+- [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; if the palindromic trailing-largest class is finite, this is equivalent to trailing-largest finiteness
 - [Centered pivot construction](centered-pivot-construction.md) — inbox — study largest blocks in the exact center
 - [Pivot tree of second pivots](pivot-tree.md) — inbox — build a tree from second pivots in the side sets

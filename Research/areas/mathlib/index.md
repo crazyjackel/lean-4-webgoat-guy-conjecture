@@ -17,6 +17,13 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - Trailing digits use `Nat.self_mod_pow_eq_ofDigits_take` and `Nat.mod_mod_of_dvd`. Factorial modularity uses `Nat.dvd_factorial` and `Nat.factorial_dvd_factorial`.
 - The divisibility of `T!` by `10^d` uses `Nat.factorial_eq_prod_range_add_one`, `Finset.prod_image`, and `Finset.prod_dvd_prod_of_subset`.
 - Digit reversal uses `Nat.digits_ofDigits`, `Nat.digits_def'`, `Nat.ofDigits_append_zero`, and `Nat.ofDigits_lt_base_pow_length`.
+- Palindromic suffixes use `List.reverse_take` and `List.head?_reverse`. Fixed digit lengths use `Nat.lt_base_pow_length_digits`.
+- Leading digits use `List.head_take`. A palindromic leading suffix uses `List.reverse_drop`, `Nat.self_mod_pow_eq_ofDigits_take`, and `Nat.ofDigits_digits`. One-digit blocks use `Nat.factorial_le`.
+- Palindromic trailing residues use `Nat.mod_mod_of_dvd`, `Nat.mod_le`, and `Nat.mod_eq_of_lt`. Symmetric witnesses use `List.dropLast_append_getLast`.
+- Bounded block values use `Nat.ofDigits_lt_base_pow_length` and `Nat.factorial_le`. The two-block bound uses `Nat.pow_mul`, `Nat.mul_pow`, and `Nat.le_induction`.
+- Two-block emptiness uses `Nat.digits_def'` and `Nat.eq_of_mul_eq_mul_left`. The three-block short-length bound uses `Nat.pow_mul`, `Nat.mul_pow`, and `Nat.le_induction`.
+- The fixed-count short-length bound uses `Nat.factorial_succ`, `Nat.pow_mul`, and `Nat.mul_pow`. The n-block sum uses `List.sum_append`.
+- The block-count union uses `Set.Finite.biUnion` and `Finset.range`. Empty truncations use `List.length_eq_zero_iff`.
 
 ## Examination links
 
@@ -31,3 +38,20 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T1652-large-remainder / [11: Trailing digits and factorial modularity](../../sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md)
 - 2026-12-13T1652-large-remainder / [12: Trailing-value reconstruction from the surviving sum](../../sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md)
 - 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
+- 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
+- 2026-12-13T1652-large-remainder / [18: Palindromic leading-value constraints](../../sessions/2026-12-13T1652-large-remainder/examinations/18-palindromic-leading-constraints.md)
+- 2026-12-13T1652-large-remainder / [19: Palindromic one-digit-block witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md)
+- 2026-12-13T1652-large-remainder / [20: Palindromic leading and trailing value-bound link](../../sessions/2026-12-13T1652-large-remainder/examinations/20-palindromic-value-bound-link.md)
+- 2026-12-13T1652-large-remainder / [21: Trailing constraints on a palindromic leading value](../../sessions/2026-12-13T1652-large-remainder/examinations/21-palindromic-trailing-constraints.md)
+- 2026-12-13T1652-large-remainder / [22: Members with bounded block length](../../sessions/2026-12-13T1652-large-remainder/examinations/22-bounded-block-length.md)
+- 2026-12-13T1652-large-remainder / [23: Two-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/23-two-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [24: Longer-trailing two-block palindromic witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/24-long-trailing-two-block.md)
+- 2026-12-13T1652-large-remainder / [25: Two-block palindromic leading finiteness](../../sessions/2026-12-13T1652-large-remainder/examinations/25-two-block-palindromic-finite.md)
+- 2026-12-13T1652-large-remainder / [26: Two-block palindromic leading emptiness](../../sessions/2026-12-13T1652-large-remainder/examinations/26-two-block-palindromic-empty.md)
+- 2026-12-13T1652-large-remainder / [27: Three-block palindromic leading witnesses](../../sessions/2026-12-13T1652-large-remainder/examinations/27-three-block-palindromic.md)
+- 2026-12-13T1652-large-remainder / [29: N-block induction from the three-block classes](../../sessions/2026-12-13T1652-large-remainder/examinations/29-nblock-palindromic-induction.md)
+- 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
+- 2026-12-13T1652-large-remainder / [31: Fixed palindromic block-count classes](../../sessions/2026-12-13T1652-large-remainder/examinations/31-palindromic-fixed-block-counts.md)
+- 2026-12-13T1652-large-remainder / [32: Two-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/32-two-block-palindromic-base.md)
+- 2026-12-13T1652-large-remainder / [33: Three-block palindromic base](../../sessions/2026-12-13T1652-large-remainder/examinations/33-three-block-palindromic-base.md)
+- 2026-12-13T1652-large-remainder / [34: Block-count induction from the two-block and three-block bases](../../sessions/2026-12-13T1652-large-remainder/examinations/34-block-count-induction-bases.md)

@@ -9,7 +9,9 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - Template project named `Project`, Lean `v4.33.1`, Mathlib `v4.33.1`.
 - Research memory lives in `Research/`, organized by session, area of expertise, and ideas.
 - The `lean-math-researcher` skill writes examination notes after each request.
-- `Project.lean` imports `Project.A182478`, `Project.A182478.EdgeLink`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, `Project.A182478.PivotClass`, `Project.A182478.TrailingLargest`, and `Project.Example`.
+- `Project.lean` imports `Project.A182478`, `Project.A182478.EdgeLink`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, `Project.A182478.Palindromic`, `Project.A182478.PivotClass`, `Project.A182478.TrailingLargest`, and `Project.Example`.
+- The palindromic module is split into `Project/A182478/Palindromic/Basic.lean`, `Suffix.lean`, `Leading.lean`, `Trailing.lean`, `TwoBlock.lean`, `ThreeBlock.lean`, `NBlock.lean`, and `BlockCount.lean`. `Project/A182478/Palindromic.lean` imports the block-count module.
+- `.cursor/skills/split-large-files/SKILL.md` describes how to split a source file of 2500 lines or more.
 
 ## Examination links
 
@@ -18,3 +20,6 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-13T1102-a182478 / [01: A182478 encoding](../../sessions/2026-12-13T1102-a182478/examinations/01-a182478-encoding.md)
 - 2026-12-13T1652-large-remainder / [02: Packed remainder bound and residual comparison](../../sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md)
 - 2026-12-13T1652-large-remainder / [14: Reversal transfer between the edge classes](../../sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md)
+- 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
+- 2026-12-13T1652-large-remainder / [28: Split of the palindromic module](../../sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md)
+- 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
