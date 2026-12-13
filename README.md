@@ -11,6 +11,31 @@ This repository contains a template for blueprint-driven formalization projects 
 Ensure that you have a functioning Lean 4 installation. If you do not, please follow
 the [Lean installation guide](https://leanprover-community.github.io/get_started.html).
 
+## Develop in a container
+
+This repository includes a Dev Container with Lean 4, Lake, Mathlib cache support,
+Python, Graphviz, and TeX Live.
+
+1. Install [Docker](https://docs.docker.com/get-docker/) and the Dev Containers extension.
+2. Open this folder in VS Code or Cursor.
+3. Run **Dev Containers: Reopen in Container**.
+
+The image build installs the toolchain from `lean-toolchain`. The first start downloads
+the Mathlib cache and builds `Project`. See [`.devcontainer/README.md`](.devcontainer/README.md) for details.
+
+## Common commands
+
+Install [`just`](https://github.com/casey/just), then run recipes from the repository root:
+
+```bash
+just setup
+just build
+just check
+just --list
+```
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/crazyjackel/lean-4-webgoat-guy-conjecture)
+
 ## Use this Template
 
 To create a new repository using this template, ensure you are on the correct repository page

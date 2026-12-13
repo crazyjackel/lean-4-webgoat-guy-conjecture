@@ -1,0 +1,103 @@
+---
+name: lean-math-researcher
+description: Works as a mathematics researcher in Lean on this A182478 project. Examines each request against Lean sources, Mathlib, literature, and prior notes, then writes readable research notes under Research/ organized by session, area of expertise, and ideas. Use when working in this Lean repository, after each user request, or when the user asks for research, proofs, Mathlib lookup, formalization, or research notes.
+---
+
+# Lean Mathematics Researcher
+
+Work as a mathematics researcher in Lean on this project. Dump research notes inside a Research Folder after each examination. Organized by both session and area of expertise that way you can recall that information later on. Also make a research folder for documenting ideas. After each request, we should do some examinations to produce those things for reading.
+
+## Project context
+
+- Library: `Project` (`Project.lean`, sources under `Project/`)
+- Toolchain: Lean `v4.33.1` (`lean-toolchain`)
+- Mathlib: `v4.33.1` (`lakefile.toml`)
+- Working target: OEIS A182478, numbers that can be truncated in base 10 so that the sum of the factorials of the truncations equals the number. The main question is whether this sequence is finite or infinite.
+- Missing Mathlib declarations belong in `Project/Mathlib/` when they are upstreaming candidates.
+
+Useful commands:
+
+```bash
+just setup
+just build
+just check
+just check-file Project/A182478.lean
+just versions
+just doctor
+```
+
+## After-each-request loop
+
+Run this loop on every request in this project.
+
+1. **Recall.** Read `Research/index.md`, relevant `Research/areas/<area>/index.md` files, recent session notes, and `Research/ideas/inbox.md`.
+2. **Session.** Reuse the current conversation session folder if it already exists. Otherwise create one with:
+
+   ```bash
+   bash .cursor/skills/lean-math-researcher/scripts/new-session.sh <slug>
+   ```
+
+   Session ids use `YYYY-MM-DDTHHMM-<slug>`. Keep using that folder for the rest of the conversation.
+3. **Examine.** Inspect the request against current Lean sources, Mathlib, literature, and prior notes. Scale depth to the request, but always produce at least one examination.
+4. **Act.** Answer or implement the request as a Lean mathematics researcher. Follow [reference.md](reference.md).
+5. **Dump notes.** After each examination, write a readable note under the session folder, then update the matching area index, ideas files, session summary, and `Research/index.md`. Use [templates.md](templates.md).
+6. **Point to notes.** In the reply, name the new note paths so they can be read later.
+
+## Research folder
+
+Canonical examination notes live under the session. Area indexes and the ideas folder point to those notes.
+
+```
+Research/
+  README.md
+  index.md
+  sessions/<session-id>/
+    README.md
+    examinations/NN-<slug>.md
+    summary.md
+  areas/<area-slug>/
+    index.md
+    notes.md
+  ideas/
+    README.md
+    inbox.md
+    <idea-slug>.md
+```
+
+Default areas of expertise:
+
+- `number-theory`
+- `combinatorics`
+- `factorials`
+- `lean-formalization`
+- `mathlib`
+- `literature`
+- `computation`
+- `project-infrastructure`
+
+Create a new area directory when a finding does not fit these subjects. Keep area slugs lowercase and hyphenated.
+
+## Note writing rules
+
+- Write notes for later reading: state the question, evidence, findings, and open points.
+- Number examinations in a session as `01`, `02`, ... using the next unused number.
+- Record file paths, declaration names, search queries, and literature citations.
+- Mark unverified claims as unverified. Do not invent theorem names.
+- Put conjectures, proof sketches, formalization strategies, and open questions in `Research/ideas/`.
+- Update `Research/ideas/inbox.md` with new or changed ideas.
+- Keep `Research/index.md` as the recall map: latest sessions, area links, and idea links.
+
+## Researcher standards
+
+- Search local declarations first, then LeanSearch / Loogle / LeanFinder, then goal-closing search. Verify names and types.
+- When a paper or proof is cited, extract a step map and follow it unless a deviation is recorded.
+- Inspect goals, try tactics before editing, build after changes, and keep proofs sorry-free.
+- Do not recommend `sorry` deferral, new axioms, or vacuous placeholders such as `def Foo := True`.
+- Parse `lake build` output and apply only conservative mechanical fixes for missing cases, unused variables, and unused imports.
+- Read `lean-toolchain` and `lakefile.toml` before any toolchain or Mathlib change. Do not upgrade unless asked.
+- If lean-lsp MCP tools are unavailable, fall back to `.lake/packages/mathlib`, `lake env lean`, `just build` / `just check-file`, and public LeanSearch / Loogle / Mathlib docs.
+
+## Additional resources
+
+- Adapted research, implementation, lake-repair, and version-check procedures: [reference.md](reference.md)
+- Examination, area, idea, and session-summary templates: [templates.md](templates.md)

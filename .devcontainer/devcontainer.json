@@ -1,0 +1,53 @@
+{
+  "name": "Lean 4 WebGoat Guy Conjecture",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "remoteUser": "vscode",
+  "remoteEnv": {
+    "ELAN_HOME": "/opt/elan",
+    "PATH": "/opt/elan/bin:/opt/lean-venv/bin:${containerEnv:PATH}"
+  },
+  "mounts": [
+    "source=lean4-toolchains-${devcontainerId},target=/opt/elan/toolchains,type=volume",
+    "source=lean4-cache-${devcontainerId},target=/home/vscode/.cache,type=volume",
+    "source=lean4-lake-${devcontainerId},target=${containerWorkspaceFolder}/.lake,type=volume"
+  ],
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "onCreateCommand": [
+    "bash",
+    "-lc",
+    "sudo chown -R \"$(id -u):$(id -g)\" .lake /opt/elan/toolchains \"$HOME/.cache\" 2>/dev/null || true; mkdir -p .lake; if [ -f lean-toolchain ]; then elan toolchain install \"$(tr -d '[:space:]' < lean-toolchain)\"; fi; lake exe cache get || lake exe cache get; lake build Project"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "leanprover.lean4",
+        "james-yu.latex-workshop",
+        "ms-python.python",
+        "nefrob.vscode-just-syntax"
+      ],
+      "settings": {
+        "editor.unicodeHighlight.ambiguousCharacters": false,
+        "files.watcherExclude": {
+          "**/.lake/**": true,
+          "**/.elan/**": true
+        },
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    },
+    "codespaces": {
+      "openFiles": [
+        "Project.lean"
+      ]
+    }
+  }
+}

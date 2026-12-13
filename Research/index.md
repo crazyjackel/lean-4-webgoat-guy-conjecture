@@ -1,0 +1,30 @@
+# Research index
+
+Recall map for later sessions. Canonical notes live under `sessions/`. Area and idea files point back to those notes.
+
+## Latest sessions
+
+- [2026-12-13T1102-a182478](sessions/2026-12-13T1102-a182478/summary.md) — formalize A182478 and the finite-or-infinite statements
+- [2026-12-13T1054-skill-verify](sessions/2026-12-13T1054-skill-verify/summary.md) — skill and Research layout verification
+- [2026-12-13T1054-skill-setup](sessions/2026-12-13T1054-skill-setup/summary.md) — initial project examination while creating the Lean mathematics researcher skill
+
+## Areas
+
+- [number-theory](areas/number-theory/index.md)
+- [combinatorics](areas/combinatorics/index.md)
+- [factorials](areas/factorials/index.md)
+- [lean-formalization](areas/lean-formalization/index.md)
+- [mathlib](areas/mathlib/index.md)
+- [literature](areas/literature/index.md)
+- [computation](areas/computation/index.md)
+- [project-infrastructure](areas/project-infrastructure/index.md)
+
+## Ideas
+
+- [inbox](ideas/inbox.md)
+- [Prove A182478 finite or infinite](ideas/prove-a182478-finite-or-infinite.md)
+- [Leading-largest members are finite](ideas/leading-largest-finite.md)
+- [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
+- [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
+- [Centered pivot construction](ideas/centered-pivot-construction.md)
+- [Pivot tree of second pivots](ideas/pivot-tree.md)
