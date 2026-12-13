@@ -22,11 +22,8 @@
     "memory": "8gb",
     "storage": "32gb"
   },
-  "onCreateCommand": [
-    "bash",
-    "-lc",
-    "sudo chown -R \"$(id -u):$(id -g)\" .lake /opt/elan/toolchains \"$HOME/.cache\" 2>/dev/null || true; mkdir -p .lake; if [ -f lean-toolchain ]; then elan toolchain install \"$(tr -d '[:space:]' < lean-toolchain)\"; fi; lake exe cache get || lake exe cache get; lake build Project"
-  ],
+  "waitFor": "onCreateCommand",
+  "postCreateCommand": "just setup",
   "customizations": {
     "vscode": {
       "extensions": [

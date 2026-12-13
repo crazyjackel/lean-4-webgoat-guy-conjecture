@@ -1,6 +1,9 @@
 # Lean 4 development image for this Mathlib / blueprint project.
 # Build from the repository root:
 #   docker build -t lean4-webgoat-devcontainer -f .devcontainer/Dockerfile .
+#
+# The image installs tools and the pinned Lean toolchain.
+# Mathlib cache warming and the project build run after the container starts.
 
 FROM mcr.microsoft.com/devcontainers/base:ubuntu-24.04
 
@@ -51,8 +54,8 @@ ENV ELAN_HOME=/opt/elan \
     LANG=C.UTF-8 \
     LC_ALL=C.UTF-8
 
-RUN mkdir -p /opt/elan/toolchains /home/vscode/.cache /opt/lean-seed \
- && chown -R vscode:vscode /opt/elan /home/vscode/.cache /opt/lean-seed
+RUN mkdir -p /opt/elan/toolchains /home/vscode/.cache \
+ && chown -R vscode:vscode /opt/elan /home/vscode/.cache
 
 # Make elan and the project Python tools available in login and interactive shells.
 RUN printf '%s\n' \
@@ -81,20 +84,13 @@ RUN curl https://elan.lean-lang.org/elan-init.sh -sSf \
  && elan --version \
  && mkdir -p /opt/elan/toolchains
 
-COPY --chown=vscode:vscode lean-toolchain lakefile.toml lake-manifest.json Project.lean /opt/lean-seed/
-COPY --chown=vscode:vscode Project /opt/lean-seed/Project
+COPY --chown=vscode:vscode lean-toolchain /tmp/lean-toolchain
 
-WORKDIR /opt/lean-seed
-
-RUN toolchain="$(tr -d '[:space:]' < lean-toolchain)" \
+RUN toolchain="$(tr -d '[:space:]' < /tmp/lean-toolchain)" \
  && elan toolchain install "${toolchain}" \
  && elan default "${toolchain}" \
  && lean --version \
  && lake --version
-
-# Warm the Mathlib download cache used later by the mounted workspace.
-RUN lake exe cache get || lake exe cache get \
- && lake build Project
 
 RUN lean --version \
  && lake --version \
