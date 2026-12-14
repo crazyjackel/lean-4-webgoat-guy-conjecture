@@ -20,6 +20,6 @@ This names the classes that could still support an infinite construction. The lo
 
 ## Next check
 
-Decide whether the longer leading-largest members, the trailing-largest members outside the leading-largest class, or the middle-pivot members outside both edge classes are finite. The trailing-largest class is finite if the trailing block value is bounded.
+The trailing-largest class is infinite, by `not_trailingLargestFinite`. After the Bushuev members are excluded, the remaining candidates are recorded in `Research/ideas/remaining-constructions-after-bushuev.md`.
 
 This split allows one edge class to be finite while the other is infinite, with the middle class carrying the remaining infiniteness. It does not say that the two edge classes are finite together. That comparison is `EdgeFinitenessEquivalent`.

@@ -1,5 +1,31 @@
 # Notes: computation
 
+## 2026-12-14 — Kernel check of the trailing construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: `lake build Project` checks the formalized construction. The earlier threshold illustration remains computational evidence only.
+
+## 2026-12-14 — Threshold illustration for the trailing construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`
+- Summary: At `m = 2 * 10^200`, the written width and size inequalities of the external construction hold. This is computational evidence only.
+
+## 2026-12-14 — Leading-largest checks on 1 and 2
+
+- Source: `Research/sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/04-leading-leftover.md`
+- Summary: Lean checks the leading-largest split, padding, digit cost, and leftover on the single-block witnesses `1` and `2`. Each leading value occurs once, and the leftover is `0`.
+
+## 2026-12-14 — Digit-cost and side-split checks
+
+- Source: `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/05-witness-checks.md`
+- Summary: Lean checks digit cost, padding, leftover sums, and side splits on `145`, `40585`, and `6402374184741226`.
+
+## 2026-12-14 — Recovery checks on known witnesses
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md`
+- Summary: Lean checks recover the maximal multiplicity of `145`, `40585`, and `6402374184741226` as the corresponding factorial quotient. The centered side-sum subtraction is proved for `6402374184741226`.
+
+
 ## 2026-12-13 — Middle-band searches
 
 - Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`

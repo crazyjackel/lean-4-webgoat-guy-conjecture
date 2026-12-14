@@ -7,6 +7,8 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 ## Current understanding
 
 - The project depends on Mathlib `v4.33.1`.
+- Concatenation of least-significant-first digit lists uses `Nat.ofDigits_append`. Recovery of a number from its digits uses `Nat.ofDigits_digits`. Trailing zeros of a multiple of a power of the base use `Nat.digits_base_pow_mul`. Fixed-width least-significant digits use `Nat.digitsAppend`.
+- The external construction file targets Mathlib `v4.35.0`. This project keeps Mathlib `v4.33.1`.
 - `Project/Mathlib/` is reserved for declarations missing from current Mathlib.
 - A182478 uses `Nat.digits`, `Nat.ofDigits`, `Nat.factorial`, `Set.Finite`, and `Set.Infinite`.
 - The large-remainder comparison uses `Nat.ofDigits_lt_base_pow_length`, `Nat.digits_length_le_iff`, `Nat.le_div_iff_mul_le`, and `List.length_filter_le`.
@@ -33,6 +35,7 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - The surviving-value congruences use `Nat.dvd_factorial`, `Nat.mod_eq_zero_of_dvd`, `Nat.add_mod`, and `Nat.mod_mod_of_dvd`. The small-value cases use `interval_cases`.
 - The finite residue partitions use `Set.Finite.biUnion`, `Finset.range`, and `Nat.mod_lt`. The leading-digit identity uses `Nat.ofDigits_append` and `Nat.ofDigits_lt_base_pow_length`.
 - The small-value bound uses `Nat.factorial_le`. Finiteness of the small-value class uses `Set.finite_le_nat`, `Set.Finite.subset`, and `Nat.pow_le_pow_right`.
+- Side-sum subtraction uses `Finset.sum_subset`, `Finset.sum_pair`, and `add_pow`. The large-maximal-value comparison uses `Real.log_le_log`, `Real.log_mul`, `Real.log_sqrt`, and the exponential bounds `Real.exp_one_lt_three`, `Real.exp_one_gt_two`, and `Real.exp_one_gt_d9`. `Stirling.le_log_factorial_stirling` is a lower bound on `log (n!)`, so the digit-length upper bound uses the elementary estimate `2^M * M! ≤ (M + 1)^M`.
 
 ## Examination links
 
@@ -73,3 +76,8 @@ Mathlib declarations, missing library support, and upstreaming candidates under 
 - 2026-12-13T2144-last-digit-under-five-factorial / [05: Modular classes for last-digit combinations](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [07: Last-digit classes and finite partitions](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/07-last-digit-finite-classes.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [04: Large maximal values](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/04-large-m-comparison.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [02: Leading intervals and trailing congruences](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)

@@ -8,6 +8,11 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 
 - `Project/A182478.lean` defines membership, the set `seq`, and the finite-or-infinite statements.
 - `finite_or_infinite` is proved.
+- An external witness in least-significant-first order translates to `IsMember` by reversing each block and reversing the block list.
+- `isMember_of_leastSignificant` proves the digit-order translation. `infiniteSequence` proves `InfiniteSequence`. `not_trailingValueBounded` and `not_trailingLargestFinite` follow from the same witnesses.
+- `Project.lean` imports `LeastSignificantWitness`, `FactorialIntervalCover`, `FactorialSuffixConstruction`, and `InfiniteFromFactorials`. `lake build Project` succeeds with those modules.
+- `Project/BlockFactorion` names the constructions that generate block factorions. `bushuevMembers_infinite` proves that the Bushuev construction is infinite. `factorionMembers_finite`, `singleBlockConstructionMembers_finite`, and `smallValueConstructionMembers_finite` record the finite classes already proved.
+- The supporting facts live under `Project/Workspace/`, grouped into common modules and class modules. Declaration names and the `A182478` namespace are unchanged.
 - Unproved research claims are named `Prop`s.
 - `Project/A182478/LeadingLargest.lean` proves fixed-leading-value finiteness and the implication from `LeadingValueBounded` to `LeadingLargestFinite`.
 - `LeadingValueBounded` and `LargeRemainderImpossible` remain named `Prop`s.
@@ -50,6 +55,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `Project/A182478/SmallValueMembers.lean` defines `AllBlockValuesAtMost` and `SmallValueMembers`. It proves that members with a witnessing truncation whose block values are all at most `9` are finite, that `SmallValueMembers 4` is finite, that one-digit-block members belong to `SmallValueMembers 9`, and that a member outside `SmallValueMembers 9` has a block of value at least `10` in every witnessing truncation. The intersections of that set with the named categories and with each last-digit class of `seq` are finite.
 - The combination conjectures name existing declarations that a later formalization would use. Those conjectures are unverified, and no Lean claim was added for them. The opposite mixed class is not yet defined.
 - The middle-band modules under `Project/A182478/MiddleBandTight/` contain written large-remainder exclusions for leading values `8` through `14`. `LargeRemainderMiddleBandTight` is not claimed. Those modules are currently left out of the project build.
+- `Project/A182478/FactorialRanking.lean` proves side-sum subtraction and the packed ranking comparison. `Project/A182478/FactorialHierarchy.lean` proves multiplicity recovery, the large-maximal-value comparison, and the hierarchy extraction. `Project/A182478/FactorialRankingPivot.lean` applies those statements to pivot-tree sides. `Project/A182478/FactorialPositions.lean` proves digit cost, padding, leftover sums, the multiplicity split across a middle pivot, and the leading-largest specializations of those constraints. `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain unproved. `LeadingValueBounded` and `LeadingLargestFinite` remain unproved. The middle-band modules stay out of the build.
 
 ## Examination links
 
@@ -120,3 +126,22 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)
 - 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
 - 2026-12-13T2053-middle-band-tight / [02: Build cost of the middle-band proofs](../../sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [01: Side-sum subtraction identities](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/01-side-sum-identities.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [05: Factorial hierarchy](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [06: Ranking on pivot-tree sides](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [01: Digit cost of recovered values](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [02: Padding digits](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/02-padding-digits.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [03: Leftover sum after extraction](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/03-leftover-sum.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [04: Multiplicity split across a middle pivot](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/04-pivot-side-split.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [01: Multiplicity split at the leading block](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/01-leading-block-split.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [02: Padding of the canonical leading block](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/02-leading-padding.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [03: Tail digit cost of later leading-value copies](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/03-tail-digit-cost.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [04: Leftover sum of a leading-largest witness](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/04-leading-leftover.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [01: Ranking as block-cost analysis](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/01-ranking-block-cost.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [07: Central questions for block factorions](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)

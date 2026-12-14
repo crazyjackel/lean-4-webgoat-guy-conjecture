@@ -7,7 +7,11 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 ## Current understanding
 
 - A182478 is the set of block-factorions in base 10.
-- The main open claim is whether this set is finite or infinite.
+- `infiniteSequence` proves `InfiniteSequence`. The witnesses are members near `m!` for arbitrarily large `m`.
+- The current goal is a characterization of the constructions that generate block factorions, including which infinite constructions remain after the Bushuev members are excluded.
+- If members with a witness of largest block value `M` exist for unbounded `M`, those members are at least `M!` and the set is unbounded. Each fixed maximal-value class is finite by the digit-length bound. This comparison is not yet a named theorem, and neither finiteness nor infiniteness is claimed.
+- If the blocks of value less than `K` have factorial sum `S`, and every other block has value at least `K`, then the member is congruent to `S` modulo `K!`, and therefore modulo `10 ^ trailingZeroCount K`.
+- The December 2026 construction places `M` as the trailing block of a number near `M!`. After formalization, trailing-largest witnesses occur with unbounded trailing values. `not_trailingValueBounded` and `not_trailingLargestFinite` record those consequences.
 - Ordinary factorions form a subsequence.
 - Each fixed leading-value slice of the leading-largest class is finite. Boundedness of the leading block value would make that class finite.
 - Leading value `0` cannot occur. If the whole digit string is the leading block, the leading value is `1` or `2`.
@@ -44,6 +48,8 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - Combination conjectures, all unverified: a palindromic leading-smallest witness has leading value at most `4`, because leading value at least `5` forces last digit `0`. An odd last digit forces an odd count of blocks of value `0` or `1`. A leading-largest witness with leading value at least `10` has last two digits determined by blocks of value less than `10`.
 - Members with a witness whose block values are all at most `9` are finite. A positive member of that class has bounded digit length. A member outside that class has a block of value at least `10` in every witnessing truncation. The intersections with the named categories and with each last-digit class of `seq` are finite. This does not prove finiteness of the sequence or of those categories.
 - Written middle-band arguments exclude large remainders for leading values `8` through `12` and for `14`. `LargeRemainderMiddleBandTight` remains open, and the remaining comparison starts at leading value `15` together with the unverified leading-value `13` argument.
+
+- A remainder below `M!` recovers the multiplicity of a maximal block value as the quotient of the member by `M!`. This arithmetic recovery does not decide finiteness of A182478.
 
 ## Examination links
 
@@ -111,3 +117,12 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)
 - 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [03: Multiplicity recovery](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [02: Leading intervals and trailing congruences](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [05: Construction and infinitude](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/05-construction-and-infinitude.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [07: Central questions for block factorions](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)

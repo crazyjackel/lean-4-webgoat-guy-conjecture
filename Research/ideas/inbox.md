@@ -1,8 +1,14 @@
 # Ideas inbox
 
-- [Prove A182478 finite or infinite](prove-a182478-finite-or-infinite.md) — active — decide `FiniteSequence` or `InfiniteSequence`
-- [Leading-largest members are finite](leading-largest-finite.md) — active — reduced to bounded leading block values; the bound gives finiteness of the leading-largest class and of the longer leading-largest class
-- [Leading value bounded](leading-value-bounded.md) — active — assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`; equivalent to the palindromic and non-palindromic leading-value bounds
+- [Workspace layout for class facts](workspace-class-layout.md) — formalized — class facts live under `Project/Workspace`, grouped by the constructions they serve
+- [Characterize block-factorion constructions](characterize-block-factorion-constructions.md) — active — the repository goal is a characterization of the constructions that generate block factorions
+- [Bushuev construction](bushuev-construction.md) — formalized — `bushuevMembers_infinite` proves that the trailing construction near large factorials is infinite
+- [Remaining constructions after Bushuev](remaining-constructions-after-bushuev.md) — active — after Bushuev members are excluded, the remaining candidates are leading-largest, trailing-largest, middle-pivot, palindromic, and centered-pivot members outside that family
+- [Prove A182478 finite or infinite](prove-a182478-finite-or-infinite.md) — formalized — `infiniteSequence` proves `InfiniteSequence` from the trailing construction near large factorials
+- [Bidirectional pivot construction](bidirectional-pivot-construction.md) — active — ranking is a block-cost analysis; leading intervals, trailing congruences, and the pivot equation constrain placement, and a general distribution rule remains open
+- [Literature construction near factorials](literature-construction-near-factorials.md) — formalized — the trailing construction is proved for `IsMember`, and it supplies the infinitude witnesses
+- [Leading-largest members are finite](leading-largest-finite.md) — active — reduced to bounded leading block values; hierarchy constraints bound repetition and leftover sums, and the leading-value bound remains open
+- [Leading value bounded](leading-value-bounded.md) — active — assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`; digit cost and leftover sums constrain a fixed leading value and do not bound `M`
 - [Palindrome links to the leading-value bound](palindrome-leading-value-links.md) — active — the global bound splits into the palindromic and non-palindromic halves; the equal-tail palindromic small-remainder case has leading value at most `7`
 - [Prefix window bound](prefix-window-leading-value.md) — active — longer-than-block bound follows from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`
 - [Prefix-window large remainder bound](prefix-window-large-remainder-bounded.md) — active — bound leading values when the longer witness has a remainder at least the place value
@@ -12,8 +18,8 @@
 - [Large remainder middle band](large-remainder-middle-band.md) — active — remaining large-remainder comparison in the middle tail band
 - [Large remainder middle-band tight](large-remainder-middle-band-tight.md) — active — written exclusions cover leading values `8` through `12` and `14`; the claim remains open from leading value `15`, and the middle-band modules are left out of the project build
 - [Middle-band build isolation](middle-band-build-isolation.md) — active — elaborate the middle-band modules only after the recursion-heavy numeric proofs are rewritten, and only one small module at a time
-- [Trailing-largest members are finite](trailing-largest-finite.md) — active — reduced to bounded trailing block values; the surviving-sum route remains open for `T ≥ 10`
-- [Trailing value bounded](trailing-value-bounded.md) — active — bound the trailing block value of a trailing-largest witness; values at most `9` are bounded, and the surviving-sum route remains open for `T ≥ 10`
+- [Trailing-largest members are finite](trailing-largest-finite.md) — rejected — `not_trailingLargestFinite` proves that the trailing-largest class is infinite
+- [Trailing value bounded](trailing-value-bounded.md) — rejected — `not_trailingValueBounded` proves that trailing-largest witnesses have unbounded trailing values
 - [Trailing modular bound](trailing-modular-bound.md) — active — modular constraints recover the trailing value; the below-modulus universality claim is false, and the bound remains open for `T ≥ 10`
 - [Trailing surviving-sum cases](trailing-surviving-sum.md) — active — `145` shows the surviving sum can reach the modulus; the remaining gap is a bound for trailing values at least `10`
 - [Middle-pivot remainder](middle-pivot-remainder.md) — active — members outside the edge classes have a middle pivot
@@ -23,10 +29,11 @@
 - [Non-palindromic leading-largest finiteness](nonpalindromic-leading-largest-finite.md) — active — follows from `LeadingValueBounded`, and otherwise reduces to `NonPalindromicLeadingValueBounded`, the remaining non-palindromic half of the global bound
 - [Non-palindromic trailing-largest finiteness](nonpalindromic-trailing-largest-finite.md) — active — reduced to `NonPalindromicTrailingValueBounded`; `145` shows the below-modulus claim is false, and the uniform trailing-value bound remains open
 - [Centered pivot construction](centered-pivot-construction.md) — active — `6402374184741226` is a centered pivot whose tree branches, and the value `4` occurs on both sides
-- [Pivot tree of second pivots](pivot-tree.md) — active — middle-pivot witnesses have a tree step; `40585` does not branch at the root, and `6402374184741226` branches
+- [Pivot tree of second pivots](pivot-tree.md) — active — middle-pivot witnesses have a tree step; ranking and the side split apply to the sides, and depth and branching bounds remain open
 - [Zeros and nearby factorials](zero-counting-nearby-factorials.md) — inbox — a padding zero preserves the block value, and nearby values in one range of length `5` have factorials with the same trailing-zero count
 - [Prime valuations of block factorials](prime-factorial-moduli.md) — active — the trailing residue is `0` when every block value reaches the survival threshold; this does not bound an arbitrary trailing value
-- [Side-sum subtraction and factorial ranking](side-sum-subtraction.md) — inbox — matching side multisets differ in factorial sum by the unmatched factorials; on `6402374184741226` the sides differ by `12! − 3!`
+- [Side-sum subtraction and factorial ranking](side-sum-subtraction.md) — formalized — matching side multisets differ in factorial sum by the unmatched factorials; ranking recovers dominated multiplicities, and the side split distributes those multiplicities
+- [Factorial hierarchy positions](factorial-hierarchy-positions.md) — active — digit cost, padding, leftover sums, and side placement constrain recovered copies, including leading-largest witnesses; digit positions remain free, and the next check is the bidirectional placement constraints
 - [Last-digit control by values underneath 5!](last-digit-under-five-factorial.md) — active — values less than `5` control the last digit completely; the surviving-value counts occupy modular classes modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`
 - [Last-digit classes and finite partitions](last-digit-finite-classes.md) — active — finiteness of every last-digit class implies finiteness of the category; other finite partitions help bounding when they constrain a value, a length, or a count
 - [Small-value finite members](small-value-finite-members.md) — formalized — members with a witness whose block values are all at most `9` are finite; a member outside that class has a block of value at least `10` in every witnessing truncation

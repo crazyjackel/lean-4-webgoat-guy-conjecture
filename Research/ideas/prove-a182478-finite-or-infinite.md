@@ -1,6 +1,6 @@
 # Idea: Prove A182478 finite or infinite
 
-- Status: active
+- Status: formalized
 - Areas: number-theory, lean-formalization
 - Origin: `Research/sessions/2026-12-13T1102-a182478/examinations/01-a182478-encoding.md`
 
@@ -12,6 +12,10 @@ Prove `A182478.FiniteSequence` or `A182478.InfiniteSequence`. The dichotomy `fin
 
 This is the main question for OEIS A182478.
 
+## Current status
+
+`infiniteSequence` proves `InfiniteSequence`. The proof constructs a member near `m!` for every `m` above `factorialConstructionThreshold`, translates the witness into `IsMember`, and uses that the constructed numbers are unbounded.
+
 ## Next check
 
-Finish leading-largest finiteness by bounding the leading block value, then study trailing-largest and middle-pivot members.
+The finite-or-infinite question is settled. The next goal is a characterization of the constructions that generate block factorions, recorded in `Research/ideas/characterize-block-factorion-constructions.md`.

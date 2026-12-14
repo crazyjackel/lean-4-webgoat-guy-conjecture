@@ -1,5 +1,21 @@
 # Notes: mathlib
 
+## 2026-12-14 — Lemmas used by the trailing construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: The formalized construction uses `Nat.digits_base_pow_mul`, `Nat.digitsAppend`, `Nat.length_digitsAppend`, `Nat.factorial_mul_pow_sub_le_factorial`, `Nat.factorial_le_pow`, and `Set.infinite_of_not_bddAbove`.
+
+## 2026-12-14 — Digit concatenation and padded digits
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`
+- Summary: `Nat.ofDigits_append` separates a concatenation into a low part and a high part. `Nat.digits_base_pow_mul` writes the trailing zeros of a multiple of a power of ten. `Nat.digitsAppend` pads a least-significant digit list to a fixed length. These names are present in Mathlib `v4.33.1`.
+
+## 2026-12-14 — Digit-length estimate for large maximal values
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/04-large-m-comparison.md`
+- Summary: `Stirling.le_log_factorial_stirling` is a lower bound on `log (n!)`. The digit-length upper bound uses `2^M * M! ≤ (M + 1)^M`, together with `Real.log_le_log`, `Real.log_sqrt`, and the exponential bounds from `ExponentialBounds`.
+
+
 ## 2026-12-13 — Factorial comparison for small block values
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`

@@ -1,5 +1,31 @@
 # Notes: combinatorics
 
+## 2026-12-14 — Trailing placement of a large factorial
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: The formalized construction places `m` as the trailing block of a member near `m!`. The other blocks have length at most two, so the witness is trailing-largest for large `m`.
+
+## 2026-12-14 — Bidirectional pivot construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md`
+- Summary: Ranking decides which blocks a factorial sum can afford. The leading interval and the trailing congruence constrain the digits of `n`. A chosen block is feasible only when the concatenation equals the factorial sum. The literature construction places the maximal value as the trailing block.
+
+## 2026-12-14 — Leading-largest hierarchy constraints
+
+- Source: `Research/sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/01-leading-block-split.md`
+- Summary: On a leading-largest witness, the leading multiplicity is one plus the later copies. The canonical leading block has padding `0`. These constraints do not bound the leading value.
+
+## 2026-12-14 — Digit cost, padding, and side placement
+
+- Source: `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/04-pivot-side-split.md`
+- Summary: Recovered copies consume a minimum number of digits. Padding accounts for extra digits without changing the block value. A middle pivot splits each recovered multiplicity across the pivot block and its two sides. Digit positions remain free.
+
+## 2026-12-14 — Side-sum subtraction and pivot-tree ranking
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md`
+- Summary: Common block values cancel in the difference of two factorial sums. Ranking applies to leading-largest tails, trailing-largest prefixes, and middle-pivot sides. The hierarchy recovers dominated multiplicities and does not locate those blocks.
+
+
 ## 2026-12-13 — Middle-band large-remainder exclusions
 
 - Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`
@@ -200,6 +226,16 @@
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
 - Summary: The counts of values `0` or `1`, `2`, `3`, `4`, and `5` are limited by the residue class of the member. The classes constrain those counts and do not bound them.
+
+## 2026-12-14 — Class facts under Workspace
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md`
+- Summary: Facts used by several constructions sit in `Project/Workspace/Common`, `Pivot`, `Edge`, `Modular`, and `Intersections`. Facts for one construction sit in the matching class folder.
+
+## 2026-12-14 — Named block-factorion constructions
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md`
+- Summary: The named constructions are factorion, single-block, small-value, leading-largest, trailing-largest, middle-pivot, centered-pivot, palindromic, bidirectional pivot, and Bushuev. Exclusion of the Bushuev family is by the absence of a Bushuev witness, because a member may have more than one witness.
 
 ## 2026-12-13 — Finite partitions for bounding
 

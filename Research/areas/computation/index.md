@@ -14,11 +14,15 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - Among the 53 terms listed by OEIS A182478, a search of witnessing truncations found leading-largest witnesses only for `1` and `2`, both palindromes. This is computational evidence only.
 - The pivot tree of `40585` does not branch at the root. The pivot tree of `6402374184741226` branches, and the branches end at leading-largest, trailing-largest, or singleton sides. `145` is trailing-largest. These facts are proved in Lean for the recorded witnesses.
 - An exhaustive search of leading-largest block sequences for leading values `1` through `10` found small-remainder witnesses only for `1` and `2`. This is computational evidence only.
-- On `6402374184741226`, the left factorial sum minus `3!` and the right factorial sum minus `12!` are both `5810`. This is computational evidence for that example.
+- On `6402374184741226`, the left factorial sum minus `3!` and the right factorial sum minus `12!` are both `5810`. This subtraction is now proved in Lean.
+- The multiplicity recovery statements are checked in Lean for `145`, `40585`, and `6402374184741226`.
+- Digit cost, padding, leftover sums, and side splits are checked in Lean for `145`, `40585`, and `6402374184741226`. On `145`, the leftover at value `5` is `1! + 4!`. On `40585`, the sides split the remaining values around the pivot at index `3`. On `6402374184741226`, `[0, 2]` has padding `1`, and the sides share `6`, `4`, `7`, and `2`.
+- The leading-largest constraints are checked in Lean for the single-block witnesses `1` and `2`. Each leading value occurs once, the leftover is `0`, and the leading block has padding `0`.
 - A bounded search of members with digit length at most `6` and block values at most `12` found members `1`, `2`, `145`, and `40585`. Mixed witnesses occurred only for `1` and `2`. Leading-smallest witnesses occurred for `1`, `2`, and `145`. Trailing-smallest witnesses occurred only for `1` and `2`. This is computational evidence only.
 - Every witnessing truncation of the 53 terms listed by OEIS A182478 contains a block of value less than `5`, including members whose last digit is `0`. This is computational evidence only.
 - Every witnessing truncation of those listed terms satisfies the last-digit congruence for the counts of values less than `5`. This is computational evidence only.
 - A search of leading-largest block sequences for leading value `13` and digit length `11` found no large-remainder witness. A numerical filter of the middle-band inequalities left surviving cases for many leading values from `13` through at least `200`. These checks are computational evidence only.
+- At the external threshold `2 * 10^200`, the written width inequality, the bound `2 * B ≤ 20 * m`, and the comparison `d * 362880 + 2 < B` hold. This is computational evidence only. It does not compile the external proof.
 
 ## Examination links
 
@@ -35,3 +39,8 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-13T2144-last-digit-under-five-factorial / [03: Last digit zero](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/03-last-digit-zero.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [04: Combinations for each last digit](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md)
 - 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [03: Multiplicity recovery](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [05: Witness checks](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/05-witness-checks.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [04: Leftover sum of a leading-largest witness](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/04-leading-leftover.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)

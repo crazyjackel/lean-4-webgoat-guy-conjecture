@@ -7,6 +7,8 @@ Digit partitions, block truncations, and counting arguments for A182478.
 ## Current understanding
 
 - A182478 members are decimal strings split into contiguous blocks whose factorial sum recovers the number.
+- The constructions that generate those members are named in `Project/BlockFactorion`. The Bushuev construction is infinite. After its members are excluded, the remaining candidates are leading-largest, trailing-largest, middle-pivot, palindromic, and centered-pivot members outside that family.
+- The facts for those constructions are grouped under `Project/Workspace/`.
 - Leading, trailing, and middle largest-block cases are the main combinatorial split.
 - A truncation has at most as many blocks as the number has decimal digits.
 - For a leading-largest witness with leading value at least `2`, the non-maximal blocks contribute a remainder of at most `(k - m) * (M - 1)!`.
@@ -41,6 +43,13 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - Trailing values at most `9` are bounded by `9`. A below-modulus surviving sum keeps the surviving count below the modulus. The trailing-value bound remains open.
 - A trailing witness with trailing value at least `5` must contain a block whose value is below `5 * digitLength T`. That exclusion does not bound the trailing value.
 - A padding zero preserves the block value while changing the digit length. On `6402374184741226`, the side factorial sums differ by `12! − 3!` after the unmatched values are removed.
+- Common block values cancel in the difference of two factorial sums. Factorial ranking applies to leading-largest tails, trailing-largest prefixes, and middle-pivot sides. The hierarchy recovers dominated multiplicities and does not locate those blocks.
+- Recovered copies consume a minimum number of digits. Padding digits sit beyond that minimum and do not change the block value. A dominated remainder equals the leftover `n % M!`. A middle pivot splits each recovered multiplicity across the pivot block and its two sides. These constraints do not determine digit positions.
+- On a leading-largest witness, the leading multiplicity is one plus the later copies of the leading value. The canonical leading block has padding `0`. Later copies occupy tail digits, and a dominated leading remainder equals `n % M!`. These constraints do not bound the leading value.
+- Factorial ranking is a block-cost analysis. It recovers multiplicities and digit cost, and it does not locate blocks.
+- The interval from a maximal value constrains the decimal representation of `n`. The congruence from the smallest values constrains the trailing digits of `n`. A placement is feasible only when the concatenation equals the factorial sum.
+- The December 2026 construction places a large value as the trailing block, with every other block of length at most two. After digit-order translation, that witness is a trailing-largest witness of this project's encoding, provided the external construction is correct.
+- The translated construction is formalized. For every value above the construction threshold, it produces a trailing-largest witness whose trailing block has that value.
 - A leading-smallest witness has a leading block of minimal factorial, and a trailing-smallest witness has a trailing block of minimal factorial. A single-block witness is both largest and smallest. On a two-block witness, leading-largest holds exactly when trailing-smallest holds, and leading-smallest holds exactly when trailing-largest holds.
 - If a smallest edge has value at least `2`, every block value is at least that edge value. A smallest edge of value `S` gives `block count * S! ≤ n`. Fixed smallest-value slices are not finite by the largest-slice argument.
 - A mixed leading-largest trailing-smallest witness with leading value at least `2` and trailing value at least `2` has every block value between the trailing value and the leading value. Equal leading and trailing values of at least `2` force leading value at most `4`.
@@ -117,3 +126,17 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)
 - 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [01: Side-sum subtraction identities](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/01-side-sum-identities.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [06: Ranking on pivot-tree sides](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [01: Digit cost of recovered values](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [02: Padding digits](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/02-padding-digits.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [04: Multiplicity split across a middle pivot](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/04-pivot-side-split.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [01: Multiplicity split at the leading block](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/01-leading-block-split.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [02: Padding of the canonical leading block](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/02-leading-padding.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [01: Ranking as block-cost analysis](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/01-ranking-block-cost.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [02: Leading intervals and trailing congruences](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)

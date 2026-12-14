@@ -1,5 +1,21 @@
 # Notes: number-theory
 
+## 2026-12-14 — Infinitude from the trailing construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: `infiniteSequence` proves `InfiniteSequence`. The constructed members are trailing-largest for large trailing values, so `TrailingValueBounded` and `TrailingLargestFinite` fail.
+
+## 2026-12-14 — Maximal-value classes and trailing congruences
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md`
+- Summary: Small block values constrain a congruence of the member. Fixed maximal-value classes are finite by the small-value bound. The literature construction is a trailing placement of a large value. Neither `FiniteSequence` nor `InfiniteSequence` is claimed.
+
+## 2026-12-14 — Multiplicity as a factorial quotient
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md`
+- Summary: When the remainder of the non-maximal blocks is below `M!`, the multiplicity of `M` is the quotient of the member by `M!`. This does not decide finiteness of A182478.
+
+
 ## 2026-12-13 — Middle-band large remainders
 
 - Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`
@@ -190,6 +206,11 @@
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/06-last-digit-classes.md`
 - Summary: The last digit is the class modulo `10`. It determines the class modulo `2`, which is the parity of the count of values `0` or `1`, and the class modulo `5`, which is `A + 2B + C + 4D` modulo `5`.
+
+## 2026-12-14 — Characterization after infinitude
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md`
+- Summary: Infinitude is proved. The next number-theoretic goal is to characterize the constructions that generate block factorions, and to decide which remaining constructions are infinite after the Bushuev members are excluded.
 
 ## 2026-12-13 — Last-digit classes and finite partitions
 

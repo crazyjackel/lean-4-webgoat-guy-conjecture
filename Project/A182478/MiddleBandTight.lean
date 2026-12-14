@@ -10,7 +10,5 @@
 /-!
 # Middle-band large remainders
 
-Comparison lemmas for the remaining middle-band remainder, and the exclusion
-of large remainders for leading values at least `8`.
 The declarations live in the `MiddleBandTight` modules imported here.
 -/

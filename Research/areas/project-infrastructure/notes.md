@@ -1,5 +1,21 @@
 # Notes: project-infrastructure
 
+## 2026-12-14 — Trailing-construction modules imported
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: `Project.lean` imports the translation, covering, construction, and infinitude modules. `lake build Project` succeeds. The toolchain remains Lean `v4.33.1`.
+
+## 2026-12-14 — External construction toolchain left unchecked
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`
+- Summary: Only Lean `v4.33.1` is installed. The external construction targets Lean `v4.35.0` and Mathlib `v4.35.0`, so its compilation is unchecked. This project's toolchain and Mathlib were left unchanged.
+
+## 2026-12-14 — Ranking modules imported
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md`
+- Summary: `Project.lean` imports the factorial ranking modules and keeps the middle-band imports commented out. `lake build Project` succeeds. `just check` fails `mk_all --check` because those commented imports differ from the generated root file.
+
+
 ## 2026-12-13 — Middle-band modules left out of the project build
 
 - Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md`
@@ -35,6 +51,16 @@
 
 - Source: `Research/sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md`
 - Summary: `Project/A182478/Palindromic.lean` is split into modules under `Project/A182478/Palindromic/`, each under 2500 lines. The original module imports the n-block module. The split procedure is recorded in `.cursor/skills/split-large-files/SKILL.md`.
+
+## 2026-12-14 — Workspace class layout
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md`
+- Summary: The A182478 facts are grouped under `Project/Workspace/` by common use and by named construction. Previous `Project.A182478` paths re-export the moved modules. `lake build Project` succeeds.
+
+## 2026-12-14 — BlockFactorion layer
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md`
+- Summary: `Project/BlockFactorion.lean` imports the characterization modules. `Project.lean` imports `Project.BlockFactorion`. Existing `Project/A182478` files remain in place. `lake build Project` succeeds with the new layer.
 
 ## 2026-12-13 — Palindromic block-count module
 

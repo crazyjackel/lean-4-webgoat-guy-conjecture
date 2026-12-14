@@ -7,6 +7,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 ## Current understanding
 
 - `(n + 1)! = (n + 1) * n!`.
+- The Bushuev construction places a trailing block of value `m` in a member near `m!`. Those members are unbounded, so the construction is infinite.
 - The gap between consecutive factorials grows for `n ≥ 1`.
 - A dominant largest factorial constrains leading digits through multiples of that factorial.
 - For leading value at least `2`, factorial comparison is value comparison, so every block value is at most the leading value.
@@ -37,6 +38,11 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - For each fixed exponent `k` and coefficient `C`, `C * M ^ k ≤ M!` for all sufficiently large `M`. If every middle value is at most `4`, the middle factorial sum is at most `24` times the number of middle blocks.
 - A one-block member equals `1` or `2`, because a single-block factorial sum equals the number itself.
 - A next-highest pivot is a maximal factorial among the blocks other than one maximal index. Its factorial may equal the largest factorial when several blocks share the maximum.
+- The packed factorial bound charges leftover digits against the next smaller factorial. If the opposing digit budget is below `j * digitLength (j - 1)`, a remaining value `j ≥ 2` dominates the opposing sum.
+- A remainder below `M!` recovers the multiplicity of `M` as the quotient of the member by `M!`. For every maximal value at least `4096`, that remainder bound follows from the digit-length comparison.
+- If the maximal value occurs once, a next-highest pivot matches the second hierarchy level. If several blocks share the maximum, the next-highest factorial equals the largest factorial.
+- A dominated remainder equals `n % M!`, equals the factorial sum of the remaining blocks, and equals `n - (n / M!) * M!`. If every remaining value is at most `B`, the leftover is at most the remaining digit budget times `B!`.
+- On a leading-largest witness with leading value at least `2`, a dominated remainder is at most the remaining digit budget times `(M - 1)!`. The multiplicity of the leading value times `digitLength M` is at most `digitLength n`, and hence at most `2 * M^2 + 2`.
 - When the remainder is below the trailing place value, the leading value is the leading part of `m * M!`, or one more. A bound on that leading part is `LeadingPartBounded`.
 - For `M ≥ 8`, `10 * (M + 1) ≤ (M - 1)!`. Together with `10 ^ digitLength M ≤ 10 * M`, this shows that a leading-largest witness whose tail length equals `digitLength M` cannot have leading value at least `8`.
 - If the remainder is zero, every block has the leading value, and that leading value is at most `4`. For leading value at least `5`, `10^(M / 5)` divides `M!`. If the place value divides `m * M!` and the leading value is at least `4`, a remainder below the place value is impossible, because `3` divides `(M - 1)!` and does not divide a power of `10`.
@@ -46,6 +52,8 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - If every block value is at least `5 * d`, then `10 ^ d` divides the truncation sum. A trailing-smallest witness has trailing value at most `4`, because a trailing value at least `5` would force trailing zeros that contradict that value.
 - Combination conjectures, all unverified: factorials of values at least `2` are even, so a witness whose block values are all at least `2` has even last digit. An odd member then has an odd number of blocks of value `0` or `1`. A trailing-smallest witness with trailing value `4` has last digit determined by the count of blocks of value `4`.
 - A block value of at most `9` has factorial at most `9!`. A witness whose block values are all at most `9` therefore satisfies `n ≤ digitLength n * 9!`. A block value of at most `4` has factorial at most `24`.
+- Ranking charges factorial cost and does not locate blocks. A maximal value places `n` in an interval determined by its multiplicity and the remaining factorial cost. Blocks below a threshold leave a congruence modulo that threshold factorial.
+- A witness whose block values are all at most `M` satisfies `n ≤ digitLength n * M!`. Each fixed maximal-value class is finite by that bound. The general statement is not yet a named theorem.
 - For leading values `8` through `12` and for `14`, the window lower bound exceeds the digit-length factorial bound once the tail is long enough, and the remaining short tails fail the multiplicity comparison. Those exclusions are written in the middle-band modules and are not a proof of `LargeRemainderMiddleBandTight`.
 
 ## Examination links
@@ -97,3 +105,16 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
 - 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [02: Packed factorial ranking](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/02-packed-ranking.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [03: Multiplicity recovery](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [04: Large maximal values](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/04-large-m-comparison.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [05: Factorial hierarchy](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [01: Digit cost of recovered values](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md)
+- 2026-12-14T0208-hierarchy-digit-cost-side-placement / [03: Leftover sum after extraction](../../sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/03-leftover-sum.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [03: Tail digit cost of later leading-value copies](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/03-tail-digit-cost.md)
+- 2026-12-14T0218-leading-largest-hierarchy-constraints / [04: Leftover sum of a leading-largest witness](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/04-leading-leftover.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [01: Ranking as block-cost analysis](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/01-ranking-block-cost.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [02: Leading intervals and trailing congruences](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)

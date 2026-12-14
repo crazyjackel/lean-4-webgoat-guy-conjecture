@@ -40,6 +40,8 @@ Once `LeadingValueBounded` holds, `leadingLargestFinite_of_leadingValueBounded` 
 
 `LeadingValueBounded` is equivalent to the conjunction of the palindromic and non-palindromic leading-value bounds. A palindromic small-remainder witness whose tail length equals the leading-block length has leading value at most `7`. That subclass bound does not give `LeadingLargestFinite`.
 
+The hierarchy constraints apply to a leading-largest witness. The leading multiplicity is one plus the later copies of the leading value. If that multiplicity is `1`, the tail contains no block of that value. The canonical leading block has padding `0`. Later copies occupy at least `digitLength M` tail digits each, and the multiplicity cost is at most `2 * M^2 + 2`. When the remainder is below `M!`, the leftover equals `n % M!` and is at most the remaining digit budget times `(M - 1)!` for leading value at least `2`. These constraints bound repetition, digit cost, and the leftover. They do not bound the leading value, and `LeadingLargestFinite` is not claimed.
+
 ## Next check
 
 Bound the leading value in the longer-than-block case, then apply `leadingLargestFinite_of_leadingValueBounded`. For the non-palindromic class, bound the non-palindromic leading value and apply `nonPalindromicLeadingLargestFinite_of_leadingValueBounded`.

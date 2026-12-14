@@ -22,6 +22,8 @@ The bound itself is not proved. The remaining case is a witness longer than its 
 
 `LeadingValueBounded` is equivalent to the conjunction of `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`. A palindromic bound alone does not give the global bound. Both halves remain open.
 
+Digit cost, padding, leftover sums, and the leading-block split constrain a leading-largest witness of a fixed leading value. The canonical leading block has padding `0`, later copies consume tail digits, and a dominated remainder equals `n % M!`. These constraints do not bound `M`. `LeadingValueBounded` remains open.
+
 ## Next check
 
 Prove `PalindromicLeadingValueBounded` and `NonPalindromicLeadingValueBounded`, then apply `leadingValueBounded_of_palindromic_and_nonPalindromic`. The earlier route is to prove `LeadingPartBounded` and `LargeRemainderMiddleBandTight`, then apply `leadingValueBounded_of_leadingPart_and_middleBandTight`.

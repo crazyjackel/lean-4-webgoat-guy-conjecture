@@ -26,6 +26,10 @@ A next-highest pivot exists when the list has at least two blocks, and a next-hi
 `145` is trailing-largest, so it is not a middle-largest example.
 `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain named claims.
 
+Factorial ranking applies to the leading-largest tail, the trailing-largest prefix, and each middle-pivot side. After shared side values cancel, the side sums differ by the unmatched factorials. When a side satisfies ranking at its local maximum, that local maximum dominates the side sum. If the maximal value occurs once, a next-highest pivot matches the second hierarchy level. Ranking supplies magnitude and multiplicity information.
+
+`Project/A182478/FactorialPositions.lean` splits each recovered multiplicity across the pivot block and its two sides. If the maximal value occurs once and the pivot block carries that value, neither side contains it. A value other than the pivot value splits between the two sides. On `40585`, neither side contains `8`, and value `5` occurs once on each side. On `6402374184741226`, neither side contains `18`, and the sides share `6`, `4`, `7`, and `2`. The side split constrains how recovered copies are distributed. It does not bound depth or branching. `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain named claims.
+
 ## Next check
 
 Bound the pivot-tree depth or the number of branches, or bound the side sets by `SideSetBound` or `SideSetLengthBound`. Decide whether the middle-pivot members outside both edge classes are finite.

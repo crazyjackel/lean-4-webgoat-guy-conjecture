@@ -4,6 +4,10 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-14T0224-bidirectional-pivot-construction](sessions/2026-12-14T0224-bidirectional-pivot-construction/summary.md) — examine bidirectional pivot construction, prove `InfiniteSequence`, characterize block-factorion constructions, and place the class facts under `Project/Workspace`
+- [2026-12-14T0218-leading-largest-hierarchy-constraints](sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/summary.md) — apply digit cost, padding, leftover sums, and the leading-block split to leading-largest witnesses
+- [2026-12-14T0208-hierarchy-digit-cost-side-placement](sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/summary.md) — formalize digit cost, padding, leftover sums, and pivot-side placement for recovered hierarchy multiplicities
+- [2026-12-14T0137-factorial-ranking-side-sum](sessions/2026-12-14T0137-factorial-ranking-side-sum/summary.md) — formalize side-sum subtraction, packed factorial ranking, multiplicity recovery, the factorial hierarchy, and the pivot-tree applications
 - [2026-12-13T2053-middle-band-tight](sessions/2026-12-13T2053-middle-band-tight/summary.md) — record the middle-band exclusions written so far, the open cases from leading value `15`, and the pause before elaborating the recursion-heavy proofs
 - [2026-12-13T2206-combination-conjectures](sessions/2026-12-13T2206-combination-conjectures/summary.md) — record unverified conjectures that combine smallest edges, last digits, palindromes, small values, equal edges, pivot trees, padding zeros, and remainders
 - [2026-12-13T2144-last-digit-under-five-factorial](sessions/2026-12-13T2144-last-digit-under-five-factorial/summary.md) — formalize that values less than `5` control the last digit completely, record the modular classes of the surviving-value counts, show that finiteness of every last-digit class implies finiteness of the category, and prove that members with a witness whose block values are all at most `9` are finite
@@ -62,6 +66,13 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Zeros and nearby factorials](ideas/zero-counting-nearby-factorials.md)
 - [Prime valuations of block factorials](ideas/prime-factorial-moduli.md)
 - [Side-sum subtraction and factorial ranking](ideas/side-sum-subtraction.md)
+- [Factorial hierarchy positions](ideas/factorial-hierarchy-positions.md)
+- [Workspace layout for class facts](ideas/workspace-class-layout.md)
+- [Characterize block-factorion constructions](ideas/characterize-block-factorion-constructions.md)
+- [Bushuev construction](ideas/bushuev-construction.md)
+- [Remaining constructions after Bushuev](ideas/remaining-constructions-after-bushuev.md)
+- [Bidirectional pivot construction](ideas/bidirectional-pivot-construction.md)
+- [Literature construction near factorials](ideas/literature-construction-near-factorials.md)
 - [Last-digit control by values underneath 5!](ideas/last-digit-under-five-factorial.md)
 - [Last-digit classes and finite partitions](ideas/last-digit-finite-classes.md)
 - [Small-value finite members](ideas/small-value-finite-members.md)

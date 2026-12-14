@@ -1,5 +1,31 @@
 # Notes: lean-formalization
 
+## 2026-12-14 — Trailing construction and infinitude
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
+- Summary: The trailing construction is formalized on Lean `v4.33.1`. `infiniteSequence` proves `InfiniteSequence`. The trailing-value bound and trailing-largest finiteness fail. The proofs are sorry-free.
+
+## 2026-12-14 — Definition comparison for the trailing construction
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`
+- Summary: This project stores digits most significant first. The external construction stores digits least significant first. Reversing each block and reversing the block list translates a valid external witness into `IsMember`. No Lean declaration was added in that session.
+
+## 2026-12-14 — Leading-largest constraints in FactorialPositions
+
+- Source: `Research/sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/03-tail-digit-cost.md`
+- Summary: `FactorialPositions.lean` specializes the hierarchy constraints to leading-largest witnesses and checks them on `1` and `2`. `LeadingValueBounded` and `LeadingLargestFinite` remain unproved.
+
+## 2026-12-14 — Factorial positions module
+
+- Source: `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md`
+- Summary: `FactorialPositions.lean` formalizes digit cost, padding, leftover sums, and the multiplicity split across a middle pivot. The proofs are sorry-free. Digit positions, depth bounds, and branching bounds remain unproved.
+
+## 2026-12-14 — Factorial ranking modules
+
+- Source: `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md`
+- Summary: `FactorialRanking.lean`, `FactorialHierarchy.lean`, and `FactorialRankingPivot.lean` formalize subtraction, ranking, multiplicity recovery, hierarchy extraction, and the pivot-tree applications. The proofs are sorry-free. Depth and branching bounds remain unproved.
+
+
 ## 2026-12-13 — Middle-band modules left out of the project build
 
 - Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md`
@@ -200,6 +226,16 @@
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/05-modular-classes.md`
 - Summary: `PrimeFactorialModuli.lean` defines `valueLtFactorialSum` and proves the member congruences modulo `2`, `3`, `4`, `5`, `6`, `8`, `9`, and `10`. It records the last-digit class modulo `10` as `smallFactorialSum bs % 10`, and the last-digit classes modulo `2` and modulo `5`.
+
+## 2026-12-14 — Workspace modules for class facts
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md`
+- Summary: Shared lemmas and class-specific facts are separate modules under `Project/Workspace/`. The BlockFactorion class modules import the matching Workspace folders. The previous module paths remain as umbrellas.
+
+## 2026-12-14 — BlockFactorion construction layer
+
+- Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md`
+- Summary: `Project/BlockFactorion` names the constructions that generate block factorions. `bushuevMembers_infinite` proves that the Bushuev set is infinite. The factorion, single-block, and small-value constructions are finite by existing theorems. The remaining candidates after Bushuev exclusion are recorded, and none of them is claimed finite or infinite.
 
 ## 2026-12-13 — Last-digit class module
 

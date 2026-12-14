@@ -13,6 +13,11 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - The palindromic module is split into `Project/A182478/Palindromic/Basic.lean`, `Suffix.lean`, `Leading.lean`, `Trailing.lean`, `TwoBlock.lean`, `ThreeBlock.lean`, `NBlock.lean`, and `BlockCount.lean`. `Project/A182478/Palindromic.lean` imports the block-count module.
 - `.cursor/skills/split-large-files/SKILL.md` describes how to split a source file of 2500 lines or more.
 - The middle-band proofs live under `Project/A182478/MiddleBandTight/`. `Project.lean` currently leaves `Project.A182478.MiddleBandTight` commented out, so a project build does not elaborate those modules.
+- `Project.lean` imports `Project.A182478.FactorialRanking`, `Project.A182478.FactorialHierarchy`, and `Project.A182478.FactorialRankingPivot`. `lake build Project` succeeds with those modules. `just check` currently fails `mk_all --check` because the middle-band imports remain commented out.
+- The installed toolchain is Lean `v4.33.1`. The external construction file targets Lean `v4.35.0`, which is not installed. Compilation of that file is unchecked. The project toolchain and Mathlib stay at `v4.33.1`.
+- `Project.lean` imports the trailing-construction modules. `lake build Project` succeeds with those modules.
+- `Project.lean` imports `Project.BlockFactorion`. The new modules live under `Project/BlockFactorion/`, and the existing `Project/A182478/` files stay in place.
+- The class facts live under `Project/Workspace/`. `Project/A182478/` keeps the previous module paths as re-export umbrellas. `Project.lean` imports `Project.Workspace`. `lake build Project` succeeds with this layout.
 
 ## Examination links
 
@@ -25,3 +30,9 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-13T1652-large-remainder / [28: Split of the palindromic module](../../sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md)
 - 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
 - 2026-12-13T2053-middle-band-tight / [02: Build cost of the middle-band proofs](../../sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md)
+- 2026-12-14T0137-factorial-ranking-side-sum / [06: Ranking on pivot-tree sides](../../sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [07: Central questions for block factorions](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
+- 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
