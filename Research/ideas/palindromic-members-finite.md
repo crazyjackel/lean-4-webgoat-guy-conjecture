@@ -82,6 +82,8 @@ If the three-block leading-value bound holds, and if the per-count leading-value
 
 A palindromic small-remainder witness whose tail length equals `digitLength M` has leading value at most `7`. The remaining palindromic small-remainder tails are named by `PalindromicLeadingPartOtherTailBounded`. This subclass bound does not prove `PalindromicLeadingValueBounded` or `PalindromicMembersFinite`.
 
+A palindromic Bushuev witness has parameter not ending in `0`. The Bushuev construction does not directly produce palindromic members. A search can start from candidates whose leading digits are `M` and whose trailing digits are the reverse of `M`. Decimal palindromes of length `1` through `14` include only the members `1` and `2`. That search is computational evidence only. Emptiness of the Bushuev-palindromic intersection remains open. `PalindromicMembersFinite` remains open.
+
 ## Next check
 
-Bound the leading value of the remaining three-block length classes, bound the leading value of small-middle witnesses whose middle factorial sum reaches the modulus, and bound the remaining palindromic small-remainder tails.
+Bound the leading value of the remaining three-block length classes, bound the leading value of small-middle witnesses whose middle factorial sum reaches the modulus, and bound the remaining palindromic small-remainder tails. A further palindromic search can use prescribed reversed ends.

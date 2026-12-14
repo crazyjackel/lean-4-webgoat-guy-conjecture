@@ -1,5 +1,10 @@
 # Notes: literature
 
+## 2026-12-14 — Bushuev construction and palindromic members
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: The paper *Extended Factorions Near Every Sufficiently Large Factorial* does not discuss palindromic members. Among the 53 listed OEIS A182478 terms, the only palindromes are `1` and `2`.
+
 ## 2026-12-14 — Formalized construction near large factorials
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

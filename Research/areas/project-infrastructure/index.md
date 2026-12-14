@@ -18,6 +18,7 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - `Project.lean` imports the trailing-construction modules. `lake build Project` succeeds with those modules.
 - `Project.lean` imports `Project.BlockFactorion`. The new modules live under `Project/BlockFactorion/`, and the existing `Project/A182478/` files stay in place.
 - The class facts live under `Project/Workspace/`. `Project/A182478/` keeps the previous module paths as re-export umbrellas. `Project.lean` imports `Project.Workspace`. `lake build Project` succeeds with this layout.
+- `Project/Workspace.lean` imports `Project.Workspace.Palindromic.Bushuev`. `lake build Project` succeeds with that module.
 
 ## Examination links
 
@@ -36,3 +37,4 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-14T0224-bidirectional-pivot-construction / [07: Central questions for block factorions](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

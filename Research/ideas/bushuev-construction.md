@@ -16,6 +16,8 @@ This is the existing infinite construction. Naming it lets the remaining constru
 
 `BushuevMembers` is defined in `Project/BlockFactorion/Bushuev.lean`. `bushuevMembers_infinite` proves that the set is infinite. `bushuevMembers_subset_trailing` proves that every Bushuev member is trailing-largest.
 
+A palindromic Bushuev witness has parameter not ending in `0`, by `palindromic_bushuevWitness_parameter_mod_ne_zero`. Whether any Bushuev member is a palindrome remains open.
+
 ## Next check
 
-Exclude Bushuev members and decide which remaining constructions are infinite.
+Exclude Bushuev members and decide which remaining constructions are infinite. Decide whether any Bushuev member is palindromic.

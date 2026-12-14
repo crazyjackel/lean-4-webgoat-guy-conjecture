@@ -7,6 +7,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 ## Current understanding
 
 - A182478 members are decimal strings split into contiguous blocks whose factorial sum recovers the number.
+- A palindromic search can start from candidates whose leading digits are `M` and whose trailing digits are the reverse of `M`. Pair splitting can tune the factorial sum of such a candidate. The partition need not be symmetric.
 - The constructions that generate those members are named in `Project/BlockFactorion`. The Bushuev construction is infinite. After its members are excluded, the remaining candidates are leading-largest, trailing-largest, middle-pivot, palindromic, and centered-pivot members outside that family.
 - The facts for those constructions are grouped under `Project/Workspace/`.
 - Leading, trailing, and middle largest-block cases are the main combinatorial split.
@@ -140,3 +141,4 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

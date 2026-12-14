@@ -24,6 +24,8 @@ The Bushuev construction already proves infinitude. The characterization goal as
 
 `NonBushuevMembers` and `RemainingInfiniteCandidates` are defined in `Project/BlockFactorion/Remainder.lean`. The factorion, single-block, and small-value constructions are finite. No remaining candidate is claimed finite or infinite.
 
+A palindromic Bushuev witness has parameter not ending in `0`. The Bushuev construction does not directly produce palindromic members. Palindromic members outside the Bushuev construction remain a candidate. Emptiness of the Bushuev-palindromic intersection is not claimed.
+
 ## Next check
 
 Decide which of the remaining candidates are infinite, without claiming a status that an existing theorem does not already prove.

@@ -1,5 +1,10 @@
 # Notes: lean-formalization
 
+## 2026-12-14 — Palindromic Bushuev last-digit condition
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: `Project/Workspace/Palindromic/Bushuev.lean` proves that the last digit of a Bushuev witness equals the last digit of its parameter, and that a palindromic Bushuev witness has parameter not ending in `0`. The proofs are sorry-free.
+
 ## 2026-12-14 — Trailing construction and infinitude
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

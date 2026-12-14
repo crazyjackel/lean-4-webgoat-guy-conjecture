@@ -1,5 +1,10 @@
 # Notes: mathlib
 
+## 2026-12-14 — Digits of a Bushuev parameter
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: The last-digit comparison for a Bushuev witness uses `Nat.digits_def'` and `List.cons.inj`.
+
 ## 2026-12-14 — Lemmas used by the trailing construction
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

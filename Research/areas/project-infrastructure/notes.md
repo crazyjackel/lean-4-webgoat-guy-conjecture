@@ -1,5 +1,10 @@
 # Notes: project-infrastructure
 
+## 2026-12-14 — Palindromic Bushuev module
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: `Project/Workspace.lean` imports `Project.Workspace.Palindromic.Bushuev`. `lake build Project` succeeds with that module.
+
 ## 2026-12-14 — Trailing-construction modules imported
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

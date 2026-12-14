@@ -7,6 +7,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 ## Current understanding
 
 - A182478 is the set of block-factorions in base 10.
+- The last digit of a Bushuev witness equals the last digit of its parameter. A palindromic Bushuev witness has parameter not ending in `0`. Emptiness of `BushuevMembers ∩ PalindromicMembers` is not claimed.
 - `infiniteSequence` proves `InfiniteSequence`. The witnesses are members near `m!` for arbitrarily large `m`.
 - The current goal is a characterization of the constructions that generate block factorions, including which infinite constructions remain after the Bushuev members are excluded.
 - If members with a witness of largest block value `M` exist for unbounded `M`, those members are at least `M!` and the set is unbounded. Each fixed maximal-value class is finite by the digit-length bound. This comparison is not yet a named theorem, and neither finiteness nor infiniteness is claimed.
@@ -126,3 +127,4 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-14T0224-bidirectional-pivot-construction / [07: Central questions for block factorions](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/07-blockfactorion-questions.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

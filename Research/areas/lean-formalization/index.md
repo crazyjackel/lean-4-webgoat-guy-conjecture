@@ -13,6 +13,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `Project.lean` imports `LeastSignificantWitness`, `FactorialIntervalCover`, `FactorialSuffixConstruction`, and `InfiniteFromFactorials`. `lake build Project` succeeds with those modules.
 - `Project/BlockFactorion` names the constructions that generate block factorions. `bushuevMembers_infinite` proves that the Bushuev construction is infinite. `factorionMembers_finite`, `singleBlockConstructionMembers_finite`, and `smallValueConstructionMembers_finite` record the finite classes already proved.
 - The supporting facts live under `Project/Workspace/`, grouped into common modules and class modules. Declaration names and the `A182478` namespace are unchanged.
+- `Project/Workspace/Palindromic/Bushuev.lean` proves `bushuevWitness_mod10_eq_parameter` and `palindromic_bushuevWitness_parameter_mod_ne_zero`. Emptiness of the Bushuev-palindromic intersection is not claimed.
 - Unproved research claims are named `Prop`s.
 - `Project/A182478/LeadingLargest.lean` proves fixed-leading-value finiteness and the implication from `LeadingValueBounded` to `LeadingLargestFinite`.
 - `LeadingValueBounded` and `LargeRemainderImpossible` remain named `Prop`s.
@@ -145,3 +146,4 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

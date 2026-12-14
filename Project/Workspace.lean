@@ -30,6 +30,7 @@ import Project.Workspace.MiddlePivot.Tree
 import Project.Workspace.MiddlePivot.Ranking
 import Project.Workspace.CenteredPivot.Basic
 import Project.Workspace.Palindromic.Basic
+import Project.Workspace.Palindromic.Bushuev
 import Project.Workspace.Palindromic.BlockCountInduction
 import Project.Workspace.Edge.Link
 import Project.Workspace.Edge.Smallest

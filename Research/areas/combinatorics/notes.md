@@ -1,5 +1,10 @@
 # Notes: combinatorics
 
+## 2026-12-14 — Palindromic search from Bushuev ideas
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: Prescribed reversed ends and short-block covering can guide a search for palindromic block factorions. The Bushuev construction does not directly produce palindromic members.
+
 ## 2026-12-14 — Trailing placement of a large factorial
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

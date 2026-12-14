@@ -4,6 +4,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-14T0355-palindromic-bushuev-ideas](sessions/2026-12-14T0355-palindromic-bushuev-ideas/summary.md) — examine whether Bushuev ideas can find palindromic block factorions, and prove that a palindromic Bushuev witness has parameter not ending in `0`
 - [2026-12-14T0224-bidirectional-pivot-construction](sessions/2026-12-14T0224-bidirectional-pivot-construction/summary.md) — examine bidirectional pivot construction, prove `InfiniteSequence`, characterize block-factorion constructions, and place the class facts under `Project/Workspace`
 - [2026-12-14T0218-leading-largest-hierarchy-constraints](sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/summary.md) — apply digit cost, padding, leftover sums, and the leading-block split to leading-largest witnesses
 - [2026-12-14T0208-hierarchy-digit-cost-side-placement](sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/summary.md) — formalize digit cost, padding, leftover sums, and pivot-side placement for recovered hierarchy multiplicities
@@ -59,6 +60,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Remaining infinite class](ideas/remaining-infinite-class.md)
 - [Edge finiteness link](ideas/edge-finiteness-link.md)
 - [Palindromic block-factorion finiteness](ideas/palindromic-members-finite.md)
+- [Palindromic search from Bushuev ideas](ideas/palindromic-bushuev-search.md)
 - [Non-palindromic leading-largest finiteness](ideas/nonpalindromic-leading-largest-finite.md)
 - [Non-palindromic trailing-largest finiteness](ideas/nonpalindromic-trailing-largest-finite.md)
 - [Centered pivot construction](ideas/centered-pivot-construction.md)

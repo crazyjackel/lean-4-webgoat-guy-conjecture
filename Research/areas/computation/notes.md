@@ -1,5 +1,10 @@
 # Notes: computation
 
+## 2026-12-14 — Short palindromic block-factorion search
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: Among the 53 listed OEIS terms, the only palindromes are `1` and `2`. An exhaustive partition check of decimal palindromes of length `1` through `14` found membership only for `1` and `2`. This is computational evidence only.
+
 ## 2026-12-14 — Kernel check of the trailing construction
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

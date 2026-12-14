@@ -7,6 +7,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 ## Current understanding
 
 - `(n + 1)! = (n + 1) * n!`.
+- A constructed Bushuev number keeps the leading digits of `m!`. A palindromic reading of that number would require those leading digits to mirror the reserved trailing digits. This written condition does not prove emptiness of the intersection.
 - The Bushuev construction places a trailing block of value `m` in a member near `m!`. Those members are unbounded, so the construction is infinite.
 - The gap between consecutive factorials grows for `n ≥ 1`.
 - A dominant largest factorial constrains leading digits through multiples of that factorial.
@@ -118,3 +119,4 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-14T0224-bidirectional-pivot-construction / [03: Pivot equation and maximal-value classes](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

@@ -1,5 +1,10 @@
 # Notes: number-theory
 
+## 2026-12-14 — Palindromic members from Bushuev ideas
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: The last digit of a Bushuev witness equals the last digit of its parameter. A palindromic Bushuev witness therefore has parameter not ending in `0`. Emptiness of the intersection is not proved. `PalindromicMembersFinite` remains open.
+
 ## 2026-12-14 — Infinitude from the trailing construction
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`

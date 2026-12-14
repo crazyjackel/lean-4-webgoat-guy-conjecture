@@ -7,6 +7,7 @@ Small-case evaluation, certificates, and computational checks that support A1824
 ## Current understanding
 
 - Membership of `1`, `2`, `145`, `40585`, and `6402374184741226` is proved in Lean by explicit truncations.
+- Among the 53 listed OEIS terms, the only palindromes are `1` and `2`. Decimal palindromes of length `1` through `14` include only the members `1` and `2`. This is computational evidence only.
 - `145` is recorded as a trailing-largest example.
 - A bounded search of feasible prefix windows found the leading-largest witness `2`, and no leading-largest witnesses for leading values `3` through `10`. This is computational evidence only.
 - A bounded check of residual windows suggested that the tighter packed bound falls below the place value for some tail lengths, and that the window lower bound exceeds the packed bound for some multiplicities. That check is planning evidence only. The Lean proof does not depend on it.
@@ -44,3 +45,4 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-14T0218-leading-largest-hierarchy-constraints / [04: Leftover sum of a leading-largest witness](../../sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/examinations/04-leading-leftover.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
+- 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)

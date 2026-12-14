@@ -1,5 +1,10 @@
 # Notes: factorials
 
+## 2026-12-14 — Leading digits of a constructed factorial member
+
+- Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`
+- Summary: For a constructed Bushuev number, adding `r` changes only the reserved trailing digits, so the leading digits remain those of `m!`. A palindrome would require those leading digits to mirror the reserved suffix, including a zero run of length `2 * 99!`. That written condition is not a proof that the intersection is empty.
+
 ## 2026-12-14 — Members near large factorials
 
 - Source: `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`
