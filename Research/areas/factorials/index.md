@@ -46,6 +46,7 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - If every block value is at least `5 * d`, then `10 ^ d` divides the truncation sum. A trailing-smallest witness has trailing value at most `4`, because a trailing value at least `5` would force trailing zeros that contradict that value.
 - Combination conjectures, all unverified: factorials of values at least `2` are even, so a witness whose block values are all at least `2` has even last digit. An odd member then has an odd number of blocks of value `0` or `1`. A trailing-smallest witness with trailing value `4` has last digit determined by the count of blocks of value `4`.
 - A block value of at most `9` has factorial at most `9!`. A witness whose block values are all at most `9` therefore satisfies `n ≤ digitLength n * 9!`. A block value of at most `4` has factorial at most `24`.
+- For leading values `8` through `12` and for `14`, the window lower bound exceeds the digit-length factorial bound once the tail is long enough, and the remaining short tails fail the multiplicity comparison. Those exclusions are written in the middle-band modules and are not a proof of `LargeRemainderMiddleBandTight`.
 
 ## Examination links
 
@@ -95,3 +96,4 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-13T2144-last-digit-under-five-factorial / [08: Other finite partitions for bounding](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md)
 - 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
+- 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)

@@ -1,5 +1,11 @@
 # Notes: project-infrastructure
 
+## 2026-12-13 — Middle-band modules left out of the project build
+
+- Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md`
+- Summary: `Project.lean` currently leaves `Project.A182478.MiddleBandTight` commented out, and the aggregator imports of the split middle-band modules are commented out, so a project build does not elaborate those proofs.
+
+
 ## 2026-12-13 — Research memory layout
 
 - Source: `Research/sessions/2026-12-13T1054-skill-setup/examinations/01-project-state.md`

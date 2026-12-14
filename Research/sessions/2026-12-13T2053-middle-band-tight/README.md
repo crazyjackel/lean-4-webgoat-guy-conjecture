@@ -6,3 +6,6 @@
 
 ## Request log
 
+- Implement the middle-band plan for `LargeRemainderMiddleBandTight`.
+- Summarize the discoveries as research, leave the heavy modules out of the build, and pause for a continuation plan.
+

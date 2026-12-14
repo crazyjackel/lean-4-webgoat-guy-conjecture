@@ -50,6 +50,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - A category is the union of its ten last-digit classes. The same finite-union pattern applies to residue classes, last-two-digit classes, first-digit classes, and count-residue classes. A partition helps bounding when its slices constrain a value, a length, or a count.
 - Combination conjectures, all unverified, include even last digits for smallest-edge witnesses of value at least `2`, a palindromic leading-smallest value of at most `4`, a reduction of mixed and trailing-largest members with maximal value at most `9` to `SmallValueMembers 9`, equal block values when an edge is both largest and smallest, and the opposite mixed class of leading-smallest trailing-largest witnesses.
 - Members with a witnessing truncation whose block values are all at most `9` are finite, including padded blocks. A member outside that class has a block of value at least `10` in every witnessing truncation. The intersections of that finite set with the named categories are finite.
+- Written middle-band arguments exclude large remainders for leading values `8` through `12` and for `14`. The leading-value `13` argument uses digit counts of `1`. Leading values from `15` onward remain open. `LargeRemainderMiddleBandTight` is not claimed.
 
 ## Examination links
 
@@ -115,3 +116,4 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)
+- 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)

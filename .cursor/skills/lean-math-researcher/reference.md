@@ -38,6 +38,14 @@ When a paper, textbook, proof sketch, or other formalization is cited:
 
 When no literature source is cited, first-principles search and proof design are allowed.
 
+## Generalization before enumeration
+
+Do not use brute force as a proof strategy. Do not advance an unbounded claim by checking the next value of a parameter when that check gives no information about a generalization.
+
+Prefer a uniform argument, or a reduction that covers every remaining value at once. A finite computation may illustrate a pattern. It does not replace a uniform proof.
+
+If the only remaining route is to raise the bound one value at a time, stop that route. Continue only after a generalization is found. If no generalization is available, treat the route as exhausted.
+
 ## Implementation workflow
 
 1. Read the current Lean files and any prior research notes for the claim.

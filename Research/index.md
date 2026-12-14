@@ -4,6 +4,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-13T2053-middle-band-tight](sessions/2026-12-13T2053-middle-band-tight/summary.md) — record the middle-band exclusions written so far, the open cases from leading value `15`, and the pause before elaborating the recursion-heavy proofs
 - [2026-12-13T2206-combination-conjectures](sessions/2026-12-13T2206-combination-conjectures/summary.md) — record unverified conjectures that combine smallest edges, last digits, palindromes, small values, equal edges, pivot trees, padding zeros, and remainders
 - [2026-12-13T2144-last-digit-under-five-factorial](sessions/2026-12-13T2144-last-digit-under-five-factorial/summary.md) — formalize that values less than `5` control the last digit completely, record the modular classes of the surviving-value counts, show that finiteness of every last-digit class implies finiteness of the category, and prove that members with a witness whose block values are all at most `9` are finite
 - [2026-12-13T2134-prime-factorial-moduli](sessions/2026-12-13T2134-prime-factorial-moduli/summary.md) — formalize the prime-factorial modulus relations, show that the trailing residue vanishes when every block value reaches the survival threshold, and exclude the all-large case for a trailing value at least `5`
@@ -45,6 +46,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 - [Large remainder residual](ideas/large-remainder-residual.md)
 - [Large remainder middle band](ideas/large-remainder-middle-band.md)
 - [Large remainder middle-band tight](ideas/large-remainder-middle-band-tight.md)
+- [Middle-band build isolation](ideas/middle-band-build-isolation.md)
 - [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
 - [Trailing value bounded](ideas/trailing-value-bounded.md)
 - [Trailing modular bound](ideas/trailing-modular-bound.md)

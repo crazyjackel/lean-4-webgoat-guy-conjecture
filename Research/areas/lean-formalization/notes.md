@@ -1,5 +1,11 @@
 # Notes: lean-formalization
 
+## 2026-12-13 — Middle-band modules left out of the project build
+
+- Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md`
+- Summary: The middle-band modules raise `maxRecDepth` to `100000` and evaluate large numerals. `Project.lean` currently leaves `Project.A182478.MiddleBandTight` commented out. `LargeRemainderMiddleBandTight` is not claimed.
+
+
 ## 2026-12-13 — Small-value members module
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`

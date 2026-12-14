@@ -1,5 +1,11 @@
 # Notes: computation
 
+## 2026-12-13 — Middle-band searches
+
+- Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`
+- Summary: A search of leading-largest block sequences for leading value `13` and digit length `11` found no large-remainder witness. A numerical filter left surviving middle-band cases for many leading values from `13` through at least `200`. These checks are computational evidence only.
+
+
 ## 2026-12-13 — Last-digit combinations of listed terms
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md`

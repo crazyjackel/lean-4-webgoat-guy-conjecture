@@ -1,5 +1,11 @@
 # Notes: factorials
 
+## 2026-12-13 — Size gaps for middle-band leading values
+
+- Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`
+- Summary: For leading values `8` through `12` and for `14`, a long tail makes `digitLength n * M!` smaller than `M` times the place value. The remaining short tails fail the multiplicity comparison against the prefix window.
+
+
 ## 2026-12-13 — Factorials of block values at most 9
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`

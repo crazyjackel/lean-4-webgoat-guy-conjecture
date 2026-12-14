@@ -1,5 +1,11 @@
 # Notes: combinatorics
 
+## 2026-12-13 — Middle-band large-remainder exclusions
+
+- Source: `Research/sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md`
+- Summary: Written arguments exclude large remainders for leading values `8` through `12` and for `14`. The leading-value `13` argument compares digit counts of `1`. Leading values from `15` onward remain open. `LargeRemainderMiddleBandTight` is not claimed.
+
+
 ## 2026-12-13 — Finite members with block values at most 9
 
 - Source: `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`

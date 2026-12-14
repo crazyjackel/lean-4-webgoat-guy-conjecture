@@ -12,6 +12,7 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - `Project.lean` imports `Project.A182478`, `Project.A182478.EdgeLink`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, `Project.A182478.Palindromic`, `Project.A182478.PivotClass`, `Project.A182478.TrailingLargest`, and `Project.Example`.
 - The palindromic module is split into `Project/A182478/Palindromic/Basic.lean`, `Suffix.lean`, `Leading.lean`, `Trailing.lean`, `TwoBlock.lean`, `ThreeBlock.lean`, `NBlock.lean`, and `BlockCount.lean`. `Project/A182478/Palindromic.lean` imports the block-count module.
 - `.cursor/skills/split-large-files/SKILL.md` describes how to split a source file of 2500 lines or more.
+- The middle-band proofs live under `Project/A182478/MiddleBandTight/`. `Project.lean` currently leaves `Project.A182478.MiddleBandTight` commented out, so a project build does not elaborate those modules.
 
 ## Examination links
 
@@ -23,3 +24,4 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-13T1652-large-remainder / [16: Palindromic constraints and finite subclasses](../../sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md)
 - 2026-12-13T1652-large-remainder / [28: Split of the palindromic module](../../sessions/2026-12-13T1652-large-remainder/examinations/28-palindromic-file-split.md)
 - 2026-12-13T1652-large-remainder / [30: Palindromic finiteness from finite block counts](../../sessions/2026-12-13T1652-large-remainder/examinations/30-palindromic-block-count-implication.md)
+- 2026-12-13T2053-middle-band-tight / [02: Build cost of the middle-band proofs](../../sessions/2026-12-13T2053-middle-band-tight/examinations/02-build-cost-and-pause.md)

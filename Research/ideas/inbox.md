@@ -10,7 +10,8 @@
 - [Large remainder impossible](large-remainder-impossible.md) — active — reduced to `LargeRemainderMiddleBandTight`
 - [Large remainder residual](large-remainder-residual.md) — active — remaining large-remainder comparison for leading values at least `8`
 - [Large remainder middle band](large-remainder-middle-band.md) — active — remaining large-remainder comparison in the middle tail band
-- [Large remainder middle-band tight](large-remainder-middle-band-tight.md) — active — remaining middle-band comparison after the tail-length, multiplicity, and interval bounds
+- [Large remainder middle-band tight](large-remainder-middle-band-tight.md) — active — written exclusions cover leading values `8` through `12` and `14`; the claim remains open from leading value `15`, and the middle-band modules are left out of the project build
+- [Middle-band build isolation](middle-band-build-isolation.md) — active — elaborate the middle-band modules only after the recursion-heavy numeric proofs are rewritten, and only one small module at a time
 - [Trailing-largest members are finite](trailing-largest-finite.md) — active — reduced to bounded trailing block values; the surviving-sum route remains open for `T ≥ 10`
 - [Trailing value bounded](trailing-value-bounded.md) — active — bound the trailing block value of a trailing-largest witness; values at most `9` are bounded, and the surviving-sum route remains open for `T ≥ 10`
 - [Trailing modular bound](trailing-modular-bound.md) — active — modular constraints recover the trailing value; the below-modulus universality claim is false, and the bound remains open for `T ≥ 10`

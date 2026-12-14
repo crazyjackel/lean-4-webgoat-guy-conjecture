@@ -18,6 +18,7 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - A bounded search of members with digit length at most `6` and block values at most `12` found members `1`, `2`, `145`, and `40585`. Mixed witnesses occurred only for `1` and `2`. Leading-smallest witnesses occurred for `1`, `2`, and `145`. Trailing-smallest witnesses occurred only for `1` and `2`. This is computational evidence only.
 - Every witnessing truncation of the 53 terms listed by OEIS A182478 contains a block of value less than `5`, including members whose last digit is `0`. This is computational evidence only.
 - Every witnessing truncation of those listed terms satisfies the last-digit congruence for the counts of values less than `5`. This is computational evidence only.
+- A search of leading-largest block sequences for leading value `13` and digit length `11` found no large-remainder witness. A numerical filter of the middle-band inequalities left surviving cases for many leading values from `13` through at least `200`. These checks are computational evidence only.
 
 ## Examination links
 
@@ -33,3 +34,4 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-13T2036-nonpalindromic-leading / [05: Leading-smallest and trailing-smallest witnesses](../../sessions/2026-12-13T2036-nonpalindromic-leading/examinations/05-edge-smallest.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [03: Last digit zero](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/03-last-digit-zero.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [04: Combinations for each last digit](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/04-last-digit-combinations.md)
+- 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)

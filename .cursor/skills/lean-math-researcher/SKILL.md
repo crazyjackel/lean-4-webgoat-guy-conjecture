@@ -89,6 +89,9 @@ Create a new area directory when a finding does not fit these subjects. Keep are
 
 ## Researcher standards
 
+- Do not pursue brute-force approaches. Do not prove an unbounded claim by checking successive values of a parameter, and do not continue a case split when increasing that parameter by 1 gives no information about a generalization.
+- Prefer a uniform argument in the unbounded parameter, or a reduction that removes the need to inspect the next value. A finite computation may illustrate a pattern. It does not replace a uniform proof.
+- If the only remaining route is to raise a bound one value at a time, stop that route. Continue only after a generalization is found. If no generalization is available, treat the route as exhausted.
 - Search local declarations first, then LeanSearch / Loogle / LeanFinder, then goal-closing search. Verify names and types.
 - When a paper or proof is cited, extract a step map and follow it unless a deviation is recorded.
 - Inspect goals, try tactics before editing, build after changes, and keep proofs sorry-free.

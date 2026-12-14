@@ -43,6 +43,7 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - If every last-digit class of a category is finite, then the category is finite. A palindrome does not end in `0`, so palindromic finiteness follows from the last-digit classes `1` through `9`.
 - Combination conjectures, all unverified: a palindromic leading-smallest witness has leading value at most `4`, because leading value at least `5` forces last digit `0`. An odd last digit forces an odd count of blocks of value `0` or `1`. A leading-largest witness with leading value at least `10` has last two digits determined by blocks of value less than `10`.
 - Members with a witness whose block values are all at most `9` are finite. A positive member of that class has bounded digit length. A member outside that class has a block of value at least `10` in every witnessing truncation. The intersections with the named categories and with each last-digit class of `seq` are finite. This does not prove finiteness of the sequence or of those categories.
+- Written middle-band arguments exclude large remainders for leading values `8` through `12` and for `14`. `LargeRemainderMiddleBandTight` remains open, and the remaining comparison starts at leading value `15` together with the unverified leading-value `13` argument.
 
 ## Examination links
 
@@ -109,3 +110,4 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-13T2206-combination-conjectures / [01: Combination conjectures from existing ideas](../../sessions/2026-12-13T2206-combination-conjectures/examinations/01-combination-conjectures.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [09: Finite members with block values at most 9](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md)
 - 2026-12-13T2144-last-digit-under-five-factorial / [10: Small-value intersections with the named categories](../../sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/10-small-value-class-intersections.md)
+- 2026-12-13T2053-middle-band-tight / [01: Middle-band discoveries so far](../../sessions/2026-12-13T2053-middle-band-tight/examinations/01-middle-band-discoveries.md)
