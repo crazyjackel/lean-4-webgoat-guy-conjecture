@@ -112,7 +112,7 @@ Do not run `just update-mathlib`, `lake update`, or edit `lean-toolchain` unless
 
 - The working target is concatenation theory. A182478 is the factorial-addition instance `S(factorial, +, 10)`.
 - `Project/Generalization` defines a `Concatenation.Problem` and the sets that follow from commutativity, associativity, and the concatenation equation. New general membership sets and general properties of the equation go here.
-- `Project/Workspace` holds proofs about a specific instance, bound, or named class, including the signed-radix constructions. A specific numeric argument does not get copied into Generalization, and a new operation's membership set does not get started in Workspace.
+- `Project/Workspace` holds proofs about a specific instance, bound, or named class, including the signed-radix constructions. Import those modules directly. There is no `Project/A182478` re-export folder. A specific numeric argument does not get copied into Generalization, and a new operation's membership set does not get started in Workspace.
 - `Project/Generalization/BlockFactorion` is the factorial-addition specialization of `Concatenation.NamedConstruction`.
 - `Project.lean` is the root import file. After adding modules, keep it in sync (`just mk-all` / `just mk-all-check`).
 - `Project/Mathlib/` holds declarations missing from the current Mathlib, using Mathlib-like paths when they are upstreaming candidates.

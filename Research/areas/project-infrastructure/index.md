@@ -23,6 +23,7 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - `README.md` opens with concatenation theory, the membership and placement questions, and the Workspace / Generalization split, then keeps the proved A182478 discoveries and the template sections.
 - `Project.lean` imports `Project.Generalization`. Block-factorion modules live under `Project/Generalization/BlockFactorion`. Specific proofs stay in `Project/Workspace`.
 - The researcher skill and reference tell new general sets to start in `Project/Generalization` and specific numeric arguments to stay in `Project/Workspace`.
+- `Project/A182478` is removed. Those files were import-only re-exports. Proofs are imported from `Project/Workspace`. `Project.lean` imports `Project.Workspace` and `Project.Generalization`. The middle-band imports stay commented under `Project.Workspace.LeadingLargest.MiddleBandTight`. `lake build Project` succeeds.
 
 ## Examination links
 
@@ -45,3 +46,4 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-14T2321-rewrite-project-readme / [01: README project explanation and discoveries](../../sessions/2026-12-14T2321-rewrite-project-readme/examinations/01-readme-project-discoveries.md)
 - 2026-12-15T2120-concatenation-theory-layout / [01: Concatenation theory layout](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/01-concatenation-layout.md)
 - 2026-12-17T0018-categorize-ideas / [01: Idea categories](../../sessions/2026-12-17T0018-categorize-ideas/examinations/01-idea-categories.md)
+- 2026-12-15T2120-concatenation-theory-layout / [03: Remove the A182478 re-export folder](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/03-remove-a182478-reexports.md)

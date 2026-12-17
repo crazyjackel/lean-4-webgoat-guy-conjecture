@@ -5,7 +5,7 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 ## Latest sessions
 
 - [2026-12-17T0018-categorize-ideas](sessions/2026-12-17T0018-categorize-ideas/summary.md) — move the idea notes into seven category folders and point the researcher skill at those folders
-- [2026-12-15T2120-concatenation-theory-layout](sessions/2026-12-15T2120-concatenation-theory-layout/summary.md) — frame the library as concatenation theory, and add the five placement decisions for a general witness
+- [2026-12-15T2120-concatenation-theory-layout](sessions/2026-12-15T2120-concatenation-theory-layout/summary.md) — frame the library as concatenation theory, add the placement decisions, and remove the A182478 re-export folder
 - [2026-12-14T2327-radix-factorions-paper](sessions/2026-12-14T2327-radix-factorions-paper/summary.md) — formalize extended factorions in positive, negative, and complex bases, and compare the residue-class result with the open questions
 - [2026-12-14T2313-palindromic-bushuev-zeros](sessions/2026-12-14T2313-palindromic-bushuev-zeros/summary.md) — formalize palindromic factorial-shift zero runs, the approximation conditions, and conditional finiteness under an unproved leading-zero-run hypothesis
 - [2026-12-14T2321-rewrite-project-readme](sessions/2026-12-14T2321-rewrite-project-readme/summary.md) — rewrite the README to explain A182478, the main discoveries, and the remaining template setup material

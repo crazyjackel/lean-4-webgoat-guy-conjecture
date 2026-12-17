@@ -8,6 +8,7 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 
 - `Concatenation.Problem` is the general equation. `factorialAddition_membership` proves `membership factorialAddition = A182478.seq`. `BlockFactorion.NamedConstruction` is `Concatenation.NamedConstruction A182478.seq`.
 - `Project/Generalization/Concatenation/Placement.lean` defines the five placement decisions by unary image. `FactorialPlacement.lean` proves they agree with `LeadingIsLargest`, `TrailingIsLargest`, `HasMiddlePivot`, `LeadingIsSmallest`, `TrailingIsSmallest`, and `OneDigitBlocks`. `lake build Project.Generalization.Concatenation.FactorialPlacement` succeeds.
+- The A182478 declarations live in `Project/Workspace`. The former `Project/A182478` re-export folder is gone, and imports name the Workspace modules directly.
 - Radix factorions are formalized under `Project/Workspace/Radix/`. `residueClass_seq_infinite`, `lastDigitClass_seq_infinite`, and `signed_residue_classes_infinite` are proved. `lake build Project` succeeds with those modules imported.
 - `Project/A182478.lean` defines membership, the set `seq`, and the finite-or-infinite statements.
 - `finite_or_infinite` is proved.
@@ -158,3 +159,4 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-14T2327-radix-factorions-paper / [02: Radix formalization](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/02-radix-formalization.md)
 - 2026-12-15T2120-concatenation-theory-layout / [01: Concatenation theory layout](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/01-concatenation-layout.md)
 - 2026-12-15T2120-concatenation-theory-layout / [02: Placement decision axes](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/02-placement-decisions.md)
+- 2026-12-15T2120-concatenation-theory-layout / [03: Remove the A182478 re-export folder](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/03-remove-a182478-reexports.md)
