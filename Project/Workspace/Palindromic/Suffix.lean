@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.Basic
+import Project.Workspace.Palindromic.Basic
 
 /-!
 # Palindromic Suffix

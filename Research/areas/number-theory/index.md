@@ -6,8 +6,12 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 
 ## Current understanding
 
+- Every residue class modulo every positive integer contains infinitely many members of `A182478.seq`, by `residueClass_seq_infinite`. Every last-digit class of `seq` is infinite, by `lastDigitClass_seq_infinite`.
+- For every integer radix with absolute value at least `2`, every residue class contains infinitely many radix factorions, by `signed_residue_classes_infinite`.
 - A182478 is the set of block-factorions in base 10.
+- `README.md` records the infinitude result, the named constructions, and the open classification questions.
 - The last digit of a Bushuev witness equals the last digit of its parameter. A palindromic Bushuev witness has parameter not ending in `0`. Emptiness of `BushuevMembers ∩ PalindromicMembers` is not claimed.
+- A palindromic `M! + r` with `r < 10^t` begins with the reversed digits of `r`, followed by `t - digitLength r` zeros. Under the unproved hypothesis `FactorialLeadingZeroRunSublinear`, palindromic Bushuev members are finite. `PalindromicMembersFinite` is not claimed.
 - `infiniteSequence` proves `InfiniteSequence`. The witnesses are members near `m!` for arbitrarily large `m`.
 - The current goal is a characterization of the constructions that generate block factorions, including which infinite constructions remain after the Bushuev members are excluded.
 - If members with a witness of largest block value `M` exist for unbounded `M`, those members are at least `M!` and the set is unbounded. Each fixed maximal-value class is finite by the digit-length bound. This comparison is not yet a named theorem, and neither finiteness nor infiniteness is claimed.
@@ -128,3 +132,8 @@ A182478 membership, finiteness, infiniteness, modular constraints, and related f
 - 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [01: Leading zero runs of palindromic factorial shifts](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/01-zero-run.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [02: Approximation form of the palindromic zero-run constraint](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/02-approximation.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [03: Conditional finiteness under a leading-zero-run hypothesis](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md)
+- 2026-12-14T2321-rewrite-project-readme / [01: README project explanation and discoveries](../../sessions/2026-12-14T2321-rewrite-project-readme/examinations/01-readme-project-discoveries.md)
+- 2026-12-14T2327-radix-factorions-paper / [04: Open-question comparison](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/04-open-question-comparison.md)

@@ -11,7 +11,7 @@ Which relation between zero digits and nearby factorials is useful for A182478?
 
 ## Prior notes consulted
 
-- `Research/ideas/centered-pivot-construction.md`: `6402374184741226` uses the block `02`.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: `6402374184741226` uses the block `02`.
 - `Research/sessions/2026-12-13T1102-a182478/examinations/03-known-examples.md`: `40585` has a block of value `0`.
 
 ## Evidence
@@ -34,7 +34,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Zeros and nearby factorials — `Research/ideas/zero-counting-nearby-factorials.md`
+- Zeros and nearby factorials — `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`
 
 ## Open points
 

@@ -1,4 +1,4 @@
-import Project.A182478.LeastSignificantWitness
+import Project.Workspace.Common.LeastSignificant
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 

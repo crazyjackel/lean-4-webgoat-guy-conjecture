@@ -13,8 +13,8 @@ If the middle tail band remains open, which uniform implications still bound the
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`: the middle-band claim.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/04-prefix-window-bound.md`: the prefix-window reductions.
-- `Research/ideas/leading-part-bounded.md`: the small-remainder bound.
-- `Research/ideas/prefix-window-large-remainder-bounded.md`: the large-remainder bound.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: the small-remainder bound.
+- `Research/ideas/leading-bounds/prefix-window-large-remainder-bounded.md`: the large-remainder bound.
 
 ## Evidence
 
@@ -38,9 +38,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder middle band — `Research/ideas/large-remainder-middle-band.md`
-- Prefix-window large remainder bound — `Research/ideas/prefix-window-large-remainder-bounded.md`
-- Leading part bounded — `Research/ideas/leading-part-bounded.md`
+- Large remainder middle band — `Research/ideas/leading-bounds/large-remainder-middle-band.md`
+- Prefix-window large remainder bound — `Research/ideas/leading-bounds/prefix-window-large-remainder-bounded.md`
+- Leading part bounded — `Research/ideas/leading-bounds/leading-part-bounded.md`
 
 ## Open points
 

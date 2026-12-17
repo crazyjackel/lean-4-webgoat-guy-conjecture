@@ -49,9 +49,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic block-factorion finiteness — `Research/ideas/palindromic-members-finite.md`
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Trailing-largest members are finite — `Research/ideas/trailing-largest-finite.md`
+- Palindromic block-factorion finiteness — `Research/ideas/membership-classes/palindromic-members-finite.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Trailing-largest members are finite — `Research/ideas/trailing-bounds/trailing-largest-finite.md`
 
 ## Open points
 

@@ -36,8 +36,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Prefix window bound — `Research/ideas/prefix-window-leading-value.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Prefix window bound — `Research/ideas/leading-bounds/prefix-window-leading-value.md`
 
 ## Open points
 

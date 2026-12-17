@@ -11,7 +11,7 @@ Which digit and prefix facts can be proved before attempting a bound on the lead
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-value-bounded.md`: use `n = m * M! + R` and the leading digits of `n`.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: use `n = m * M! + R` and the leading digits of `n`.
 - `Research/sessions/2026-12-13T1615-leading-largest/examinations/01-leading-largest-reduction.md`: fixed leading-value slices are finite.
 - `Research/sessions/2026-12-13T1615-leading-largest/examinations/02-remaining-conjectures.md`: the coarse digit-length bound is `digitLength n < M! + 2`.
 
@@ -38,8 +38,8 @@ Not applicable. The prefix argument follows the earlier leading-digit reconstruc
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Prefix window bound — `Research/ideas/prefix-window-leading-value.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Prefix window bound — `Research/ideas/leading-bounds/prefix-window-leading-value.md`
 
 ## Open points
 

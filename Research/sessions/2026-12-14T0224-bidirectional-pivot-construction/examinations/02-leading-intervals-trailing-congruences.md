@@ -15,7 +15,7 @@ How do the largest block values constrain the leading decimal digits of a member
 - `Research/sessions/2026-12-13T1633-leading-value/examinations/01-leading-prefix.md`: the prefix window identifies the leading digits of a leading-largest witness.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`: trailing digits agree with surviving factorial sums.
 - `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/01-last-digit-control.md`: values less than `5` control the last digit.
-- `Research/ideas/factorial-hierarchy-positions.md`: recovered copies are not located by digit cost.
+- `Research/ideas/hierarchy/factorial-hierarchy-positions.md`: recovered copies are not located by digit cost.
 
 ## Evidence
 
@@ -60,8 +60,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Bidirectional pivot construction — `Research/ideas/bidirectional-pivot-construction.md`
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Bidirectional pivot construction — `Research/ideas/constructions/bidirectional-pivot-construction.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

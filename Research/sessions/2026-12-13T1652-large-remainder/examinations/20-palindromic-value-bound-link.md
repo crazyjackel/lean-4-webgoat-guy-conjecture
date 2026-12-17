@@ -45,8 +45,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic block-factorion finiteness — `Research/ideas/palindromic-members-finite.md`
-- Edge finiteness link — `Research/ideas/edge-finiteness-link.md`
+- Palindromic block-factorion finiteness — `Research/ideas/membership-classes/palindromic-members-finite.md`
+- Edge finiteness link — `Research/ideas/membership-classes/edge-finiteness-link.md`
 
 ## Open points
 

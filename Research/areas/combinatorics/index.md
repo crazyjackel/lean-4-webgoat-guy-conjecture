@@ -6,8 +6,13 @@ Digit partitions, block truncations, and counting arguments for A182478.
 
 ## Current understanding
 
+- A witness is classified by five decisions, compared by unary image: palindromic or not, one maximal block or several, the position of a maximal block, the position of a minimal block, and whether every block has length `1`. Ties let one witness be both leading-largest and trailing-largest. A one-block list is both edges. When the maximum is unique and there are at least two blocks, exactly one largest position holds. The same coverage holds for the minimum.
+- Membership is the set of numbers that admit some block partition. Placement is a property of one ordered witness: the position of the largest block, uniqueness, or membership in a named construction. The left side of the equation sees only the multiset of block values.
+- Named constructions are sets of members of a membership set. For `S(factorial, +, 10)` they live in `Project/Generalization/BlockFactorion`.
+- Signed-radix factorial solutions use pair comparisons in positive bases and groups of four digits in negative bases. The decimal residue witnesses have other blocks of length at most two.
 - A182478 members are decimal strings split into contiguous blocks whose factorial sum recovers the number.
 - A palindromic search can start from candidates whose leading digits are `M` and whose trailing digits are the reverse of `M`. Pair splitting can tune the factorial sum of such a candidate. The partition need not be symmetric.
+- A Bushuev remainder is at most the digit length times `99!`, because every tail block has length at most two. Under the unproved leading-zero-run hypothesis, that bound makes each remaining palindromic Bushuev parameter contribute finitely many members.
 - The constructions that generate those members are named in `Project/BlockFactorion`. The Bushuev construction is infinite. After its members are excluded, the remaining candidates are leading-largest, trailing-largest, middle-pivot, palindromic, and centered-pivot members outside that family.
 - The facts for those constructions are grouped under `Project/Workspace/`.
 - Leading, trailing, and middle largest-block cases are the main combinatorial split.
@@ -142,3 +147,7 @@ Digit partitions, block truncations, and counting arguments for A182478.
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [03: Conditional finiteness under a leading-zero-run hypothesis](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md)
+- 2026-12-14T2327-radix-factorions-paper / [02: Radix formalization](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/02-radix-formalization.md)
+- 2026-12-15T2120-concatenation-theory-layout / [01: Concatenation theory layout](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/01-concatenation-layout.md)
+- 2026-12-15T2120-concatenation-theory-layout / [02: Placement decision axes](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/02-placement-decisions.md)

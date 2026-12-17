@@ -1,5 +1,11 @@
 # Notes: lean-formalization
 
+## 2026-12-14 — Palindromic Bushuev zero-run module
+
+- Source: `Research/sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md`
+- Summary: `Project/Workspace/Palindromic/BushuevZeros.lean` formalizes the trailing-zero count as `factorialTrailingZeros`, the leading-zero run, the approximation forms, the Bushuev remainder bound, and the conditional finiteness theorems. `FactorialLeadingZeroRunSublinear` is a named unproved hypothesis. The new theorems use only `propext`, `Classical.choice`, and `Quot.sound`.
+
+
 ## 2026-12-14 — Palindromic Bushuev last-digit condition
 
 - Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`

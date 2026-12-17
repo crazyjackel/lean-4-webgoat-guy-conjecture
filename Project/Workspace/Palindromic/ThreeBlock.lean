@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.TwoBlock
+import Project.Workspace.Palindromic.TwoBlock
 
 /-!
 # Palindromic ThreeBlock

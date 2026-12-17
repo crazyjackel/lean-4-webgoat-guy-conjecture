@@ -38,7 +38,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Tightness of the tighter packed bound — recorded in `Research/ideas/large-remainder-middle-band-tight.md`
+- Tightness of the tighter packed bound — recorded in `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`
 
 ## Open points
 

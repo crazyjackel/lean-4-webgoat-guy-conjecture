@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.ThreeBlock
+import Project.Workspace.Palindromic.ThreeBlock
 
 /-!
 # N-block palindromic leading-largest witnesses

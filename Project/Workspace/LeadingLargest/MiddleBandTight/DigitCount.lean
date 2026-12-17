@@ -1,4 +1,4 @@
-import Project.A182478.MiddleBandTight.Basic
+import Project.Workspace.LeadingLargest.MiddleBandTight.Basic
 
 /-!
 # Digit counts for the leading-value `13` case

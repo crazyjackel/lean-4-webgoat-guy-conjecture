@@ -12,8 +12,8 @@ Which central questions should the new `Project/BlockFactorion` layer state, and
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`: `infiniteSequence` already proves `InfiniteSequence`.
-- `Research/ideas/prove-a182478-finite-or-infinite.md`: the finite-or-infinite question is settled.
-- `Research/ideas/remaining-infinite-class.md`: the earlier split of classes that could still be infinite.
+- `Research/ideas/constructions/prove-a182478-finite-or-infinite.md`: the finite-or-infinite question is settled.
+- `Research/ideas/membership-classes/remaining-infinite-class.md`: the earlier split of classes that could still be infinite.
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Characterize block-factorion constructions — `Research/ideas/characterize-block-factorion-constructions.md`
+- Characterize block-factorion constructions — `Research/ideas/constructions/characterize-block-factorion-constructions.md`
 
 ## Open points
 

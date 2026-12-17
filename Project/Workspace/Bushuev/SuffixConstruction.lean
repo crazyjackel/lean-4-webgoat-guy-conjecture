@@ -1,4 +1,4 @@
-import Project.A182478.FactorialIntervalCover
+import Project.Workspace.Bushuev.IntervalCover
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Data.Nat.Factorial.Basic
 

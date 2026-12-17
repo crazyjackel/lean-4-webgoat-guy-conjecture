@@ -38,7 +38,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Last-digit control by values underneath 5! — `Research/ideas/last-digit-under-five-factorial.md`
+- Last-digit control by values underneath 5! — `Research/ideas/local-constraints/last-digit-under-five-factorial.md`
 
 ## Open points
 

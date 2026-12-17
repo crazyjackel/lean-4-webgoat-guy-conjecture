@@ -1,5 +1,15 @@
 # Notes: project-infrastructure
 
+## 2026-12-17 — Idea categories
+
+- Source: `Research/sessions/2026-12-17T0018-categorize-ideas/examinations/01-idea-categories.md`
+- Summary: The 60 idea notes live in seven category folders. The inbox, the research index, and the researcher skill use those categories.
+
+## 2026-12-14 — Project README rewrite
+
+- Source: `Research/sessions/2026-12-14T2321-rewrite-project-readme/examinations/01-readme-project-discoveries.md`
+- Summary: `README.md` now explains the A182478 project and its main proved discoveries, then keeps the Lean 4 template setup, layout, and blueprint material.
+
 ## 2026-12-14 — Palindromic Bushuev module
 
 - Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`

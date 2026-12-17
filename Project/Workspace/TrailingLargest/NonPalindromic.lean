@@ -1,6 +1,6 @@
-import Project.A182478.Palindromic.Basic
-import Project.A182478.Palindromic.Trailing
-import Project.A182478.TrailingLargest
+import Project.Workspace.Palindromic.Basic
+import Project.Workspace.Palindromic.Trailing
+import Project.Workspace.TrailingLargest.Basic
 
 /-!
 # Non-palindromic trailing-largest members of A182478

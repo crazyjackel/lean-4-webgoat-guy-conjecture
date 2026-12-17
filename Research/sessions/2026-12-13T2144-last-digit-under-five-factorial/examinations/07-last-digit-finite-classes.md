@@ -39,7 +39,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Last-digit classes and finite partitions — `Research/ideas/last-digit-finite-classes.md`
+- Last-digit classes and finite partitions — `Research/ideas/local-constraints/last-digit-finite-classes.md`
 
 ## Open points
 

@@ -37,8 +37,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
-- Middle-pivot remainder — `Research/ideas/middle-pivot-remainder.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
+- Middle-pivot remainder — `Research/ideas/membership-classes/middle-pivot-remainder.md`
 
 ## Open points
 

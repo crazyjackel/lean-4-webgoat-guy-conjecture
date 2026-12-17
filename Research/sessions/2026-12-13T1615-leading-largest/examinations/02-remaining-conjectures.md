@@ -40,8 +40,8 @@ Which of the remainder, dominance, digit-length, and leading-digit claims can be
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Large remainder impossible — `Research/ideas/large-remainder-impossible.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Large remainder impossible — `Research/ideas/leading-bounds/large-remainder-impossible.md`
 
 ## Open points
 

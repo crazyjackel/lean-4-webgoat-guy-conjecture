@@ -13,7 +13,7 @@ Which leading values remain for palindromic leading-largest members, and which e
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`: palindromic members of each fixed digit length and each fixed edge value are finite.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/17-palindromic-finiteness-reduction.md`: palindromic edge finiteness follows from a bound on the leading value or the trailing value.
-- `Research/ideas/palindromic-members-finite.md`: the next check is a bound on the leading value of a palindromic leading-largest witness.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: the next check is a bound on the leading value of a palindromic leading-largest witness.
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic block-factorion finiteness — `Research/ideas/palindromic-members-finite.md`
+- Palindromic block-factorion finiteness — `Research/ideas/membership-classes/palindromic-members-finite.md`
 
 ## Open points
 

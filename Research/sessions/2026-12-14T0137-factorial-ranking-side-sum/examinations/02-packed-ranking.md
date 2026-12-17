@@ -11,7 +11,7 @@ When does a largest remaining block value dominate the factorial sum of an oppos
 
 ## Prior notes consulted
 
-- `Research/ideas/side-sum-subtraction.md`: the informal bound uses real division, and leftover digits still contribute.
+- `Research/ideas/hierarchy/side-sum-subtraction.md`: the informal bound uses real division, and leftover digits still contribute.
 - `Project/A182478/LargeRemainder.lean`: `packedRemainderBound` and the tighter packed remainder bound already charge leftover digits.
 
 ## Evidence
@@ -36,7 +36,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Side-sum subtraction and factorial ranking — `Research/ideas/side-sum-subtraction.md`
+- Side-sum subtraction and factorial ranking — `Research/ideas/hierarchy/side-sum-subtraction.md`
 
 ## Open points
 

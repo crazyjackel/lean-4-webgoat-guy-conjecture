@@ -13,7 +13,7 @@ Does a witnessing truncation whose block values are all at most `9` force a boun
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/19-palindromic-one-digit-blocks.md`: a one-digit block has value at most `9`, so a one-digit-block member satisfies `n ≤ digitLength n * 9!` and is finite.
 - `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/08-other-finite-partitions.md`: a partition helps bounding when its slices constrain a value, a length, or a count.
-- `Research/ideas/small-value-reduction-from-ten.md`: the reduction of maximal values at most `9` into this class remains a separate inclusion claim.
+- `Research/ideas/local-constraints/small-value-reduction-from-ten.md`: the reduction of maximal values at most `9` into this class remains a separate inclusion claim.
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Small-value finite members — `Research/ideas/small-value-finite-members.md`
+- Small-value finite members — `Research/ideas/local-constraints/small-value-finite-members.md`
 
 ## Open points
 

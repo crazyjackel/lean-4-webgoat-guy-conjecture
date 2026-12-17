@@ -11,7 +11,7 @@ Does a lower bound on every block value force the corresponding divisibility of 
 
 ## Prior notes consulted
 
-- `Research/ideas/prime-factorial-moduli.md`: divisibility depends on the size of the block value relative to the divisor, not on whether the value is prime or composite.
+- `Research/ideas/hierarchy/prime-factorial-moduli.md`: divisibility depends on the size of the block value relative to the divisor, not on whether the value is prime or composite.
 - `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/02-prime-factorial-moduli.md`: if every block value is at least a prime `p`, then `p` divides the member.
 
 ## Evidence
@@ -34,7 +34,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Prime valuations of block factorials — `Research/ideas/prime-factorial-moduli.md`
+- Prime valuations of block factorials — `Research/ideas/hierarchy/prime-factorial-moduli.md`
 
 ## Open points
 

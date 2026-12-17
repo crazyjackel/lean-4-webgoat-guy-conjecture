@@ -1,4 +1,4 @@
-import Project.A182478.FactorialRanking
+import Project.Workspace.Common.Ranking
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog

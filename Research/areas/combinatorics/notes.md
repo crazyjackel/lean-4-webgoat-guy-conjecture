@@ -1,5 +1,11 @@
 # Notes: combinatorics
 
+## 2026-12-14 — Bushuev remainder bound for palindromic witnesses
+
+- Source: `Research/sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md`
+- Summary: Every Bushuev tail block has length at most two, so the remainder is at most the digit length times `99!`. Together with the leading-zero condition, this bounds the members attached to each parameter once large zero runs are excluded by the unproved hypothesis.
+
+
 ## 2026-12-14 — Palindromic search from Bushuev ideas
 
 - Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`

@@ -1,4 +1,4 @@
-import Project.A182478.FactorialHierarchy
+import Project.Workspace.Common.Hierarchy
 import Project.Workspace.Common.Examples
 
 /-!

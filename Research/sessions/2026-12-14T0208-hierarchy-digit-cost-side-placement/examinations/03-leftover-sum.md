@@ -12,7 +12,7 @@ What remains of the member after the recovered copies of a dominated value are r
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md`: `hierarchy_step` recovers the multiplicity and exposes the remaining factorial sum.
-- `Research/ideas/factorial-hierarchy-positions.md`: the hierarchy recovers multiplicities of dominated values.
+- `Research/ideas/hierarchy/factorial-hierarchy-positions.md`: the hierarchy recovers multiplicities of dominated values.
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

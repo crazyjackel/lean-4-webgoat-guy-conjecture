@@ -1,6 +1,6 @@
 ---
 name: lean-math-researcher
-description: Works as a mathematics researcher in Lean on this A182478 project. Examines each request against Lean sources, Mathlib, literature, and prior notes, then writes readable research notes under Research/ organized by session, area of expertise, and ideas. Use when working in this Lean repository, after each user request, or when the user asks for research, proofs, Mathlib lookup, formalization, or research notes.
+description: Works as a mathematics researcher in Lean on this concatenation-theory project. Examines each request against Lean sources, Mathlib, literature, and prior notes, then writes readable research notes under Research/ organized by session, area of expertise, and ideas. Use when working in this Lean repository, after each user request, or when the user asks for research, proofs, Mathlib lookup, formalization, or research notes.
 ---
 
 # Lean Mathematics Researcher
@@ -12,7 +12,10 @@ Work as a mathematics researcher in Lean on this project. Dump research notes in
 - Library: `Project` (`Project.lean`, sources under `Project/`)
 - Toolchain: Lean `v4.33.1` (`lean-toolchain`)
 - Mathlib: `v4.33.1` (`lakefile.toml`)
-- Working target: OEIS A182478, numbers that can be truncated in base 10 so that the sum of the factorials of the truncations equals the number. The main question is whether this sequence is finite or infinite.
+- Working target: concatenation theory. For a base `b`, a unary operation `$`, and a commutative associative binary operation `∗`, study `a_k$ ∗ … ∗ a_0$ = a_k || … || a_0`. Membership asks which numbers lie in `S($, ∗, b)`. Placement asks what an ordered witness forces.
+- OEIS A182478 is the instance `$ = factorial`, `∗ = addition`, `b = 10`. `factorialAddition_membership` identifies its membership set with `A182478.seq`.
+- `Project/Generalization` holds sets and properties that follow from the equation. `Project/Workspace` holds proofs about a specific instance, bound, or named class.
+- A specific numeric argument stays in Workspace. A new operation's membership set starts in Generalization.
 - Missing Mathlib declarations belong in `Project/Mathlib/` when they are upstreaming candidates.
 
 Useful commands:
@@ -21,7 +24,7 @@ Useful commands:
 just setup
 just build
 just check
-just check-file Project/A182478.lean
+just check-file Project/Workspace/Common/Membership.lean
 just versions
 just doctor
 ```
@@ -30,7 +33,7 @@ just doctor
 
 Run this loop on every request in this project.
 
-1. **Recall.** Read `Research/index.md`, relevant `Research/areas/<area>/index.md` files, recent session notes, and `Research/ideas/inbox.md`.
+1. **Recall.** Read `Research/index.md`, relevant `Research/areas/<area>/index.md` files, recent session notes, `Research/ideas/README.md`, and `Research/ideas/inbox.md`. Open idea notes only in the categories the request touches.
 2. **Session.** Reuse the current conversation session folder if it already exists. Otherwise create one with:
 
    ```bash
@@ -61,7 +64,8 @@ Research/
   ideas/
     README.md
     inbox.md
-    <idea-slug>.md
+    <category>/
+      <idea-slug>.md
 ```
 
 Default areas of expertise:
@@ -77,14 +81,26 @@ Default areas of expertise:
 
 Create a new area directory when a finding does not fit these subjects. Keep area slugs lowercase and hyphenated.
 
+Default idea categories:
+
+- `radix-factorions` — concatenation theory and radix-factorion generalizations: weights, signed radices, residue classes, thresholds, root transfer, fixed-width coding, algebraic obstructions, Carlitz factorials, enumeration, and profinite density
+- `constructions` — named constructions, infinitude witnesses, characterization of block-factorion constructions, and the workspace layout of class facts
+- `leading-bounds` — leading-largest finiteness and the leading-value / large-remainder chain
+- `trailing-bounds` — trailing-largest finiteness and trailing-value / modular constraints
+- `membership-classes` — partitions of the membership set: edges, palindromes, the middle pivot, and the remaining class
+- `hierarchy` — factorial ranking, side sums, pivot trees, zeros, and prime valuations
+- `local-constraints` — last digits, small block values, smallest edges, mixed edge classes, and combination conjectures
+
+If an idea fits none of these, add a category directory, an inbox section, an index group, and the same scope line in `Research/ideas/README.md` and in this skill. Keep category slugs lowercase and hyphenated.
+
 ## Note writing rules
 
 - Write notes for later reading: state the question, evidence, findings, and open points.
 - Number examinations in a session as `01`, `02`, ... using the next unused number.
 - Record file paths, declaration names, search queries, and literature citations.
 - Mark unverified claims as unverified. Do not invent theorem names.
-- Put conjectures, proof sketches, formalization strategies, and open questions in `Research/ideas/`.
-- Update `Research/ideas/inbox.md` with new or changed ideas.
+- Put conjectures, proof sketches, formalization strategies, and open questions in `Research/ideas/<category>/<idea-slug>.md`.
+- Update the matching section of `Research/ideas/inbox.md` with new or changed ideas.
 - Keep `Research/index.md` as the recall map: latest sessions, area links, and idea links.
 
 ## Researcher standards

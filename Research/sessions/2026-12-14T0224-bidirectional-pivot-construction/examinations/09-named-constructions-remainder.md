@@ -11,11 +11,11 @@ Which named constructions should be recorded, which of them already have a prove
 
 ## Prior notes consulted
 
-- `Research/ideas/remaining-infinite-class.md`: the earlier split into longer leading-largest members, trailing-largest members, and middle-pivot members.
-- `Research/ideas/centered-pivot-construction.md`: `6402374184741226` is a centered pivot.
-- `Research/ideas/bidirectional-pivot-construction.md`: leading intervals, trailing congruences, and the pivot equation.
-- `Research/ideas/small-value-finite-members.md`: `SmallValueMembers 9` is finite.
-- `Research/ideas/palindromic-members-finite.md`: palindromic finiteness remains a named claim.
+- `Research/ideas/membership-classes/remaining-infinite-class.md`: the earlier split into longer leading-largest members, trailing-largest members, and middle-pivot members.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: `6402374184741226` is a centered pivot.
+- `Research/ideas/constructions/bidirectional-pivot-construction.md`: leading intervals, trailing congruences, and the pivot equation.
+- `Research/ideas/local-constraints/small-value-finite-members.md`: `SmallValueMembers 9` is finite.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: palindromic finiteness remains a named claim.
 
 ## Evidence
 
@@ -44,8 +44,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Remaining constructions after Bushuev — `Research/ideas/remaining-constructions-after-bushuev.md`
-- Characterize block-factorion constructions — `Research/ideas/characterize-block-factorion-constructions.md`
+- Remaining constructions after Bushuev — `Research/ideas/constructions/remaining-constructions-after-bushuev.md`
+- Characterize block-factorion constructions — `Research/ideas/constructions/characterize-block-factorion-constructions.md`
 
 ## Open points
 

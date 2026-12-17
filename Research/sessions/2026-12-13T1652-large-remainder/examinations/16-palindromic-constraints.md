@@ -13,7 +13,7 @@ Which palindromic members of A182478 are finite from the current bounds, and whi
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/14-edge-reversal-transfer.md`: palindromic witnesses whose blocks are digit palindromes transfer between the edge classes.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/15-edge-finiteness-equivalence.md`: both edge classes share the last-digit and last-two-digit residues.
-- `Research/ideas/edge-finiteness-link.md`: palindromic edge members are finite if the corresponding full edge class is finite.
+- `Research/ideas/membership-classes/edge-finiteness-link.md`: palindromic edge members are finite if the corresponding full edge class is finite.
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic block-factorion finiteness — `Research/ideas/palindromic-members-finite.md`
+- Palindromic block-factorion finiteness — `Research/ideas/membership-classes/palindromic-members-finite.md`
 
 ## Open points
 

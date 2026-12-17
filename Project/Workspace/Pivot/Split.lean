@@ -1,4 +1,4 @@
-import Project.A182478.LargeRemainder
+import Project.Workspace.LeadingLargest.Remainder
 
 /-!
 # Pivot classes of A182478 members

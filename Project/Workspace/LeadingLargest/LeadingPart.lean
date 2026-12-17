@@ -1,6 +1,6 @@
-import Project.A182478.LargeRemainder
-import Project.A182478.NonPalindromicLeading
-import Project.A182478.TrailingLargest
+import Project.Workspace.LeadingLargest.Remainder
+import Project.Workspace.LeadingLargest.NonPalindromic
+import Project.Workspace.TrailingLargest.Basic
 
 /-!
 # Leading part of a small-remainder leading-largest witness

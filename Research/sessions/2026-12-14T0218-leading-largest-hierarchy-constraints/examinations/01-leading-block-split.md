@@ -11,7 +11,7 @@ How does a recovered multiplicity split at the leading block of a leading-larges
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-largest-finite.md`: leading-largest finiteness reduces to a bound on the leading value.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: leading-largest finiteness reduces to a bound on the leading value.
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/04-pivot-side-split.md`: a middle pivot splits each multiplicity across the pivot block and its two sides.
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md`: the tail of a leading-largest witness is the opposing collection.
 
@@ -36,8 +36,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

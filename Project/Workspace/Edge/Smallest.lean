@@ -1,6 +1,9 @@
-import Project.A182478.EdgeLink
-import Project.A182478.LeadingPart
-import Project.A182478.TrailingLargest
+import Project.Workspace.Edge.Link
+import Project.Workspace.SingleBlock.Basic
+import Project.Workspace.Common.Reversal
+import Project.Workspace.Common.Modular
+import Project.Workspace.LeadingLargest.LeadingPart
+import Project.Workspace.TrailingLargest.Basic
 
 /-!
 # Leading-smallest and trailing-smallest witnesses

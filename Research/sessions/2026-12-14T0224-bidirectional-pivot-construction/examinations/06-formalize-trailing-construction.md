@@ -45,8 +45,8 @@ Can the trailing construction be checked on this project's toolchain, and does t
 
 ## Ideas generated
 
-- Literature construction near factorials — `Research/ideas/literature-construction-near-factorials.md`
-- Prove A182478 finite or infinite — `Research/ideas/prove-a182478-finite-or-infinite.md`
+- Literature construction near factorials — `Research/ideas/constructions/literature-construction-near-factorials.md`
+- Prove A182478 finite or infinite — `Research/ideas/constructions/prove-a182478-finite-or-infinite.md`
 
 ## Open points
 

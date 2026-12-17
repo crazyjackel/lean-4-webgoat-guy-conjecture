@@ -11,9 +11,9 @@ Can trailing-largest finiteness be reduced to a bound on the trailing block valu
 
 ## Prior notes consulted
 
-- `Research/ideas/trailing-largest-finite.md`: only finitely many members have a trailing largest block, and the next check is modular constraints on the trailing digits.
+- `Research/ideas/trailing-bounds/trailing-largest-finite.md`: only finitely many members have a trailing largest block, and the next check is modular constraints on the trailing digits.
 - `Research/sessions/2026-12-13T1615-leading-largest/examinations/01-leading-largest-reduction.md`: each fixed leading-value slice is finite.
-- `Research/ideas/remaining-infinite-class.md`: trailing-largest members that are not leading-largest are one remaining infinite candidate.
+- `Research/ideas/membership-classes/remaining-infinite-class.md`: trailing-largest members that are not leading-largest are one remaining infinite candidate.
 
 ## Evidence
 
@@ -38,8 +38,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Trailing-largest members are finite — updated in `Research/ideas/trailing-largest-finite.md`
-- Trailing value bounded — `Research/ideas/trailing-value-bounded.md`
+- Trailing-largest members are finite — updated in `Research/ideas/trailing-bounds/trailing-largest-finite.md`
+- Trailing value bounded — `Research/ideas/trailing-bounds/trailing-value-bounded.md`
 
 ## Open points
 

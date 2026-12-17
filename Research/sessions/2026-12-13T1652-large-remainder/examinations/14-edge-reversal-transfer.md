@@ -13,7 +13,7 @@ Which transfer between leading-largest and trailing-largest witnesses follows fr
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`: an infinite sequence puts infinitely many members in one of the remaining classes. That split allows one edge class to be finite while the other is infinite.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/10-trailing-largest-reduction.md`: each fixed trailing-value slice is finite, and a single-block trailing value is at most `2`.
-- `Research/ideas/leading-largest-finite.md` and `Research/ideas/trailing-largest-finite.md`: both classes are reduced to a bound on the corresponding block value.
+- `Research/ideas/leading-bounds/leading-largest-finite.md` and `Research/ideas/trailing-bounds/trailing-largest-finite.md`: both classes are reduced to a bound on the corresponding block value.
 
 ## Evidence
 
@@ -44,7 +44,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Edge finiteness link — `Research/ideas/edge-finiteness-link.md`
+- Edge finiteness link — `Research/ideas/membership-classes/edge-finiteness-link.md`
 
 ## Open points
 

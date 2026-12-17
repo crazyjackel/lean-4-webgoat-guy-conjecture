@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.TwoBlockBase
+import Project.Workspace.Palindromic.TwoBlockBase
 
 /-!
 # Three-block palindromic base

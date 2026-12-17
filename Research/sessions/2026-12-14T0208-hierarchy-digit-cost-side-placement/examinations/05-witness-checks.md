@@ -33,7 +33,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

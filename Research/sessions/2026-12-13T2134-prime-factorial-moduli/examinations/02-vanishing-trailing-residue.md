@@ -11,8 +11,8 @@ When every block value reaches the survival threshold, what is the trailing resi
 
 ## Prior notes consulted
 
-- `Research/ideas/prime-factorial-moduli.md`: the next check is to use the survival threshold to bound the trailing residue when every block value is at least a fixed `G`.
-- `Research/ideas/trailing-surviving-sum.md`: a surviving block for modulus `10^m` has value less than `5 * m`.
+- `Research/ideas/hierarchy/prime-factorial-moduli.md`: the next check is to use the survival threshold to bound the trailing residue when every block value is at least a fixed `G`.
+- `Research/ideas/trailing-bounds/trailing-surviving-sum.md`: a surviving block for modulus `10^m` has value less than `5 * m`.
 
 ## Evidence
 
@@ -34,7 +34,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Prime valuations of block factorials — `Research/ideas/prime-factorial-moduli.md`
+- Prime valuations of block factorials — `Research/ideas/hierarchy/prime-factorial-moduli.md`
 
 ## Open points
 

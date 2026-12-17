@@ -12,8 +12,8 @@ Does the construction of extended factorions near large factorials produce witne
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/03-pivot-equation-maximal-classes.md`: a construction for unbounded maximal values would produce unbounded members.
-- `Research/ideas/trailing-value-bounded.md`: `TrailingValueBounded` bounds the trailing block value of a trailing-largest witness.
-- `Research/ideas/trailing-largest-finite.md`: `TrailingLargestFinite` follows from a bound on the trailing value.
+- `Research/ideas/trailing-bounds/trailing-value-bounded.md`: `TrailingValueBounded` bounds the trailing block value of a trailing-largest witness.
+- `Research/ideas/trailing-bounds/trailing-largest-finite.md`: `TrailingLargestFinite` follows from a bound on the trailing value.
 - `Research/areas/literature/index.md`: earlier literature notes record the OEIS definition.
 
 ## Evidence
@@ -94,9 +94,9 @@ Does the construction of extended factorions near large factorials produce witne
 
 ## Ideas generated
 
-- Bidirectional pivot construction — `Research/ideas/bidirectional-pivot-construction.md`
-- Literature construction near factorials — `Research/ideas/literature-construction-near-factorials.md`
-- Prove A182478 finite or infinite — `Research/ideas/prove-a182478-finite-or-infinite.md`
+- Bidirectional pivot construction — `Research/ideas/constructions/bidirectional-pivot-construction.md`
+- Literature construction near factorials — `Research/ideas/constructions/literature-construction-near-factorials.md`
+- Prove A182478 finite or infinite — `Research/ideas/constructions/prove-a182478-finite-or-infinite.md`
 
 ## Open points
 

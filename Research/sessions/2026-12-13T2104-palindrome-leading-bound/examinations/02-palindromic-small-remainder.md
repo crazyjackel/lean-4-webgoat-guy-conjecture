@@ -11,8 +11,8 @@ Which palindromic small-remainder witnesses have a bounded leading value from th
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-part-bounded.md`: `LeadingPartBounded` is the small-remainder bound, and it is not proved.
-- `Research/ideas/palindromic-members-finite.md`: the last `digitLength M` digits of a palindromic leading-largest witness are the reverse of the digits of `M`.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: `LeadingPartBounded` is the small-remainder bound, and it is not proved.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: the last `digitLength M` digits of a palindromic leading-largest witness are the reverse of the digits of `M`.
 - `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`: the leading-part input covers every leading-largest witness.
 
 ## Evidence
@@ -42,7 +42,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic small-remainder bound — `Research/ideas/palindrome-leading-value-links.md`
+- Palindromic small-remainder bound — `Research/ideas/leading-bounds/palindrome-leading-value-links.md`
 
 ## Open points
 

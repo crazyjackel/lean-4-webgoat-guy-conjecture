@@ -11,7 +11,7 @@ Can the current A182478 lemmas prove that only finitely many members have a witn
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-largest-finite.md`: the class is finite if factorial growth and leading-digit constraints control the witnesses.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: the class is finite if factorial growth and leading-digit constraints control the witnesses.
 - `Research/sessions/2026-12-13T1102-a182478/examinations/02-pivot-statements.md`: `LeadingLargestFinite` was stated as a named `Prop`.
 - `Research/areas/factorials/notes.md`: factorial gaps grow, and only finitely many multiples of a fixed factorial lie below a fixed bound.
 
@@ -44,9 +44,9 @@ The ChatGPT block-factorion notes supply the reconstruction identity and the wea
 
 ## Ideas generated
 
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Large remainder impossible — `Research/ideas/large-remainder-impossible.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Large remainder impossible — `Research/ideas/leading-bounds/large-remainder-impossible.md`
 
 ## Open points
 

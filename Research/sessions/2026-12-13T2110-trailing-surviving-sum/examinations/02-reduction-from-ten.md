@@ -11,9 +11,9 @@ Which surviving-sum bounds remain after trailing values at most `9` are set asid
 
 ## Prior notes consulted
 
-- `Research/ideas/trailing-value-bounded.md`: a bound on the trailing value implies `TrailingLargestFinite`.
-- `Research/ideas/trailing-modular-bound.md`: the below-modulus bound and the large-case bound imply `TrailingModularBound`.
-- `Research/ideas/nonpalindromic-trailing-largest-finite.md`: the same split applies to the non-palindromic class.
+- `Research/ideas/trailing-bounds/trailing-value-bounded.md`: a bound on the trailing value implies `TrailingLargestFinite`.
+- `Research/ideas/trailing-bounds/trailing-modular-bound.md`: the below-modulus bound and the large-case bound imply `TrailingModularBound`.
+- `Research/ideas/membership-classes/nonpalindromic-trailing-largest-finite.md`: the same split applies to the non-palindromic class.
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Restricted surviving-sum bounds — `Research/ideas/trailing-surviving-sum.md`
+- Restricted surviving-sum bounds — `Research/ideas/trailing-bounds/trailing-surviving-sum.md`
 
 ## Open points
 

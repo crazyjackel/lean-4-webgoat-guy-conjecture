@@ -11,7 +11,7 @@ Does every trailing-largest witness with trailing value at least `5` have surviv
 
 ## Prior notes consulted
 
-- `Research/ideas/trailing-surviving-sum.md`: the remaining claims include `TrailingSurvivingSumBelowModulus`.
+- `Research/ideas/trailing-bounds/trailing-surviving-sum.md`: the remaining claims include `TrailingSurvivingSumBelowModulus`.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/13-trailing-surviving-sum-cases.md`: that claim was named and left unproved.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`: for `145`, the last digit matches the small factorial sum.
 
@@ -38,7 +38,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Trailing surviving-sum cases — `Research/ideas/trailing-surviving-sum.md`
+- Trailing surviving-sum cases — `Research/ideas/trailing-bounds/trailing-surviving-sum.md`
 
 ## Open points
 

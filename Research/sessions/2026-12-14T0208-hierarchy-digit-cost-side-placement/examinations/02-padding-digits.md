@@ -11,8 +11,8 @@ How should extra digits beyond the minimum length of a block be counted, and wha
 
 ## Prior notes consulted
 
-- `Research/ideas/zero-counting-nearby-factorials.md`: a padding zero preserves the block value.
-- `Research/ideas/factorial-hierarchy-positions.md`: padding can spend extra digits while the factorial contribution stays the same.
+- `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`: a padding zero preserves the block value.
+- `Research/ideas/hierarchy/factorial-hierarchy-positions.md`: padding can spend extra digits while the factorial contribution stays the same.
 - `Research/areas/combinatorics/index.md`: a padding zero preserves the block value while changing the digit length.
 
 ## Evidence
@@ -36,8 +36,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
-- Zeros and nearby factorials — `Research/ideas/zero-counting-nearby-factorials.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
+- Zeros and nearby factorials — `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`
 
 ## Open points
 

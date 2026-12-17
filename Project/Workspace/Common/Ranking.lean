@@ -1,5 +1,6 @@
-import Project.A182478.LargeRemainder
-import Project.A182478.PivotTree
+import Project.Workspace.LeadingLargest.Remainder
+import Project.Workspace.MiddlePivot.Tree
+import Project.Workspace.CenteredPivot.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Finset.Union

@@ -1,9 +1,10 @@
-import Project.A182478.PrimeFactorialModuli
-import Project.A182478.EdgeSmallest
-import Project.A182478.NonPalindromicLeading
-import Project.A182478.NonPalindromicTrailing
-import Project.A182478.Palindromic.BlockCount
-import Project.A182478.PivotClass
+import Project.Workspace.Modular.PrimeFactorial
+import Project.Workspace.Edge.Smallest
+import Project.Workspace.LeadingLargest.NonPalindromic
+import Project.Workspace.TrailingLargest.NonPalindromic
+import Project.Workspace.Palindromic.BlockCount
+import Project.Workspace.Pivot.Split
+import Project.Workspace.MiddlePivot.Class
 
 /-!
 # Last-digit modular classes

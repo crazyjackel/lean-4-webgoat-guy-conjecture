@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.Trailing
+import Project.Workspace.Palindromic.Trailing
 
 /-!
 # Palindromic TwoBlock

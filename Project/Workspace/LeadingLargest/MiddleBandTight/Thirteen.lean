@@ -1,4 +1,4 @@
-import Project.A182478.MiddleBandTight.DigitCount
+import Project.Workspace.LeadingLargest.MiddleBandTight.DigitCount
 
 /-!
 # Leading value `13`

@@ -39,7 +39,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Middle-band build isolation — `Research/ideas/middle-band-build-isolation.md`
+- Middle-band build isolation — `Research/ideas/leading-bounds/middle-band-build-isolation.md`
 
 ## Open points
 

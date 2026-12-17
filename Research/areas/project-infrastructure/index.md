@@ -8,6 +8,7 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 
 - Template project named `Project`, Lean `v4.33.1`, Mathlib `v4.33.1`.
 - Research memory lives in `Research/`, organized by session, area of expertise, and ideas.
+- Idea notes live in `Research/ideas/<category>/`. The categories are `radix-factorions`, `constructions`, `leading-bounds`, `trailing-bounds`, `membership-classes`, `hierarchy`, and `local-constraints`. `Research/ideas/inbox.md` and `Research/index.md` group the notes the same way. The researcher skill files a new idea in the matching category.
 - The `lean-math-researcher` skill writes examination notes after each request.
 - `Project.lean` imports `Project.A182478`, `Project.A182478.EdgeLink`, `Project.A182478.LargeRemainder`, `Project.A182478.LeadingLargest`, `Project.A182478.LeadingValue`, `Project.A182478.Palindromic`, `Project.A182478.PivotClass`, `Project.A182478.TrailingLargest`, and `Project.Example`.
 - The palindromic module is split into `Project/A182478/Palindromic/Basic.lean`, `Suffix.lean`, `Leading.lean`, `Trailing.lean`, `TwoBlock.lean`, `ThreeBlock.lean`, `NBlock.lean`, and `BlockCount.lean`. `Project/A182478/Palindromic.lean` imports the block-count module.
@@ -19,6 +20,9 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - `Project.lean` imports `Project.BlockFactorion`. The new modules live under `Project/BlockFactorion/`, and the existing `Project/A182478/` files stay in place.
 - The class facts live under `Project/Workspace/`. `Project/A182478/` keeps the previous module paths as re-export umbrellas. `Project.lean` imports `Project.Workspace`. `lake build Project` succeeds with this layout.
 - `Project/Workspace.lean` imports `Project.Workspace.Palindromic.Bushuev`. `lake build Project` succeeds with that module.
+- `README.md` opens with concatenation theory, the membership and placement questions, and the Workspace / Generalization split, then keeps the proved A182478 discoveries and the template sections.
+- `Project.lean` imports `Project.Generalization`. Block-factorion modules live under `Project/Generalization/BlockFactorion`. Specific proofs stay in `Project/Workspace`.
+- The researcher skill and reference tell new general sets to start in `Project/Generalization` and specific numeric arguments to stay in `Project/Workspace`.
 
 ## Examination links
 
@@ -38,3 +42,6 @@ Repository layout, Lean toolchain, Lake, `just` recipes, and research-note organ
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2321-rewrite-project-readme / [01: README project explanation and discoveries](../../sessions/2026-12-14T2321-rewrite-project-readme/examinations/01-readme-project-discoveries.md)
+- 2026-12-15T2120-concatenation-theory-layout / [01: Concatenation theory layout](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/01-concatenation-layout.md)
+- 2026-12-17T0018-categorize-ideas / [01: Idea categories](../../sessions/2026-12-17T0018-categorize-ideas/examinations/01-idea-categories.md)

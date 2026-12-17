@@ -40,7 +40,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Edge finiteness link — `Research/ideas/edge-finiteness-link.md`
+- Edge finiteness link — `Research/ideas/membership-classes/edge-finiteness-link.md`
 
 ## Open points
 

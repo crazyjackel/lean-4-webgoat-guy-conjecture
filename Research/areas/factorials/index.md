@@ -6,8 +6,10 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 
 ## Current understanding
 
+- A power of a base divides `M!` once the exponent is small relative to `M`. The radix constructions use this divisibility to split the factorial into a reserved zero block and a cofactor.
 - `(n + 1)! = (n + 1) * n!`.
 - A constructed Bushuev number keeps the leading digits of `m!`. A palindromic reading of that number would require those leading digits to mirror the reserved trailing digits. This written condition does not prove emptiness of the intersection.
+- If `r < 10^t`, the last `t` digits of `M! + r` are the `t`-digit expansion of `r`. A palindrome of that form forces the same leading digits, including a zero run of length `t - digitLength r`, into `M!` when `2 * t ≤ digitLength (M!)`.
 - The Bushuev construction places a trailing block of value `m` in a member near `m!`. Those members are unbounded, so the construction is infinite.
 - The gap between consecutive factorials grows for `n ≥ 1`.
 - A dominant largest factorial constrains leading digits through multiples of that factorial.
@@ -120,3 +122,6 @@ Factorial growth, gaps, and the contribution of block factorials to A182478 sums
 - 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [08: Bushuev construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [01: Leading zero runs of palindromic factorial shifts](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/01-zero-run.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [02: Approximation form of the palindromic zero-run constraint](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/02-approximation.md)
+- 2026-12-14T2327-radix-factorions-paper / [02: Radix formalization](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/02-radix-formalization.md)

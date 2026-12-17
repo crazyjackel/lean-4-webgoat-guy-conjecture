@@ -1,5 +1,16 @@
 # Notes: number-theory
 
+## 2026-12-14 — Palindromic factorial-shift zero runs
+
+- Source: `Research/sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/01-zero-run.md`
+- Summary: A palindromic `M! + r` with `r` smaller than `10^t` begins with the reversed digits of `r` followed by `t - digitLength r` zeros. The same leading digits occur in `M!` when the leading window stays inside the unchanged prefix. The leading-zero-run hypothesis is unproved.
+
+## 2026-12-14 — Conditional finiteness of palindromic Bushuev members
+
+- Source: `Research/sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md`
+- Summary: Under `FactorialLeadingZeroRunSublinear`, palindromic Bushuev members, the subclass with a palindromic parameter, and polynomial palindromic factorial shifts are finite. The hypothesis, `PalindromicMembersFinite`, and emptiness of the Bushuev-palindromic intersection are not claimed.
+
+
 ## 2026-12-14 — Palindromic members from Bushuev ideas
 
 - Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`

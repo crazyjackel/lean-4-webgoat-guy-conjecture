@@ -12,11 +12,11 @@ Which parts of non-palindromic trailing-largest finiteness can be proved from th
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md`: the leading-largest class splits into palindromic and non-palindromic parts, and non-palindromic finiteness follows from a bound on the non-palindromic leading value. A palindromic leading-value bound does not bound a non-palindromic witness.
-- `Research/ideas/trailing-largest-finite.md`: each fixed trailing-value slice is finite, and a bound on the trailing value implies `TrailingLargestFinite`. A palindromic trailing-value bound does not bound a non-palindromic witness.
-- `Research/ideas/trailing-value-bounded.md`: the remaining trailing-largest gap is a bound on the trailing block value.
-- `Research/ideas/trailing-modular-bound.md`: modular constraints on the trailing digits are already proved for every trailing-largest witness.
-- `Research/ideas/trailing-surviving-sum.md`: for trailing value at least `5`, the trailing value equals the surviving sum when that sum is below the modulus.
-- `Research/ideas/palindromic-members-finite.md`: palindromic trailing-largest finiteness is a separate open claim.
+- `Research/ideas/trailing-bounds/trailing-largest-finite.md`: each fixed trailing-value slice is finite, and a bound on the trailing value implies `TrailingLargestFinite`. A palindromic trailing-value bound does not bound a non-palindromic witness.
+- `Research/ideas/trailing-bounds/trailing-value-bounded.md`: the remaining trailing-largest gap is a bound on the trailing block value.
+- `Research/ideas/trailing-bounds/trailing-modular-bound.md`: modular constraints on the trailing digits are already proved for every trailing-largest witness.
+- `Research/ideas/trailing-bounds/trailing-surviving-sum.md`: for trailing value at least `5`, the trailing value equals the surviving sum when that sum is below the modulus.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: palindromic trailing-largest finiteness is a separate open claim.
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Non-palindromic trailing-largest finiteness — `Research/ideas/nonpalindromic-trailing-largest-finite.md`
+- Non-palindromic trailing-largest finiteness — `Research/ideas/membership-classes/nonpalindromic-trailing-largest-finite.md`
 
 ## Open points
 

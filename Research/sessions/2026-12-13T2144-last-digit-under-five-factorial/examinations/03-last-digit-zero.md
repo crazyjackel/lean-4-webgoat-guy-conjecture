@@ -11,7 +11,7 @@ Does a last digit of `0` force a block of value less than `5`?
 
 ## Prior notes consulted
 
-- `Research/ideas/zero-counting-nearby-factorials.md`: a padding zero preserves the block value.
+- `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`: a padding zero preserves the block value.
 
 ## Evidence
 
@@ -33,7 +33,7 @@ Does a last digit of `0` force a block of value less than `5`?
 
 ## Ideas generated
 
-- Last-digit control by values underneath 5! — `Research/ideas/last-digit-under-five-factorial.md`
+- Last-digit control by values underneath 5! — `Research/ideas/local-constraints/last-digit-under-five-factorial.md`
 
 ## Open points
 

@@ -6,6 +6,7 @@ Small-case evaluation, certificates, and computational checks that support A1824
 
 ## Current understanding
 
+- The binary example `724` is recorded by block values `[1, 6, 1, 1, 0]`, whose factorials sum to `724`. This bounded check illustrates a solution and does not prove an unbounded claim.
 - Membership of `1`, `2`, `145`, `40585`, and `6402374184741226` is proved in Lean by explicit truncations.
 - Among the 53 listed OEIS terms, the only palindromes are `1` and `2`. Decimal palindromes of length `1` through `14` include only the members `1` and `2`. This is computational evidence only.
 - `145` is recorded as a trailing-largest example.
@@ -46,3 +47,4 @@ Small-case evaluation, certificates, and computational checks that support A1824
 - 2026-12-14T0224-bidirectional-pivot-construction / [04: Literature construction and definition check](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [06: Formalization of the trailing construction](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2327-radix-factorions-paper / [02: Radix formalization](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/02-radix-formalization.md)

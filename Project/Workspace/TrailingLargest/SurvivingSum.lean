@@ -1,5 +1,8 @@
-import Project.A182478.NonPalindromicTrailing
-import Project.A182478.EdgeLink
+import Project.Workspace.TrailingLargest.NonPalindromic
+import Project.Workspace.Edge.Link
+import Project.Workspace.SingleBlock.Basic
+import Project.Workspace.Common.Reversal
+import Project.Workspace.Common.Modular
 import Project.Workspace.Common.Examples
 
 /-!

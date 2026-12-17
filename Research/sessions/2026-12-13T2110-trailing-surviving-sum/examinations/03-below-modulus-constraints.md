@@ -38,7 +38,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Remaining large-sum case — `Research/ideas/trailing-surviving-sum.md`
+- Remaining large-sum case — `Research/ideas/trailing-bounds/trailing-surviving-sum.md`
 
 ## Open points
 

@@ -44,7 +44,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Trailing modular bound — `Research/ideas/trailing-modular-bound.md`
+- Trailing modular bound — `Research/ideas/trailing-bounds/trailing-modular-bound.md`
 
 ## Open points
 

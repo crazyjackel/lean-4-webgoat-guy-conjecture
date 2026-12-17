@@ -41,9 +41,9 @@ Not applicable. The notes are an original research sketch, not a published proof
 
 ## Ideas generated
 
-- Middle-pivot remainder after edge cases — `Research/ideas/middle-pivot-remainder.md`
-- Centered pivot construction — `Research/ideas/centered-pivot-construction.md`
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
+- Middle-pivot remainder after edge cases — `Research/ideas/membership-classes/middle-pivot-remainder.md`
+- Centered pivot construction — `Research/ideas/hierarchy/centered-pivot-construction.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
 
 ## Open points
 

@@ -1,4 +1,4 @@
-import Project.BlockFactorion.Bushuev
+import Project.Generalization.BlockFactorion.Bushuev
 import Project.Workspace.Palindromic.Basic
 
 /-!

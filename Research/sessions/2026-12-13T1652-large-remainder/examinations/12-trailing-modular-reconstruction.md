@@ -11,9 +11,9 @@ Do the trailing-digit modular constraints recover the trailing value, and does t
 
 ## Prior notes consulted
 
-- `Research/ideas/trailing-modular-bound.md`: the modular constraints are intended to bound the trailing value.
+- `Research/ideas/trailing-bounds/trailing-modular-bound.md`: the modular constraints are intended to bound the trailing value.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`: the surviving factorial sum determines the trailing residue.
-- `Research/ideas/trailing-value-bounded.md`: a bound on the trailing value implies `TrailingLargestFinite`.
+- `Research/ideas/trailing-bounds/trailing-value-bounded.md`: a bound on the trailing value implies `TrailingLargestFinite`.
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Trailing surviving-sum cases — `Research/ideas/trailing-surviving-sum.md`
+- Trailing surviving-sum cases — `Research/ideas/trailing-bounds/trailing-surviving-sum.md`
 
 ## Open points
 

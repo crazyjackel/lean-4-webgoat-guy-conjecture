@@ -11,8 +11,8 @@ How do side-sum subtraction and factorial ranking apply to leading-largest, trai
 
 ## Prior notes consulted
 
-- `Research/ideas/pivot-tree.md`: a middle-pivot witness has a tree of local pivots. `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain open.
-- `Research/ideas/centered-pivot-construction.md`: `6402374184741226` is centered, and its sides differ by `12! − 3!`.
+- `Research/ideas/hierarchy/pivot-tree.md`: a middle-pivot witness has a tree of local pivots. `PivotTreeDepthBounded` and `PivotTreeBranchingBounded` remain open.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: `6402374184741226` is centered, and its sides differ by `12! − 3!`.
 
 ## Evidence
 
@@ -40,8 +40,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

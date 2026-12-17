@@ -12,16 +12,16 @@ Which useful conjectures arise from combining two or more listed ideas, and whic
 ## Prior notes consulted
 
 - `Research/ideas/inbox.md`: the current list of ideas.
-- `Research/ideas/leading-value-bounded.md`: `LeadingValueBounded` is assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`.
-- `Research/ideas/palindrome-leading-value-links.md`: the global leading-value bound splits into palindromic and non-palindromic halves.
-- `Research/ideas/edge-finiteness-link.md`: reversal and shared residues link the two largest-edge classes.
-- `Research/ideas/last-digit-finite-classes.md`: finiteness of every last-digit class implies finiteness of the category.
-- `Research/ideas/leading-smallest-members.md`, `trailing-smallest-members.md`, and `leading-largest-trailing-smallest.md`: the smallest-edge constraints.
-- `Research/ideas/last-digit-under-five-factorial.md`: values less than `5` control the last digit.
-- `Research/ideas/zero-counting-nearby-factorials.md`: padding zeros and nearby trailing-zero counts.
-- `Research/ideas/side-sum-subtraction.md`: unmatched side values determine the side-sum difference.
-- `Research/ideas/pivot-tree.md`: pivot-tree depth is at most the block count.
-- `Research/ideas/prime-factorial-moduli.md`: a lower bound on every block value forces divisibility of the member.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: `LeadingValueBounded` is assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`.
+- `Research/ideas/leading-bounds/palindrome-leading-value-links.md`: the global leading-value bound splits into palindromic and non-palindromic halves.
+- `Research/ideas/membership-classes/edge-finiteness-link.md`: reversal and shared residues link the two largest-edge classes.
+- `Research/ideas/local-constraints/last-digit-finite-classes.md`: finiteness of every last-digit class implies finiteness of the category.
+- `Research/ideas/local-constraints/leading-smallest-members.md`, `trailing-smallest-members.md`, and `leading-largest-trailing-smallest.md`: the smallest-edge constraints.
+- `Research/ideas/local-constraints/last-digit-under-five-factorial.md`: values less than `5` control the last digit.
+- `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`: padding zeros and nearby trailing-zero counts.
+- `Research/ideas/hierarchy/side-sum-subtraction.md`: unmatched side values determine the side-sum difference.
+- `Research/ideas/hierarchy/pivot-tree.md`: pivot-tree depth is at most the block count.
+- `Research/ideas/hierarchy/prime-factorial-moduli.md`: a lower bound on every block value forces divisibility of the member.
 
 ## Evidence
 
@@ -73,13 +73,13 @@ Not applicable.
 
 ## Ideas generated
 
-- Combination conjectures — `Research/ideas/combination-conjectures.md`
-- Trailing-smallest last-digit parity — `Research/ideas/trailing-smallest-last-digit-parity.md`
-- Palindromic leading-smallest value at most `4` — `Research/ideas/palindromic-leading-smallest-value.md`
-- Small-value reduction to values at least `10` — `Research/ideas/small-value-reduction-from-ten.md`
-- Equal largest-and-smallest edges — `Research/ideas/equal-largest-smallest-edges.md`
-- Leading-smallest trailing-largest class — `Research/ideas/leading-smallest-trailing-largest.md`
-- Odd members and blocks of value `0` or `1` — `Research/ideas/odd-members-zero-one-blocks.md`
+- Combination conjectures — `Research/ideas/local-constraints/combination-conjectures.md`
+- Trailing-smallest last-digit parity — `Research/ideas/local-constraints/trailing-smallest-last-digit-parity.md`
+- Palindromic leading-smallest value at most `4` — `Research/ideas/local-constraints/palindromic-leading-smallest-value.md`
+- Small-value reduction to values at least `10` — `Research/ideas/local-constraints/small-value-reduction-from-ten.md`
+- Equal largest-and-smallest edges — `Research/ideas/local-constraints/equal-largest-smallest-edges.md`
+- Leading-smallest trailing-largest class — `Research/ideas/local-constraints/leading-smallest-trailing-largest.md`
+- Odd members and blocks of value `0` or `1` — `Research/ideas/local-constraints/odd-members-zero-one-blocks.md`
 
 ## Open points
 

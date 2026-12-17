@@ -11,7 +11,7 @@ How should prime valuations of factorials constrain the trailing digits of an A1
 
 ## Prior notes consulted
 
-- `Research/ideas/trailing-surviving-sum.md`: a surviving block for modulus `10^m` has value less than `5 * m`.
+- `Research/ideas/trailing-bounds/trailing-surviving-sum.md`: a surviving block for modulus `10^m` has value less than `5 * m`.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`: `10^d` divides `T!` when `5 * d ≤ T`.
 
 ## Evidence
@@ -35,7 +35,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Prime valuations of block factorials — `Research/ideas/prime-factorial-moduli.md`
+- Prime valuations of block factorials — `Research/ideas/hierarchy/prime-factorial-moduli.md`
 
 ## Open points
 

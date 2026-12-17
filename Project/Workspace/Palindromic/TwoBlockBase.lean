@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.BlockCount
+import Project.Workspace.Palindromic.BlockCount
 
 /-!
 # Two-block palindromic base

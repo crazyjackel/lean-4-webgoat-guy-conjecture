@@ -1,4 +1,4 @@
-import Project.A182478.TrailingLargest
+import Project.Workspace.TrailingLargest.Basic
 
 /-!
 # Prime factorial moduli

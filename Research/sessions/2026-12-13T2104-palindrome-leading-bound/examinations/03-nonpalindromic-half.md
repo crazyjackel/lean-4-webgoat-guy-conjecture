@@ -11,8 +11,8 @@ What remains after the palindromic links are recorded, and which non-palindromic
 
 ## Prior notes consulted
 
-- `Research/ideas/nonpalindromic-leading-largest-finite.md`: non-palindromic finiteness reduces to `NonPalindromicLeadingValueBounded`.
-- `Research/ideas/leading-value-bounded.md`: the global bound remains unproved.
+- `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`: non-palindromic finiteness reduces to `NonPalindromicLeadingValueBounded`.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: the global bound remains unproved.
 - `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/01-nonpalindromic-leading-split.md`: the non-palindromic class splits into the small-remainder case and the large-remainder case.
 
 ## Evidence
@@ -39,7 +39,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Remaining non-palindromic half — `Research/ideas/nonpalindromic-leading-largest-finite.md`
+- Remaining non-palindromic half — `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`
 
 ## Open points
 

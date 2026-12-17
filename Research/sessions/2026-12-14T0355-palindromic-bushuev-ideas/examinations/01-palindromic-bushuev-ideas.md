@@ -11,9 +11,9 @@ Can the Bushuev construction, or the ideas used in it, produce or locate palindr
 
 ## Prior notes consulted
 
-- `Research/ideas/bushuev-construction.md`: a Bushuev member is `m! + r` for `m` at least `factorialConstructionThreshold`, with trailing-block value `m` and other blocks of length at most two.
-- `Research/ideas/palindromic-members-finite.md`: palindromic members have equal first and last digits, and a palindromic leading block of value `M` forces the last `digitLength M` digits to be the reverse of the digits of `M`.
-- `Research/ideas/remaining-constructions-after-bushuev.md`: palindromic members outside the Bushuev construction remain a candidate after the Bushuev family is excluded.
+- `Research/ideas/constructions/bushuev-construction.md`: a Bushuev member is `m! + r` for `m` at least `factorialConstructionThreshold`, with trailing-block value `m` and other blocks of length at most two.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: palindromic members have equal first and last digits, and a palindromic leading block of value `M` forces the last `digitLength M` digits to be the reverse of the digits of `M`.
+- `Research/ideas/constructions/remaining-constructions-after-bushuev.md`: palindromic members outside the Bushuev construction remain a candidate after the Bushuev family is excluded.
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/08-bushuev-construction.md`: `bushuevMembers_infinite` proves that the Bushuev members are infinite, and each of them is trailing-largest.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/16-palindromic-constraints.md`: palindromic members of digit length `1` are `1` and `2`, and there is no two-digit palindromic member.
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`: the literature construction reserves a trailing suffix, chooses `r` congruent to `M` modulo `10 ^ digitLength M`, and partitions the preceding digits into blocks of length at most two.
@@ -62,7 +62,7 @@ Can the Bushuev construction, or the ideas used in it, produce or locate palindr
 
 ## Ideas generated
 
-- Palindromic search from Bushuev ideas — `Research/ideas/palindromic-bushuev-search.md`
+- Palindromic search from Bushuev ideas — `Research/ideas/membership-classes/palindromic-bushuev-search.md`
 
 ## Open points
 

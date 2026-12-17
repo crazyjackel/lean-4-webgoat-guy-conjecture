@@ -44,7 +44,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindromic block-factorion finiteness — `Research/ideas/palindromic-members-finite.md`
+- Palindromic block-factorion finiteness — `Research/ideas/membership-classes/palindromic-members-finite.md`
 
 ## Open points
 

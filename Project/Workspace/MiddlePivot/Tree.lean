@@ -1,4 +1,5 @@
-import Project.A182478.PivotClass
+import Project.Workspace.Pivot.Split
+import Project.Workspace.MiddlePivot.Class
 import Project.Workspace.Common.Examples
 
 /-!

@@ -12,8 +12,8 @@ How do the known middle-largest witnesses decompose, and which of them branch at
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1102-a182478/examinations/03-known-examples.md`: membership of `145`, `40585`, and `6402374184741226`.
-- `Research/ideas/centered-pivot-construction.md`: `6402374184741226` has the largest block in the center, with repeated values on both sides.
-- `Research/ideas/pivot-tree.md`: the next check was to compute second pivots for known middle-pivot members and record whether the tree branches.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: `6402374184741226` has the largest block in the center, with repeated values on both sides.
+- `Research/ideas/hierarchy/pivot-tree.md`: the next check was to compute second pivots for known middle-pivot members and record whether the tree branches.
 
 ## Evidence
 
@@ -41,8 +41,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Centered pivot construction — `Research/ideas/centered-pivot-construction.md`
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
+- Centered pivot construction — `Research/ideas/hierarchy/centered-pivot-construction.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
 
 ## Open points
 

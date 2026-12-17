@@ -1,5 +1,11 @@
 # Notes: factorials
 
+## 2026-12-14 — Leading zeros forced by a palindromic factorial shift
+
+- Source: `Research/sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/02-approximation.md`
+- Summary: The leading digits of a palindromic `M! + r` give `M! = digitReversal r * 10^(L - ℓ) + P * 10^t`. The excess is small enough for a natural-number approximation and a logarithmic closeness condition.
+
+
 ## 2026-12-14 — Leading digits of a constructed factorial member
 
 - Source: `Research/sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md`

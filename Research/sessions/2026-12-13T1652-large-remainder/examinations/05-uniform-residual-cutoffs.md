@@ -12,7 +12,7 @@ Can the residual large-remainder cases be narrowed by comparisons that hold for 
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`: the tighter packed bound and `LargeRemainderResidualTight`.
-- `Research/ideas/large-remainder-residual.md`: the remaining comparison for leading values at least `8`.
+- `Research/ideas/leading-bounds/large-remainder-residual.md`: the remaining comparison for leading values at least `8`.
 
 ## Evidence
 
@@ -41,8 +41,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder middle band — `Research/ideas/large-remainder-middle-band.md`
-- Large remainder residual — `Research/ideas/large-remainder-residual.md`
+- Large remainder middle band — `Research/ideas/leading-bounds/large-remainder-middle-band.md`
+- Large remainder residual — `Research/ideas/leading-bounds/large-remainder-residual.md`
 
 ## Open points
 

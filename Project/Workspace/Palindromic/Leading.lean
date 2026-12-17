@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.Suffix
+import Project.Workspace.Palindromic.Suffix
 import Project.Workspace.Factorion.OneDigit
 
 /-!

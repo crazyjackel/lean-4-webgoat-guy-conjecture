@@ -11,8 +11,8 @@ Can the global leading-value bound be recovered from a palindromic bound and a n
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-value-bounded.md`: the global bound is assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`, and both inputs remain open.
-- `Research/ideas/nonpalindromic-leading-largest-finite.md`: `LeadingValueBounded` implies `NonPalindromicLeadingValueBounded`.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: the global bound is assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`, and both inputs remain open.
+- `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`: `LeadingValueBounded` implies `NonPalindromicLeadingValueBounded`.
 - `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/03-leading-value-downstream.md`: the global bound implies the palindromic leading-value bound.
 
 ## Evidence
@@ -36,7 +36,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Palindrome links to the leading-value bound — `Research/ideas/palindrome-leading-value-links.md`
+- Palindrome links to the leading-value bound — `Research/ideas/leading-bounds/palindrome-leading-value-links.md`
 
 ## Open points
 

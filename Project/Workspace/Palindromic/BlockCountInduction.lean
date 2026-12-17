@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.ThreeBlockBase
+import Project.Workspace.Palindromic.ThreeBlockBase
 
 /-!
 # Block-count induction from the two-block and three-block bases

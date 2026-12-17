@@ -1,10 +1,167 @@
-# Lean 4 Project Template
+# Concatenation theory
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Zulip : Topic](https://img.shields.io/badge/Zulip-Topic-%237E57C2.svg?logo=zulip&logoColor=white)](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Tutorial.3A.20Getting.20Started.20with.20Blueprint-Driven.20Projects)
 [![YouTube : Tutorial](https://img.shields.io/badge/YouTube-Tutorial-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtu.be/KyuyTsLgkMY)
 
-This repository contains a template for blueprint-driven formalization projects in Lean 4.
+This repository studies concatenation theory in Lean 4. Fix a base `b`, a unary
+operation `$`, and a commutative associative binary operation `∗`. A block-string
+solves the equation
+
+```text
+a_k$ ∗ … ∗ a_0$  =  a_k || … || a_0
+```
+
+The left side depends only on the multiset of block values. The right side is the
+ordered place value of the concatenated digits. The theory asks two questions:
+
+- **Membership.** Which numbers lie in the set `S($, ∗, b)` of values that admit
+  at least one block partition satisfying the equation?
+- **Placement.** For a member, what does the ordered witness force: where the
+  largest block sits, whether the partition is unique, and whether it comes from
+  a named construction?
+
+The general equation is `Concatenation.Problem` in
+[`Project/Generalization/Concatenation/Basic.lean`](Project/Generalization/Concatenation/Basic.lean).
+[`Project/Generalization`](Project/Generalization) defines sets from those general
+properties. [`Project/Workspace`](Project/Workspace) holds proofs about a specific
+instance, bound, or named class.
+
+## The factorial-addition instance
+
+[OEIS A182478](https://oeis.org/A182478) is `S(factorial, +, 10)`.
+`factorialAddition_membership` proves that this membership set equals `A182478.seq`.
+For example, `145` belongs because
+
+```text
+145 = 1! + 4! + 5!
+```
+
+with the one-digit blocks `[1]`, `[4]`, and `[5]`. Membership is the predicate
+`A182478.IsMember` in
+[`Project/Workspace/Common/Membership.lean`](Project/Workspace/Common/Membership.lean).
+A block is a nonempty list of decimal digits, and internal leading zeros are allowed.
+Ordinary factorions, listed as [OEIS A014080](https://oeis.org/A014080), are the
+subsequence whose witnessing blocks are single digits.
+
+Membership of the recorded examples `1`, `2`, `145`, `40585`, and `6402374184741226`
+is proved from explicit truncations. The library is named `Project`. The toolchain is
+Lean `v4.33.1`, and Mathlib is pinned at `v4.33.1`.
+
+`infiniteSequence` proves that this membership set is infinite. The current goal for
+the instance is a characterization of the constructions that generate its members,
+including which infinite constructions remain after the Bushuev family is excluded.
+That interface lives in
+[`Project/Generalization/BlockFactorion`](Project/Generalization/BlockFactorion).
+
+## Main discoveries
+
+The statements below are proved in Lean unless they are marked as open.
+
+### Infinitude and the Bushuev construction
+
+`finite_or_infinite` records that the set of members is finite or infinite.
+
+The Bushuev construction, from Lev Bushuev, *Extended Factorions Near Every
+Sufficiently Large Factorial*, places a large value `m` as the trailing block of a
+member near `m!`. The other blocks of that witness have length at most two.
+`bushuevMembers_infinite` proves that this family is infinite. Every Bushuev member
+is trailing-largest, by `bushuevMembers_subset_trailing`. The same witnesses give
+`not_trailingLargestFinite` and `not_trailingValueBounded`: the trailing-largest
+class is infinite, and trailing-largest witnesses have unbounded trailing values.
+
+The later construction for signed integer radices places the correction in a
+prescribed residue class. `residueClass_seq_infinite` proves that every residue
+class modulo every positive integer contains infinitely many members of
+`A182478.seq`. `lastDigitClass_seq_infinite` proves that every last-digit class of
+`seq` is infinite. Those decimal witnesses belong to `BushuevMembers` and
+`TrailingLargestMembers`. For every integer radix with absolute value at least
+`2`, `signed_residue_classes_infinite` proves the same residue-class infinitude
+for the corresponding radix factorions.
+
+### Named constructions and finiteness status
+
+| Construction | Role | Status |
+| --- | --- | --- |
+| Factorion | One-digit blocks | Finite |
+| Single-block | The whole digit string as one block | Finite; the members are `1` and `2` |
+| Small-value | A witness whose block values are all at most `9` | Finite |
+| Trailing-largest | A witness whose trailing block has maximal factorial | Infinite, because it contains the Bushuev family |
+| Leading-largest | A witness whose leading block has maximal factorial | Finiteness remains open, and reduces to a bound on the leading block value |
+| Middle-pivot | A witness with an interior largest block | Named; infinitude remains open |
+| Centered-pivot | A middle-pivot witness with equally many blocks on each side | Named; `6402374184741226` is the recorded example |
+| Palindromic | Members whose decimal digits form a palindrome | Named; `PalindromicMembersFinite` remains open |
+| Bidirectional pivot | Placement by leading intervals, trailing congruences, and the pivot equation | Applies to every member; a general distribution rule remains open |
+| Bushuev | Trailing placement of `m` near `m!` | Infinite |
+
+After Bushuev members are excluded, the remaining candidates are leading-largest
+members, trailing-largest members, middle-pivot members outside both edge classes,
+palindromic members, and centered-pivot members, each taken outside the Bushuev
+family. None of those remainders is claimed finite or infinite. A remaining member
+may still belong to more than one of those constructions.
+
+### Structural results used by the classification
+
+Members outside both edge classes have a middle-pivot witness. A middle-pivot
+witness has a pivot-tree step. The pivot tree of `40585` does not branch at the
+root. The number `6402374184741226` is a centered pivot whose tree branches.
+
+Each fixed leading-value slice of the leading-largest class is finite, and each
+fixed trailing-value slice of the trailing-largest class is finite.
+
+Values less than `5` control the last digit. A block of value at least `5`
+contributes `0` to the last digit, so a nonzero last digit requires a block of
+value less than `5`. Finiteness of every last-digit class implies finiteness of
+the category.
+
+A lower bound on every block value forces the corresponding factorial divisibility
+of the member. Factorial ranking recovers dominated multiplicities and digit cost,
+and leaves the digit positions free.
+
+Two-block palindromic members are empty, including the two-block palindromic
+leading-largest members. There is no two-digit palindromic member. Palindromic
+members of each fixed digit length are finite. Palindromic members are finite if
+only finitely many block counts occur and each occurring class is finite.
+`PalindromicMembersFinite` remains open.
+
+The last digit of a Bushuev witness equals the last digit of its parameter. A
+palindromic Bushuev witness therefore has parameter not ending in `0`. Whether
+any Bushuev member is a palindrome remains open.
+
+Combination facts now proved include an even last digit when every block value is
+at least `2`, an odd count of blocks of value `0` or `1` for an odd member, and a
+palindromic leading-smallest value of at most `4`.
+
+### Open questions
+
+The remaining work includes:
+
+- coverage of every member by the named constructions
+- finiteness or infiniteness of the remainders after Bushuev exclusion
+- `LeadingValueBounded` and `LeadingLargestFinite`
+- `PalindromicMembersFinite`
+- `LargeRemainderMiddleBandTight`
+
+The middle-band modules under
+[`Project/Workspace/LeadingLargest/MiddleBandTight/`](Project/Workspace/LeadingLargest/MiddleBandTight)
+are currently left out of the project build.
+
+## Repository map
+
+- [`Project/Generalization`](Project/Generalization) defines concatenation problems
+  and the sets that follow from their general properties. The factorial-addition
+  constructions live in
+  [`Project/Generalization/BlockFactorion`](Project/Generalization/BlockFactorion).
+- [`Project/Workspace`](Project/Workspace) holds specific proofs: decimal bounds,
+  palindromes, pivots, and the signed-radix constructions.
+- [`Research`](Research) stores session notes, area indexes, and idea files.
+  Start from [`Research/index.md`](Research/index.md).
+- [`Project/Mathlib`](Project/Mathlib) is reserved for declarations missing from the
+  current Mathlib.
+
+The project is released under the [Apache License 2.0](LICENSE). Contribution notes
+are in [`CONTRIBUTING.md`](CONTRIBUTING.md), and the code of conduct is in
+[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
 ## Install Lean 4
 
@@ -23,6 +180,8 @@ Python, Graphviz, and TeX Live.
 The image build installs the toolchain from `lean-toolchain`. The first start downloads
 the Mathlib cache and builds `Project`. See [`.devcontainer/README.md`](.devcontainer/README.md) for details.
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/crazyjackel/lean-4-webgoat-guy-conjecture)
+
 ## Common commands
 
 Install [`just`](https://github.com/casey/just), then run recipes from the repository root:
@@ -33,8 +192,6 @@ just build
 just check
 just --list
 ```
-
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/crazyjackel/lean-4-webgoat-guy-conjecture)
 
 ## Use this Template
 
@@ -101,7 +258,7 @@ One workflow deploys the site. Which one depends on your project:
 
 ## Repository Layout
 
-The template repository is organized as follows (listing the main folders and files):
+The repository is organized as follows (listing the main folders and files):
 
 - [`.github`](.github) contains GitHub-specific configuration files and workflows.
     - [`workflows`](.github/workflows) contains GitHub Actions workflow files.
@@ -121,10 +278,14 @@ The template repository is organized as follows (listing the main folders and fi
 - [`.vscode`](.vscode) contains Visual Studio Code configuration files
     - [`extensions.json`](.vscode/extensions.json) recommends VS Code extensions for the project.
     - [`settings.json`](.vscode/settings.json) defines the project-specific settings for VS Code.
-- [`Project`](Project) should contain the Lean code files.
+- [`Project`](Project) contains the Lean code files.
+    - [`Generalization`](Project/Generalization) defines concatenation problems and the sets that follow from them. [`BlockFactorion`](Project/Generalization/BlockFactorion) is the factorial-addition instance.
+    - [`Workspace`](Project/Workspace) holds proofs about a specific instance, bound, or named class.
+    - [`Workspace`](Project/Workspace) contains the common facts and the class-specific proofs.
     - [`Mathlib`](Project/Mathlib) should contain `.lean` files with declarations missing from the
     current version of Mathlib.
     - [`Example.lean`](Project/Example.lean) is a sample Lean file.
+- [`Research`](Research) contains the session notes, area indexes, and idea files.
 - [`scripts`](scripts) contains scripts to update Mathlib ensuring that the latest version is
 fetched and integrated into the development environment.
 - [`website`](website) contains the Jekyll files for the GitHub Pages homepage of projects without

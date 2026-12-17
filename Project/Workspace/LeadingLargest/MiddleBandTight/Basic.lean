@@ -1,5 +1,5 @@
-import Project.A182478.LargeRemainder
-import Project.A182478.NonPalindromicLeading
+import Project.Workspace.LeadingLargest.Remainder
+import Project.Workspace.LeadingLargest.NonPalindromic
 
 /-!
 # Middle-band shared lemmas

@@ -12,7 +12,7 @@ Does the tighter packed bound, together with the remainder forced by the prefix 
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/02-packed-remainder-residual.md`: the packed bound and `LargeRemainderResidual`.
-- `Research/ideas/large-remainder-residual.md`: the remaining comparison for leading values at least `7`.
+- `Research/ideas/leading-bounds/large-remainder-residual.md`: the remaining comparison for leading values at least `7`.
 
 ## Evidence
 
@@ -50,7 +50,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder residual — `Research/ideas/large-remainder-residual.md`
+- Large remainder residual — `Research/ideas/leading-bounds/large-remainder-residual.md`
 
 ## Open points
 

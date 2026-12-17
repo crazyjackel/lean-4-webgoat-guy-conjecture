@@ -11,8 +11,8 @@ How does a recovered multiplicity distribute across a middle pivot block and the
 
 ## Prior notes consulted
 
-- `Research/ideas/side-sum-subtraction.md`: shared side values cancel, and the side sums differ by the unmatched factorials.
-- `Research/ideas/pivot-tree.md`: ranking applies to pivot-tree sides, and depth and branching bounds remain open.
+- `Research/ideas/hierarchy/side-sum-subtraction.md`: shared side values cancel, and the side sums differ by the unmatched factorials.
+- `Research/ideas/hierarchy/pivot-tree.md`: ranking applies to pivot-tree sides, and depth and branching bounds remain open.
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/06-pivot-tree-link.md`: ranking on leading-largest tails, trailing-largest prefixes, and middle-pivot sides.
 
 ## Evidence
@@ -38,9 +38,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
-- Side-sum subtraction and factorial ranking — `Research/ideas/side-sum-subtraction.md`
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
+- Side-sum subtraction and factorial ranking — `Research/ideas/hierarchy/side-sum-subtraction.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

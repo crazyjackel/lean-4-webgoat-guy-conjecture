@@ -11,10 +11,10 @@ Which parts of non-palindromic leading-largest finiteness can be proved from the
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-largest-finite.md`: each fixed leading-value slice is finite, and a bound on the leading value implies `LeadingLargestFinite`. A palindromic leading-value bound does not bound a non-palindromic witness.
-- `Research/ideas/leading-value-bounded.md`: the equal-length case has leading value at most `2`, and the remaining case is a witness longer than its leading block.
-- `Research/ideas/leading-part-bounded.md`: if the remainder is below the place value, the leading value equals the leading part of `m * M!` or one more.
-- `Research/ideas/palindromic-members-finite.md`: palindromic leading-largest finiteness is a separate open claim.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: each fixed leading-value slice is finite, and a bound on the leading value implies `LeadingLargestFinite`. A palindromic leading-value bound does not bound a non-palindromic witness.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: the equal-length case has leading value at most `2`, and the remaining case is a witness longer than its leading block.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: if the remainder is below the place value, the leading value equals the leading part of `m * M!` or one more.
+- `Research/ideas/membership-classes/palindromic-members-finite.md`: palindromic leading-largest finiteness is a separate open claim.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/09-remaining-infinite-class.md`: equal-length leading-largest members are finite, and longer witnesses split by remainder size.
 
 ## Evidence
@@ -53,7 +53,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Non-palindromic leading-largest finiteness — `Research/ideas/nonpalindromic-leading-largest-finite.md`
+- Non-palindromic leading-largest finiteness — `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`
 
 ## Open points
 

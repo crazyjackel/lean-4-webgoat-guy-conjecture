@@ -1,4 +1,7 @@
-import Project.A182478.EdgeLink
+import Project.Workspace.Edge.Link
+import Project.Workspace.SingleBlock.Basic
+import Project.Workspace.Common.Reversal
+import Project.Workspace.Common.Modular
 import Project.Workspace.Common.Examples
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Set.Finite.Basic

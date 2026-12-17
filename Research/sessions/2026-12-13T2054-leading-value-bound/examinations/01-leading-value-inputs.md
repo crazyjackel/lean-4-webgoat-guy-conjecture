@@ -11,10 +11,10 @@ Which hypotheses must the leading-part development and the middle-band developme
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-value-bounded.md`: the remaining case is a witness longer than its leading block.
-- `Research/ideas/leading-part-bounded.md`: `LeadingPartBounded` is the small-remainder bound.
-- `Research/ideas/large-remainder-middle-band-tight.md`: `LargeRemainderMiddleBandTight` is the remaining large-remainder comparison.
-- `Research/ideas/prefix-window-leading-value.md`: the longer-than-block bound reduces to `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: the remaining case is a witness longer than its leading block.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: `LeadingPartBounded` is the small-remainder bound.
+- `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`: `LargeRemainderMiddleBandTight` is the remaining large-remainder comparison.
+- `Research/ideas/leading-bounds/prefix-window-leading-value.md`: the longer-than-block bound reduces to `LeadingPartBounded` and `PrefixWindowLargeRemainderBounded`.
 
 ## Evidence
 
@@ -39,9 +39,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Leading part bounded — `Research/ideas/leading-part-bounded.md`
-- Large remainder middle-band tight — `Research/ideas/large-remainder-middle-band-tight.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Leading part bounded — `Research/ideas/leading-bounds/leading-part-bounded.md`
+- Large remainder middle-band tight — `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`
 
 ## Open points
 

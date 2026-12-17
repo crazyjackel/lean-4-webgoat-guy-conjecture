@@ -1,8 +1,8 @@
-import Project.A182478.EdgeSmallest
-import Project.A182478.SmallValueMembers
-import Project.A182478.LastDigitClasses
-import Project.A182478.PrimeFactorialModuli
-import Project.A182478.NonPalindromicTrailing
+import Project.Workspace.Edge.Smallest
+import Project.Workspace.SmallValue.Basic
+import Project.Workspace.Modular.LastDigit
+import Project.Workspace.Modular.PrimeFactorial
+import Project.Workspace.TrailingLargest.NonPalindromic
 import Mathlib.Data.Nat.Choose.Factorization
 import Mathlib.Data.Nat.ModEq
 

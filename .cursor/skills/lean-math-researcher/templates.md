@@ -56,7 +56,7 @@ Use this section when a source is cited. Otherwise write `Not applicable`.
 
 ## Ideas generated
 
-- <idea title> — `Research/ideas/<idea-slug>.md` or inbox
+- <idea title> — `Research/ideas/<category>/<idea-slug>.md` or inbox
 
 ## Open points
 
@@ -122,7 +122,7 @@ Path: `Research/areas/<area-slug>/notes.md`
 
 ## Idea note
 
-Path: `Research/ideas/<idea-slug>.md`
+Path: `Research/ideas/<category>/<idea-slug>.md`
 
 ```markdown
 # Idea: <title>
@@ -151,7 +151,9 @@ Path: `Research/ideas/inbox.md`
 ```markdown
 # Ideas inbox
 
-- [<title>](<idea-slug>.md) — <status> — <one-line summary>
+## <category>
+
+- [<title>](<category>/<idea-slug>.md) — <status> — <one-line summary>
 ```
 
 ## Research index
@@ -174,4 +176,8 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 ## Ideas
 
 - [inbox](ideas/inbox.md)
+
+### <category>
+
+- [<title>](ideas/<category>/<idea-slug>.md)
 ```

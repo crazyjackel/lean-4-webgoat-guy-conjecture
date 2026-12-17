@@ -43,7 +43,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Small-value finite members — `Research/ideas/small-value-finite-members.md`
+- Small-value finite members — `Research/ideas/local-constraints/small-value-finite-members.md`
 
 ## Open points
 

@@ -12,7 +12,7 @@ Do the tail-length lower bound, the multiplicity bounds, and the remainder inter
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/05-uniform-residual-cutoffs.md`: the middle-band claim and the tail cutoffs.
-- `Research/ideas/large-remainder-middle-band.md`: the remaining comparison in the middle tail band.
+- `Research/ideas/leading-bounds/large-remainder-middle-band.md`: the remaining comparison in the middle tail band.
 
 ## Evidence
 
@@ -47,8 +47,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder middle band — `Research/ideas/large-remainder-middle-band.md`
-- Large remainder middle-band tight — `Research/ideas/large-remainder-middle-band-tight.md`
+- Large remainder middle band — `Research/ideas/leading-bounds/large-remainder-middle-band.md`
+- Large remainder middle-band tight — `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`
 
 ## Open points
 

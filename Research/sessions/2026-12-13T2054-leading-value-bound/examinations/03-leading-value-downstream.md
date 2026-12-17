@@ -11,9 +11,9 @@ Which claims become available once `LeadingValueBounded` is proved, and which re
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-largest-finite.md`: a bound on the leading value makes the leading-largest class a finite union of finite slices.
-- `Research/ideas/nonpalindromic-leading-largest-finite.md`: `LeadingValueBounded` implies `NonPalindromicLeadingValueBounded`.
-- `Research/ideas/remaining-infinite-class.md`: the longer leading-largest members are one remaining infinite candidate.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: a bound on the leading value makes the leading-largest class a finite union of finite slices.
+- `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`: `LeadingValueBounded` implies `NonPalindromicLeadingValueBounded`.
+- `Research/ideas/membership-classes/remaining-infinite-class.md`: the longer leading-largest members are one remaining infinite candidate.
 - `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/02-leading-value-assembly.md`: the bound follows from the two inputs.
 
 ## Evidence
@@ -40,9 +40,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Non-palindromic leading-largest finiteness — `Research/ideas/nonpalindromic-leading-largest-finite.md`
-- Remaining infinite class — `Research/ideas/remaining-infinite-class.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Non-palindromic leading-largest finiteness — `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`
+- Remaining infinite class — `Research/ideas/membership-classes/remaining-infinite-class.md`
 
 ## Open points
 

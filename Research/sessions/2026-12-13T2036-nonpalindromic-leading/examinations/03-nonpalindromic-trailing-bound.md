@@ -12,10 +12,10 @@ Which partial bounds and finite subclasses of the non-palindromic trailing-large
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/02-nonpalindromic-trailing-split.md`: non-palindromic trailing-largest finiteness follows from `NonPalindromicTrailingValueBounded`. Each fixed trailing-value slice is finite. The remaining gap is a bound on non-palindromic trailing values.
-- `Research/ideas/nonpalindromic-trailing-largest-finite.md`: the surviving-sum cases are the route to that bound.
-- `Research/ideas/trailing-surviving-sum.md`: for trailing value at least `5`, the trailing value equals the surviving sum when that sum is below the modulus.
+- `Research/ideas/membership-classes/nonpalindromic-trailing-largest-finite.md`: the surviving-sum cases are the route to that bound.
+- `Research/ideas/trailing-bounds/trailing-surviving-sum.md`: for trailing value at least `5`, the trailing value equals the surviving sum when that sum is below the modulus.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`: a surviving block for modulus `10^m` has value less than `5 * m`, and the surviving sum is at most the number of surviving blocks times `(5 * m - 1)!`.
-- `Research/ideas/trailing-largest-finite.md`: a palindromic trailing-value bound does not bound a non-palindromic witness.
+- `Research/ideas/trailing-bounds/trailing-largest-finite.md`: a palindromic trailing-value bound does not bound a non-palindromic witness.
 
 ## Evidence
 
@@ -51,7 +51,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Non-palindromic trailing-largest finiteness — updated in `Research/ideas/nonpalindromic-trailing-largest-finite.md`
+- Non-palindromic trailing-largest finiteness — updated in `Research/ideas/membership-classes/nonpalindromic-trailing-largest-finite.md`
 
 ## Open points
 

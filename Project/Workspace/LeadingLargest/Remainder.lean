@@ -1,4 +1,8 @@
-import Project.A182478.LeadingValue
+import Project.Workspace.Common.Digits
+import Project.Workspace.Common.Bounds
+import Project.Workspace.Common.FactorialCompare
+import Project.Workspace.LeadingLargest.Basic
+import Project.Workspace.LeadingLargest.Value
 
 /-!
 # Large remainders of leading-largest witnesses

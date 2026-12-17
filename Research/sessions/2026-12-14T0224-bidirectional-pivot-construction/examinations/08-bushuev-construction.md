@@ -13,7 +13,7 @@ How should the existing trailing construction near large factorials be named, an
 
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`: the external witness translates to `IsMember`.
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/06-formalize-trailing-construction.md`: `constructed_above_threshold`, `member_of_final_block`, and `infiniteSequence`.
-- `Research/ideas/literature-construction-near-factorials.md`: the trailing placement of `M` near `M!`.
+- `Research/ideas/constructions/literature-construction-near-factorials.md`: the trailing placement of `M` near `M!`.
 
 ## Evidence
 
@@ -37,7 +37,7 @@ How should the existing trailing construction near large factorials be named, an
 
 ## Ideas generated
 
-- Bushuev construction — `Research/ideas/bushuev-construction.md`
+- Bushuev construction — `Research/ideas/constructions/bushuev-construction.md`
 
 ## Open points
 

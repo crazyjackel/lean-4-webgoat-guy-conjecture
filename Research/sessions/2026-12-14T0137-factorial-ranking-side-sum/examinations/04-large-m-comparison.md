@@ -36,7 +36,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Side-sum subtraction and factorial ranking — `Research/ideas/side-sum-subtraction.md`
+- Side-sum subtraction and factorial ranking — `Research/ideas/hierarchy/side-sum-subtraction.md`
 
 ## Open points
 

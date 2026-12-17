@@ -37,7 +37,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder residual — `Research/ideas/large-remainder-residual.md`
+- Large remainder residual — `Research/ideas/leading-bounds/large-remainder-residual.md`
 
 ## Open points
 

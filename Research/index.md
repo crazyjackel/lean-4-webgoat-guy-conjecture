@@ -4,6 +4,11 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 
 ## Latest sessions
 
+- [2026-12-17T0018-categorize-ideas](sessions/2026-12-17T0018-categorize-ideas/summary.md) — move the idea notes into seven category folders and point the researcher skill at those folders
+- [2026-12-15T2120-concatenation-theory-layout](sessions/2026-12-15T2120-concatenation-theory-layout/summary.md) — frame the library as concatenation theory, and add the five placement decisions for a general witness
+- [2026-12-14T2327-radix-factorions-paper](sessions/2026-12-14T2327-radix-factorions-paper/summary.md) — formalize extended factorions in positive, negative, and complex bases, and compare the residue-class result with the open questions
+- [2026-12-14T2313-palindromic-bushuev-zeros](sessions/2026-12-14T2313-palindromic-bushuev-zeros/summary.md) — formalize palindromic factorial-shift zero runs, the approximation conditions, and conditional finiteness under an unproved leading-zero-run hypothesis
+- [2026-12-14T2321-rewrite-project-readme](sessions/2026-12-14T2321-rewrite-project-readme/summary.md) — rewrite the README to explain A182478, the main discoveries, and the remaining template setup material
 - [2026-12-14T0355-palindromic-bushuev-ideas](sessions/2026-12-14T0355-palindromic-bushuev-ideas/summary.md) — examine whether Bushuev ideas can find palindromic block factorions, and prove that a palindromic Bushuev witness has parameter not ending in `0`
 - [2026-12-14T0224-bidirectional-pivot-construction](sessions/2026-12-14T0224-bidirectional-pivot-construction/summary.md) — examine bidirectional pivot construction, prove `InfiniteSequence`, characterize block-factorion constructions, and place the class facts under `Project/Workspace`
 - [2026-12-14T0218-leading-largest-hierarchy-constraints](sessions/2026-12-14T0218-leading-largest-hierarchy-constraints/summary.md) — apply digit cost, padding, leftover sums, and the leading-block split to leading-largest witnesses
@@ -40,51 +45,84 @@ Recall map for later sessions. Canonical notes live under `sessions/`. Area and 
 ## Ideas
 
 - [inbox](ideas/inbox.md)
-- [Prove A182478 finite or infinite](ideas/prove-a182478-finite-or-infinite.md)
-- [Leading-largest members are finite](ideas/leading-largest-finite.md)
-- [Leading value bounded](ideas/leading-value-bounded.md)
-- [Palindrome links to the leading-value bound](ideas/palindrome-leading-value-links.md)
-- [Prefix window bound](ideas/prefix-window-leading-value.md)
-- [Prefix-window large remainder bound](ideas/prefix-window-large-remainder-bounded.md)
-- [Leading part bounded](ideas/leading-part-bounded.md)
-- [Large remainder impossible](ideas/large-remainder-impossible.md)
-- [Large remainder residual](ideas/large-remainder-residual.md)
-- [Large remainder middle band](ideas/large-remainder-middle-band.md)
-- [Large remainder middle-band tight](ideas/large-remainder-middle-band-tight.md)
-- [Middle-band build isolation](ideas/middle-band-build-isolation.md)
-- [Trailing-largest members are finite](ideas/trailing-largest-finite.md)
-- [Trailing value bounded](ideas/trailing-value-bounded.md)
-- [Trailing modular bound](ideas/trailing-modular-bound.md)
-- [Trailing surviving-sum cases](ideas/trailing-surviving-sum.md)
-- [Middle-pivot remainder](ideas/middle-pivot-remainder.md)
-- [Remaining infinite class](ideas/remaining-infinite-class.md)
-- [Edge finiteness link](ideas/edge-finiteness-link.md)
-- [Palindromic block-factorion finiteness](ideas/palindromic-members-finite.md)
-- [Palindromic search from Bushuev ideas](ideas/palindromic-bushuev-search.md)
-- [Non-palindromic leading-largest finiteness](ideas/nonpalindromic-leading-largest-finite.md)
-- [Non-palindromic trailing-largest finiteness](ideas/nonpalindromic-trailing-largest-finite.md)
-- [Centered pivot construction](ideas/centered-pivot-construction.md)
-- [Pivot tree of second pivots](ideas/pivot-tree.md)
-- [Zeros and nearby factorials](ideas/zero-counting-nearby-factorials.md)
-- [Prime valuations of block factorials](ideas/prime-factorial-moduli.md)
-- [Side-sum subtraction and factorial ranking](ideas/side-sum-subtraction.md)
-- [Factorial hierarchy positions](ideas/factorial-hierarchy-positions.md)
-- [Workspace layout for class facts](ideas/workspace-class-layout.md)
-- [Characterize block-factorion constructions](ideas/characterize-block-factorion-constructions.md)
-- [Bushuev construction](ideas/bushuev-construction.md)
-- [Remaining constructions after Bushuev](ideas/remaining-constructions-after-bushuev.md)
-- [Bidirectional pivot construction](ideas/bidirectional-pivot-construction.md)
-- [Literature construction near factorials](ideas/literature-construction-near-factorials.md)
-- [Last-digit control by values underneath 5!](ideas/last-digit-under-five-factorial.md)
-- [Last-digit classes and finite partitions](ideas/last-digit-finite-classes.md)
-- [Small-value finite members](ideas/small-value-finite-members.md)
-- [Leading-smallest members](ideas/leading-smallest-members.md)
-- [Trailing-smallest members](ideas/trailing-smallest-members.md)
-- [Leading-largest trailing-smallest class](ideas/leading-largest-trailing-smallest.md)
-- [Combination conjectures](ideas/combination-conjectures.md)
-- [Trailing-smallest last-digit parity](ideas/trailing-smallest-last-digit-parity.md)
-- [Palindromic leading-smallest value at most 4](ideas/palindromic-leading-smallest-value.md)
-- [Small-value reduction to values at least 10](ideas/small-value-reduction-from-ten.md)
-- [Equal largest-and-smallest edges](ideas/equal-largest-smallest-edges.md)
-- [Leading-smallest trailing-largest class](ideas/leading-smallest-trailing-largest.md)
-- [Odd members and blocks of value 0 or 1](ideas/odd-members-zero-one-blocks.md)
+
+### radix-factorions
+
+- [Concatenation theory](ideas/radix-factorions/concatenation-theory.md)
+- [General block weights for the radix correction argument](ideas/radix-factorions/general-block-weights.md)
+- [Signed-radix extended factorions](ideas/radix-factorions/signed-radix-extended-factorions.md)
+- [Residue-class infinitude of A182478](ideas/radix-factorions/residue-class-infinitude-a182478.md)
+- [Explicit threshold for signed integer radices](ideas/radix-factorions/explicit-threshold-signed-integer-radices.md)
+- [Root transfer by zero insertion](ideas/radix-factorions/root-transfer-zero-insertion.md)
+- [Fixed-width radix coding, including `-1 + i`](ideas/radix-factorions/fixed-width-radix-coding.md)
+- [Algebraic obstruction for non-integer radices](ideas/radix-factorions/algebraic-obstruction-noninteger-radices.md)
+- [Carlitz factorials over `F_q[T]`](ideas/radix-factorions/carlitz-factorials-fq.md)
+- [Subexponential enumeration of radix factorions](ideas/radix-factorions/subexponential-enumeration-radix-factorions.md)
+- [Profinite and `p`-adic density from residue coverage](ideas/radix-factorions/profinite-padic-density.md)
+- [Superfactorial and factorial-power weights](ideas/radix-factorions/superfactorial-factorial-power-weights.md)
+
+### constructions
+
+- [Prove A182478 finite or infinite](ideas/constructions/prove-a182478-finite-or-infinite.md)
+- [Workspace layout for class facts](ideas/constructions/workspace-class-layout.md)
+- [Characterize block-factorion constructions](ideas/constructions/characterize-block-factorion-constructions.md)
+- [Bushuev construction](ideas/constructions/bushuev-construction.md)
+- [Remaining constructions after Bushuev](ideas/constructions/remaining-constructions-after-bushuev.md)
+- [Bidirectional pivot construction](ideas/constructions/bidirectional-pivot-construction.md)
+- [Literature construction near factorials](ideas/constructions/literature-construction-near-factorials.md)
+
+### leading-bounds
+
+- [Leading-largest members are finite](ideas/leading-bounds/leading-largest-finite.md)
+- [Leading value bounded](ideas/leading-bounds/leading-value-bounded.md)
+- [Palindrome links to the leading-value bound](ideas/leading-bounds/palindrome-leading-value-links.md)
+- [Prefix window bound](ideas/leading-bounds/prefix-window-leading-value.md)
+- [Prefix-window large remainder bound](ideas/leading-bounds/prefix-window-large-remainder-bounded.md)
+- [Leading part bounded](ideas/leading-bounds/leading-part-bounded.md)
+- [Large remainder impossible](ideas/leading-bounds/large-remainder-impossible.md)
+- [Large remainder residual](ideas/leading-bounds/large-remainder-residual.md)
+- [Large remainder middle band](ideas/leading-bounds/large-remainder-middle-band.md)
+- [Large remainder middle-band tight](ideas/leading-bounds/large-remainder-middle-band-tight.md)
+- [Middle-band build isolation](ideas/leading-bounds/middle-band-build-isolation.md)
+
+### trailing-bounds
+
+- [Trailing-largest members are finite](ideas/trailing-bounds/trailing-largest-finite.md)
+- [Trailing value bounded](ideas/trailing-bounds/trailing-value-bounded.md)
+- [Trailing modular bound](ideas/trailing-bounds/trailing-modular-bound.md)
+- [Trailing surviving-sum cases](ideas/trailing-bounds/trailing-surviving-sum.md)
+
+### membership-classes
+
+- [Middle-pivot remainder](ideas/membership-classes/middle-pivot-remainder.md)
+- [Remaining infinite class](ideas/membership-classes/remaining-infinite-class.md)
+- [Edge finiteness link](ideas/membership-classes/edge-finiteness-link.md)
+- [Palindromic block-factorion finiteness](ideas/membership-classes/palindromic-members-finite.md)
+- [Palindromic search from Bushuev ideas](ideas/membership-classes/palindromic-bushuev-search.md)
+- [Non-palindromic leading-largest finiteness](ideas/membership-classes/nonpalindromic-leading-largest-finite.md)
+- [Non-palindromic trailing-largest finiteness](ideas/membership-classes/nonpalindromic-trailing-largest-finite.md)
+
+### hierarchy
+
+- [Centered pivot construction](ideas/hierarchy/centered-pivot-construction.md)
+- [Pivot tree of second pivots](ideas/hierarchy/pivot-tree.md)
+- [Zeros and nearby factorials](ideas/hierarchy/zero-counting-nearby-factorials.md)
+- [Prime valuations of block factorials](ideas/hierarchy/prime-factorial-moduli.md)
+- [Side-sum subtraction and factorial ranking](ideas/hierarchy/side-sum-subtraction.md)
+- [Factorial hierarchy positions](ideas/hierarchy/factorial-hierarchy-positions.md)
+
+### local-constraints
+
+- [Last-digit control by values underneath 5!](ideas/local-constraints/last-digit-under-five-factorial.md)
+- [Last-digit classes and finite partitions](ideas/local-constraints/last-digit-finite-classes.md)
+- [Small-value finite members](ideas/local-constraints/small-value-finite-members.md)
+- [Leading-smallest members](ideas/local-constraints/leading-smallest-members.md)
+- [Trailing-smallest members](ideas/local-constraints/trailing-smallest-members.md)
+- [Leading-largest trailing-smallest class](ideas/local-constraints/leading-largest-trailing-smallest.md)
+- [Combination conjectures](ideas/local-constraints/combination-conjectures.md)
+- [Trailing-smallest last-digit parity](ideas/local-constraints/trailing-smallest-last-digit-parity.md)
+- [Palindromic leading-smallest value at most 4](ideas/local-constraints/palindromic-leading-smallest-value.md)
+- [Small-value reduction to values at least 10](ideas/local-constraints/small-value-reduction-from-ten.md)
+- [Equal largest-and-smallest edges](ideas/local-constraints/equal-largest-smallest-edges.md)
+- [Leading-smallest trailing-largest class](ideas/local-constraints/leading-smallest-trailing-largest.md)
+- [Odd members and blocks of value 0 or 1](ideas/local-constraints/odd-members-zero-one-blocks.md)

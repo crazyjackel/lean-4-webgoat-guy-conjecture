@@ -11,9 +11,9 @@ Which classes of A182478 members could still support an infinite construction?
 
 ## Prior notes consulted
 
-- `Research/ideas/middle-pivot-remainder.md`: members outside the edge classes were expected to have a middle pivot.
-- `Research/ideas/leading-largest-finite.md`: each fixed leading-value slice is finite, and the single-block case has leading value at most `2`.
-- `Research/ideas/large-remainder-middle-band-tight.md`: the remaining large-remainder comparison starts at leading value `8`.
+- `Research/ideas/membership-classes/middle-pivot-remainder.md`: members outside the edge classes were expected to have a middle pivot.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: each fixed leading-value slice is finite, and the single-block case has leading value at most `2`.
+- `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`: the remaining large-remainder comparison starts at leading value `8`.
 
 ## Evidence
 
@@ -39,8 +39,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Remaining infinite class — `Research/ideas/remaining-infinite-class.md`
-- Middle-pivot remainder — updated in `Research/ideas/middle-pivot-remainder.md`
+- Remaining infinite class — `Research/ideas/membership-classes/remaining-infinite-class.md`
+- Middle-pivot remainder — updated in `Research/ideas/membership-classes/middle-pivot-remainder.md`
 
 ## Open points
 

@@ -11,10 +11,10 @@ When a leading-largest witness has remainder below the place value, is the leadi
 
 ## Prior notes consulted
 
-- `Research/ideas/leading-part-bounded.md`: the claim reduces to a bound on `(m * M!) / leadingPlace n M`.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: the claim reduces to a bound on `(m * M!) / leadingPlace n M`.
 - `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`: the leading value equals that leading part or one more.
 - `Research/sessions/2026-12-13T2054-leading-value-bound/examinations/01-leading-value-inputs.md`: `LeadingPartBounded` is one of the two inputs for `LeadingValueBounded`.
-- `Research/ideas/nonpalindromic-leading-largest-finite.md`: `LeadingPartBounded` implies `NonPalindromicLeadingPartBounded`.
+- `Research/ideas/membership-classes/nonpalindromic-leading-largest-finite.md`: `LeadingPartBounded` implies `NonPalindromicLeadingPartBounded`.
 
 ## Evidence
 
@@ -50,8 +50,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading part bounded — `Research/ideas/leading-part-bounded.md`
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
+- Leading part bounded — `Research/ideas/leading-bounds/leading-part-bounded.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
 
 ## Open points
 

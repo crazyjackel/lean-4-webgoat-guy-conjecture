@@ -1,5 +1,6 @@
-import Project.A182478.Palindromic.Leading
-import Project.A182478.LastDigitClasses
+import Project.Workspace.Palindromic.Leading
+import Project.Workspace.Factorion.OneDigit
+import Project.Workspace.Modular.LastDigit
 
 /-!
 # Members with small block values

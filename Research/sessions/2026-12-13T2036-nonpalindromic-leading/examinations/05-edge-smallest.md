@@ -13,8 +13,8 @@ A leading-largest witness has a leading block of maximal factorial. A trailing-l
 
 - `Research/sessions/2026-12-13T1615-leading-largest/examinations/01-leading-largest-reduction.md`: each fixed leading-value slice of the leading-largest class is finite, and a bound on the leading value gives finiteness.
 - `Research/sessions/2026-12-13T2036-nonpalindromic-leading/examinations/04-leading-part-bounded.md`: remainder zero implies leading value at most `4`.
-- `Research/ideas/leading-largest-finite.md`: the largest-slice argument uses an upper bound from a maximal edge value.
-- `Research/ideas/edge-finiteness-link.md`: single-block members belong to both largest-edge classes and equal `1` or `2`.
+- `Research/ideas/leading-bounds/leading-largest-finite.md`: the largest-slice argument uses an upper bound from a maximal edge value.
+- `Research/ideas/membership-classes/edge-finiteness-link.md`: single-block members belong to both largest-edge classes and equal `1` or `2`.
 
 ## Evidence
 
@@ -54,9 +54,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading-smallest members — `Research/ideas/leading-smallest-members.md`
-- Trailing-smallest members — `Research/ideas/trailing-smallest-members.md`
-- Leading-largest trailing-smallest class — `Research/ideas/leading-largest-trailing-smallest.md`
+- Leading-smallest members — `Research/ideas/local-constraints/leading-smallest-members.md`
+- Trailing-smallest members — `Research/ideas/local-constraints/trailing-smallest-members.md`
+- Leading-largest trailing-smallest class — `Research/ideas/local-constraints/leading-largest-trailing-smallest.md`
 
 ## Open points
 

@@ -1,5 +1,6 @@
-import Project.A182478.Palindromic.Basic
-import Project.A182478.PivotClass
+import Project.Workspace.Palindromic.Basic
+import Project.Workspace.Pivot.Split
+import Project.Workspace.MiddlePivot.Class
 
 /-!
 # Non-palindromic leading-largest members of A182478

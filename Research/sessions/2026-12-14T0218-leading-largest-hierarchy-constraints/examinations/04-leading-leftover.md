@@ -12,8 +12,8 @@ What remains after the leading value is extracted from a leading-largest witness
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/03-leftover-sum.md`: a dominated remainder equals `n % M!`.
-- `Research/ideas/leading-part-bounded.md`: the small-remainder case compares the remainder with the place value.
-- `Research/ideas/large-remainder-middle-band-tight.md`: the large-remainder middle band remains open from leading value `15`.
+- `Research/ideas/leading-bounds/leading-part-bounded.md`: the small-remainder case compares the remainder with the place value.
+- `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`: the large-remainder middle band remains open from leading value `15`.
 
 ## Evidence
 
@@ -37,9 +37,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Leading part bounded — `Research/ideas/leading-part-bounded.md`
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Leading part bounded — `Research/ideas/leading-bounds/leading-part-bounded.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

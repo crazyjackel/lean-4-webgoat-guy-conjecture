@@ -11,7 +11,7 @@ Can the remainder be bounded by the tail length, and does that bound stay below 
 
 ## Prior notes consulted
 
-- `Research/ideas/large-remainder-impossible.md`: compare the remainder with `10^(D - L)` more carefully than `D * (M - 1)!`.
+- `Research/ideas/leading-bounds/large-remainder-impossible.md`: compare the remainder with `10^(D - L)` more carefully than `D * (M - 1)!`.
 - `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`: the crude bound `R ≤ D * (M - 1)!` does not force the remainder below the place value.
 
 ## Evidence
@@ -40,8 +40,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Large remainder impossible — `Research/ideas/large-remainder-impossible.md`
-- Large remainder residual — `Research/ideas/large-remainder-residual.md`
+- Large remainder impossible — `Research/ideas/leading-bounds/large-remainder-impossible.md`
+- Large remainder residual — `Research/ideas/leading-bounds/large-remainder-residual.md`
 
 ## Open points
 

@@ -11,9 +11,9 @@ How should a pivot tree be attached to a middle-largest witness, and which local
 
 ## Prior notes consulted
 
-- `Research/ideas/pivot-tree.md`: the tree was proposed as a search for a second pivot in each side set.
+- `Research/ideas/hierarchy/pivot-tree.md`: the tree was proposed as a search for a second pivot in each side set.
 - `Research/sessions/2026-12-13T1102-a182478/examinations/02-pivot-statements.md`: `HasSecondPivot`, `NextHighestPivot`, and `PivotTreeStep` were named before this development.
-- `Research/ideas/middle-pivot-remainder.md`: middle-pivot members outside both edge classes remain the open remainder.
+- `Research/ideas/membership-classes/middle-pivot-remainder.md`: middle-pivot members outside both edge classes remain the open remainder.
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
 
 ## Open points
 

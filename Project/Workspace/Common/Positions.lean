@@ -1,6 +1,10 @@
-import Project.A182478.FactorialHierarchy
-import Project.A182478.FactorialRankingPivot
-import Project.A182478.LeadingValue
+import Project.Workspace.Common.Hierarchy
+import Project.Workspace.MiddlePivot.Ranking
+import Project.Workspace.Common.Digits
+import Project.Workspace.Common.Bounds
+import Project.Workspace.Common.FactorialCompare
+import Project.Workspace.LeadingLargest.Basic
+import Project.Workspace.LeadingLargest.Value
 
 /-!
 # Digit cost, padding, leftover sums, and side placement

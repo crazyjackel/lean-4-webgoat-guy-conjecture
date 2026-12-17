@@ -1,4 +1,4 @@
-import Project.A182478.Palindromic.NBlock
+import Project.Workspace.Palindromic.NBlock
 
 /-!
 # Palindromic block counts

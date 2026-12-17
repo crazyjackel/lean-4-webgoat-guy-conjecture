@@ -12,7 +12,7 @@ Do the block values underneath `5!` control the last digit of an A182478 member 
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/11-trailing-modular-constraints.md`: the last digit is determined by blocks of value less than `5`.
-- `Research/ideas/prime-factorial-moduli.md`: if every block value is at least `5`, the member is divisible by `10`.
+- `Research/ideas/hierarchy/prime-factorial-moduli.md`: if every block value is at least `5`, the member is divisible by `10`.
 
 ## Evidence
 
@@ -34,7 +34,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Last-digit control by values underneath 5! — `Research/ideas/last-digit-under-five-factorial.md`
+- Last-digit control by values underneath 5! — `Research/ideas/local-constraints/last-digit-under-five-factorial.md`
 
 ## Open points
 

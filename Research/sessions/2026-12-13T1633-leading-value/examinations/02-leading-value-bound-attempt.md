@@ -36,9 +36,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Prefix window bound — `Research/ideas/prefix-window-leading-value.md`
-- Leading part bounded — `Research/ideas/leading-part-bounded.md`
-- Large remainder impossible — `Research/ideas/large-remainder-impossible.md`
+- Prefix window bound — `Research/ideas/leading-bounds/prefix-window-leading-value.md`
+- Leading part bounded — `Research/ideas/leading-bounds/leading-part-bounded.md`
+- Large remainder impossible — `Research/ideas/leading-bounds/large-remainder-impossible.md`
 
 ## Open points
 

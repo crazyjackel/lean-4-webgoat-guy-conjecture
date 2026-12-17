@@ -1,4 +1,5 @@
-import Project.A182478.Palindromic.Leading
+import Project.Workspace.Palindromic.Leading
+import Project.Workspace.Factorion.OneDigit
 
 /-!
 # Palindromic Trailing

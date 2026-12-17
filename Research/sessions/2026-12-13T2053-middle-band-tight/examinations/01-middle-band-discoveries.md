@@ -11,7 +11,7 @@ What has been found about `LargeRemainderMiddleBandTight`, which cases are exclu
 
 ## Prior notes consulted
 
-- `Research/ideas/large-remainder-middle-band-tight.md`: the claim is still open, and the next check is the comparison of a remaining remainder with blocks of value `M - 1` and the prefix window.
+- `Research/ideas/leading-bounds/large-remainder-middle-band-tight.md`: the claim is still open, and the next check is the comparison of a remaining remainder with blocks of value `M - 1` and the prefix window.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/07-middle-band-hunt.md`: the remaining large-remainder claim is `LargeRemainderMiddleBandTight`.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/08-remainder-tightness.md`: the tighter packed bound is attained, and equality with that bound does not identify the block counts of an arbitrary witness.
 - `Research/sessions/2026-12-13T2054-leading-value-bound/summary.md`: `LeadingValueBounded` is assembled from `LeadingPartBounded` and `LargeRemainderMiddleBandTight`, and both inputs remain open.

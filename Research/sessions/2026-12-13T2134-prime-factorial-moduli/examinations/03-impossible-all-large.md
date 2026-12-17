@@ -12,7 +12,7 @@ Can a trailing value at least `5` have every block value at least the survival t
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/12-trailing-modular-reconstruction.md`: for `T ≥ 5`, `10 ^ digitLength T` divides `T!`.
-- `Research/ideas/trailing-value-bounded.md`: trailing values at most `9` are bounded by `9`, and the remaining gap is a bound for `T ≥ 10`.
+- `Research/ideas/trailing-bounds/trailing-value-bounded.md`: trailing values at most `9` are bounded by `9`, and the remaining gap is a bound for `T ≥ 10`.
 
 ## Evidence
 
@@ -34,7 +34,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Prime valuations of block factorials — `Research/ideas/prime-factorial-moduli.md`
+- Prime valuations of block factorials — `Research/ideas/hierarchy/prime-factorial-moduli.md`
 
 ## Open points
 

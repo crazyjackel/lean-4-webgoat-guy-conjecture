@@ -12,7 +12,7 @@ Does the trailing construction near large factorials work, and can it prove that
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/04-literature-construction-definition-check.md`: the external witness translates to `IsMember` by reversing blocks and the block list. Compilation of the external file was unchecked.
-- `Research/ideas/literature-construction-near-factorials.md`: formalizing the construction in this project is the next step.
+- `Research/ideas/constructions/literature-construction-near-factorials.md`: formalizing the construction in this project is the next step.
 
 ## Evidence
 
@@ -43,8 +43,8 @@ Does the trailing construction near large factorials work, and can it prove that
 
 ## Ideas generated
 
-- Literature construction near factorials — `Research/ideas/literature-construction-near-factorials.md`
-- Prove A182478 finite or infinite — `Research/ideas/prove-a182478-finite-or-infinite.md`
+- Literature construction near factorials — `Research/ideas/constructions/literature-construction-near-factorials.md`
+- Prove A182478 finite or infinite — `Research/ideas/constructions/prove-a182478-finite-or-infinite.md`
 
 ## Open points
 

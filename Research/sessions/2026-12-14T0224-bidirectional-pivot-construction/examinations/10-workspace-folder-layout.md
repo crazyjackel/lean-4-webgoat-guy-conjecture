@@ -38,7 +38,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Workspace layout for class facts — `Research/ideas/workspace-class-layout.md`
+- Workspace layout for class facts — `Research/ideas/constructions/workspace-class-layout.md`
 
 ## Open points
 

@@ -47,7 +47,7 @@ For a member ending in a digit `L` from `0` to `9`, which combinations of blocks
 
 ## Ideas generated
 
-- Last-digit control by values underneath 5! — `Research/ideas/last-digit-under-five-factorial.md`
+- Last-digit control by values underneath 5! — `Research/ideas/local-constraints/last-digit-under-five-factorial.md`
 
 ## Open points
 

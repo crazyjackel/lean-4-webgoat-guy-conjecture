@@ -11,7 +11,7 @@ How many digits must the recovered copies of a block value occupy, and how much 
 
 ## Prior notes consulted
 
-- `Research/ideas/factorial-hierarchy-positions.md`: multiplicity recovery does not locate the recovered blocks.
+- `Research/ideas/hierarchy/factorial-hierarchy-positions.md`: multiplicity recovery does not locate the recovered blocks.
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/03-multiplicity-recovery.md`: a remainder below `M!` recovers `maxBlockCount` as `n / M!`.
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md`: the hierarchy extracts dominated multiplicities.
 
@@ -36,7 +36,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

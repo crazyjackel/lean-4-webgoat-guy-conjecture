@@ -11,7 +11,7 @@ Can the multiplicity of the largest value be recovered, and can the same extract
 
 ## Prior notes consulted
 
-- `Research/ideas/side-sum-subtraction.md`: a factorial hierarchy would recover large block multiplicities from the factorial sum.
+- `Research/ideas/hierarchy/side-sum-subtraction.md`: a factorial hierarchy would recover large block multiplicities from the factorial sum.
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
 
 ## Open points
 

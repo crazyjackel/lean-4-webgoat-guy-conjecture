@@ -1,4 +1,4 @@
-import Project.A182478.MiddleBandTight.Basic
+import Project.Workspace.LeadingLargest.MiddleBandTight.Basic
 
 /-!
 # Leading values `8` through `10`

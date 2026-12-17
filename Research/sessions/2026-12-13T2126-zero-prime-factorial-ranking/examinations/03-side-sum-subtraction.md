@@ -11,7 +11,7 @@ Why do the two sides of the centered witness of `6402374184741226` differ by `3!
 
 ## Prior notes consulted
 
-- `Research/ideas/centered-pivot-construction.md`: the witness is centered, and the value `4` occurs on both sides.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: the witness is centered, and the value `4` occurs on both sides.
 - `Research/sessions/2026-12-13T2047-pivot-tree/examinations/03-known-example-branching.md`: the left maximum is `7!`, and the right maximum is `12!`.
 
 ## Evidence
@@ -36,7 +36,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Side-sum subtraction and factorial ranking — `Research/ideas/side-sum-subtraction.md`
+- Side-sum subtraction and factorial ranking — `Research/ideas/hierarchy/side-sum-subtraction.md`
 
 ## Open points
 

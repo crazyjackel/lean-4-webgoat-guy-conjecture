@@ -12,7 +12,7 @@ Does the canonical leading block carry padding, and how does that affect the pad
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/02-padding-digits.md`: block length equals minimum length plus padding.
-- `Research/ideas/leading-value-bounded.md`: the leading block of a positive member is the canonical decimal representation of its value.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: the leading block of a positive member is the canonical decimal representation of its value.
 
 ## Evidence
 
@@ -34,8 +34,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
-- Zeros and nearby factorials — `Research/ideas/zero-counting-nearby-factorials.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
+- Zeros and nearby factorials — `Research/ideas/hierarchy/zero-counting-nearby-factorials.md`
 
 ## Open points
 

@@ -11,7 +11,7 @@ Do the proved facts bound the leading value when a leading-largest witness is lo
 
 ## Prior notes consulted
 
-- `Research/ideas/prefix-window-leading-value.md`: the longer-than-block bound.
+- `Research/ideas/leading-bounds/prefix-window-leading-value.md`: the longer-than-block bound.
 - `Research/sessions/2026-12-13T1633-leading-value/examinations/02-leading-value-bound-attempt.md`: the prefix window and the single-block bound.
 - `Research/sessions/2026-12-13T1652-large-remainder/examinations/03-tight-packed-residual.md`: the remaining large-remainder comparison.
 
@@ -40,8 +40,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Prefix window bound — `Research/ideas/prefix-window-leading-value.md`
-- Prefix-window large remainder bound — `Research/ideas/prefix-window-large-remainder-bounded.md`
+- Prefix window bound — `Research/ideas/leading-bounds/prefix-window-leading-value.md`
+- Prefix-window large remainder bound — `Research/ideas/leading-bounds/prefix-window-large-remainder-bounded.md`
 
 ## Open points
 

@@ -11,7 +11,7 @@ Does factorial ranking decide which blocks a member can afford, and does it deci
 
 ## Prior notes consulted
 
-- `Research/ideas/factorial-hierarchy-positions.md`: multiplicity recovery does not locate recovered blocks. Digit cost, padding, leftover sums, and side placement leave digit positions free.
+- `Research/ideas/hierarchy/factorial-hierarchy-positions.md`: multiplicity recovery does not locate recovered blocks. Digit cost, padding, leftover sums, and side placement leave digit positions free.
 - `Research/sessions/2026-12-14T0137-factorial-ranking-side-sum/examinations/05-hierarchy-step.md`: the hierarchy recovers dominated multiplicities and does not locate those blocks.
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md`: recovered copies consume a minimum number of digits.
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/04-pivot-side-split.md`: a middle pivot splits each recovered multiplicity across the pivot block and its two sides.
@@ -47,8 +47,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Factorial hierarchy positions — `Research/ideas/factorial-hierarchy-positions.md`
-- Bidirectional pivot construction — `Research/ideas/bidirectional-pivot-construction.md`
+- Factorial hierarchy positions — `Research/ideas/hierarchy/factorial-hierarchy-positions.md`
+- Bidirectional pivot construction — `Research/ideas/constructions/bidirectional-pivot-construction.md`
 
 ## Open points
 

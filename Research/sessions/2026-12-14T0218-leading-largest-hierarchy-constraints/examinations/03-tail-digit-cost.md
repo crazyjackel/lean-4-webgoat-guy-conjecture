@@ -12,7 +12,7 @@ How many tail digits must later copies of the leading value occupy, and what mul
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0208-hierarchy-digit-cost-side-placement/examinations/01-digit-cost.md`: recovered copies consume a minimum number of digits.
-- `Research/ideas/leading-value-bounded.md`: a leading-largest witness with leading value `M ≥ 1` has digit length at most `2 * M^2 + 2`.
+- `Research/ideas/leading-bounds/leading-value-bounded.md`: a leading-largest witness with leading value `M ≥ 1` has digit length at most `2 * M^2 + 2`.
 
 ## Evidence
 
@@ -34,8 +34,8 @@ Not applicable.
 
 ## Ideas generated
 
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Leading value bounded — `Research/ideas/leading-value-bounded.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Leading value bounded — `Research/ideas/leading-bounds/leading-value-bounded.md`
 
 ## Open points
 

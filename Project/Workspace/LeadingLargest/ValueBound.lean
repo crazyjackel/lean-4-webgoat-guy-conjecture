@@ -1,5 +1,5 @@
-import Project.A182478.NonPalindromicLeading
-import Project.A182478.Palindromic.Trailing
+import Project.Workspace.LeadingLargest.NonPalindromic
+import Project.Workspace.Palindromic.Trailing
 
 /-!
 # Assembly of the leading-value bound

@@ -39,7 +39,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Trailing surviving-sum cases — `Research/ideas/trailing-surviving-sum.md`
+- Trailing surviving-sum cases — `Research/ideas/trailing-bounds/trailing-surviving-sum.md`
 
 ## Open points
 

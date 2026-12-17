@@ -11,7 +11,7 @@ Can the difference of two factorial sums be written as a signed count difference
 
 ## Prior notes consulted
 
-- `Research/ideas/side-sum-subtraction.md`: the centered witness `6402374184741226` has side sums that agree after `3!` is removed from the left and `12!` is removed from the right.
+- `Research/ideas/hierarchy/side-sum-subtraction.md`: the centered witness `6402374184741226` has side sums that agree after `3!` is removed from the left and `12!` is removed from the right.
 - `Research/sessions/2026-12-13T2126-zero-prime-factorial-ranking/examinations/03-side-sum-subtraction.md`: the earlier computational observation of that subtraction.
 
 ## Evidence
@@ -37,7 +37,7 @@ Not applicable.
 
 ## Ideas generated
 
-- Side-sum subtraction and factorial ranking — `Research/ideas/side-sum-subtraction.md`
+- Side-sum subtraction and factorial ranking — `Research/ideas/hierarchy/side-sum-subtraction.md`
 
 ## Open points
 

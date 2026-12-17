@@ -42,9 +42,9 @@ How should A182478 membership be encoded in Lean so that finiteness and infinite
 
 ## Ideas generated
 
-- Prove `FiniteSequence` or `InfiniteSequence` — `Research/ideas/prove-a182478-finite-or-infinite.md`
-- Leading-largest members are finite — `Research/ideas/leading-largest-finite.md`
-- Trailing-largest members are finite — `Research/ideas/trailing-largest-finite.md`
+- Prove `FiniteSequence` or `InfiniteSequence` — `Research/ideas/constructions/prove-a182478-finite-or-infinite.md`
+- Leading-largest members are finite — `Research/ideas/leading-bounds/leading-largest-finite.md`
+- Trailing-largest members are finite — `Research/ideas/trailing-bounds/trailing-largest-finite.md`
 
 ## Open points
 

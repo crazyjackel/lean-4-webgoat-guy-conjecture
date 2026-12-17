@@ -6,6 +6,9 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 
 ## Current understanding
 
+- `Concatenation.Problem` is the general equation. `factorialAddition_membership` proves `membership factorialAddition = A182478.seq`. `BlockFactorion.NamedConstruction` is `Concatenation.NamedConstruction A182478.seq`.
+- `Project/Generalization/Concatenation/Placement.lean` defines the five placement decisions by unary image. `FactorialPlacement.lean` proves they agree with `LeadingIsLargest`, `TrailingIsLargest`, `HasMiddlePivot`, `LeadingIsSmallest`, `TrailingIsSmallest`, and `OneDigitBlocks`. `lake build Project.Generalization.Concatenation.FactorialPlacement` succeeds.
+- Radix factorions are formalized under `Project/Workspace/Radix/`. `residueClass_seq_infinite`, `lastDigitClass_seq_infinite`, and `signed_residue_classes_infinite` are proved. `lake build Project` succeeds with those modules imported.
 - `Project/A182478.lean` defines membership, the set `seq`, and the finite-or-infinite statements.
 - `finite_or_infinite` is proved.
 - An external witness in least-significant-first order translates to `IsMember` by reversing each block and reversing the block list.
@@ -14,6 +17,8 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - `Project/BlockFactorion` names the constructions that generate block factorions. `bushuevMembers_infinite` proves that the Bushuev construction is infinite. `factorionMembers_finite`, `singleBlockConstructionMembers_finite`, and `smallValueConstructionMembers_finite` record the finite classes already proved.
 - The supporting facts live under `Project/Workspace/`, grouped into common modules and class modules. Declaration names and the `A182478` namespace are unchanged.
 - `Project/Workspace/Palindromic/Bushuev.lean` proves `bushuevWitness_mod10_eq_parameter` and `palindromic_bushuevWitness_parameter_mod_ne_zero`. Emptiness of the Bushuev-palindromic intersection is not claimed.
+- `Project/Workspace/Palindromic/BushuevZeros.lean` proves the leading-zero and approximation conditions for palindromic factorial shifts, applies them to palindromic Bushuev witnesses, and proves conditional finiteness under `FactorialLeadingZeroRunSublinear`. That hypothesis is named and unproved.
+- `README.md` summarizes the formalized A182478 results and the current characterization goal.
 - Unproved research claims are named `Prop`s.
 - `Project/A182478/LeadingLargest.lean` proves fixed-leading-value finiteness and the implication from `LeadingValueBounded` to `LeadingLargestFinite`.
 - `LeadingValueBounded` and `LargeRemainderImpossible` remain named `Prop`s.
@@ -147,3 +152,9 @@ Lean statements, definitions, proof structure, and formalization choices for A18
 - 2026-12-14T0224-bidirectional-pivot-construction / [09: Named constructions and the remainder](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/09-named-constructions-remainder.md)
 - 2026-12-14T0224-bidirectional-pivot-construction / [10: Workspace layout for class facts](../../sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/10-workspace-folder-layout.md)
 - 2026-12-14T0355-palindromic-bushuev-ideas / [01: Palindromic members from Bushuev ideas](../../sessions/2026-12-14T0355-palindromic-bushuev-ideas/examinations/01-palindromic-bushuev-ideas.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [01: Leading zero runs of palindromic factorial shifts](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/01-zero-run.md)
+- 2026-12-14T2313-palindromic-bushuev-zeros / [03: Conditional finiteness under a leading-zero-run hypothesis](../../sessions/2026-12-14T2313-palindromic-bushuev-zeros/examinations/03-conditional-finiteness.md)
+- 2026-12-14T2321-rewrite-project-readme / [01: README project explanation and discoveries](../../sessions/2026-12-14T2321-rewrite-project-readme/examinations/01-readme-project-discoveries.md)
+- 2026-12-14T2327-radix-factorions-paper / [02: Radix formalization](../../sessions/2026-12-14T2327-radix-factorions-paper/examinations/02-radix-formalization.md)
+- 2026-12-15T2120-concatenation-theory-layout / [01: Concatenation theory layout](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/01-concatenation-layout.md)
+- 2026-12-15T2120-concatenation-theory-layout / [02: Placement decision axes](../../sessions/2026-12-15T2120-concatenation-theory-layout/examinations/02-placement-decisions.md)

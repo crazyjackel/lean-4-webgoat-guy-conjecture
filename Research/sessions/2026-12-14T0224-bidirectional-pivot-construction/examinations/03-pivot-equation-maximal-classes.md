@@ -12,11 +12,11 @@ What positional equation relates a maximal block to the concatenation of its sid
 ## Prior notes consulted
 
 - `Research/sessions/2026-12-14T0224-bidirectional-pivot-construction/examinations/02-leading-intervals-trailing-congruences.md`: largest values constrain a magnitude interval, and smallest values constrain a trailing congruence.
-- `Research/ideas/pivot-tree.md`: a middle-pivot witness has a tree of local pivots, and depth and branching bounds remain open.
-- `Research/ideas/centered-pivot-construction.md`: `6402374184741226` is a centered pivot whose sides share several values.
-- `Research/ideas/small-value-finite-members.md`: members with a witness of block values at most `9` are finite.
+- `Research/ideas/hierarchy/pivot-tree.md`: a middle-pivot witness has a tree of local pivots, and depth and branching bounds remain open.
+- `Research/ideas/hierarchy/centered-pivot-construction.md`: `6402374184741226` is a centered pivot whose sides share several values.
+- `Research/ideas/local-constraints/small-value-finite-members.md`: members with a witness of block values at most `9` are finite.
 - `Research/sessions/2026-12-13T2144-last-digit-under-five-factorial/examinations/09-small-value-finite-members.md`: the bound `n ≤ digitLength n * 9!` makes that class finite.
-- `Research/ideas/remaining-infinite-class.md`: an infinite sequence would leave a longer leading-largest class, a trailing-largest class, or a middle-pivot class.
+- `Research/ideas/membership-classes/remaining-infinite-class.md`: an infinite sequence would leave a longer leading-largest class, a trailing-largest class, or a middle-pivot class.
 
 ## Evidence
 
@@ -77,9 +77,9 @@ Not applicable.
 
 ## Ideas generated
 
-- Bidirectional pivot construction — `Research/ideas/bidirectional-pivot-construction.md`
-- Pivot tree of second pivots — `Research/ideas/pivot-tree.md`
-- Small-value finite members — `Research/ideas/small-value-finite-members.md`
+- Bidirectional pivot construction — `Research/ideas/constructions/bidirectional-pivot-construction.md`
+- Pivot tree of second pivots — `Research/ideas/hierarchy/pivot-tree.md`
+- Small-value finite members — `Research/ideas/local-constraints/small-value-finite-members.md`
 
 ## Open points
 

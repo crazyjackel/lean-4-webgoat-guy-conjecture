@@ -1,5 +1,5 @@
-import Project.A182478.FactorialSuffixConstruction
-import Project.A182478.TrailingLargest
+import Project.Workspace.Bushuev.SuffixConstruction
+import Project.Workspace.TrailingLargest.Basic
 import Mathlib.Data.Set.Finite.Lattice
 
 /-!

@@ -1,4 +1,5 @@
-import Project.A182478.PivotClass
+import Project.Workspace.Pivot.Split
+import Project.Workspace.MiddlePivot.Class
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Data.Nat.Factorial.BigOperators
